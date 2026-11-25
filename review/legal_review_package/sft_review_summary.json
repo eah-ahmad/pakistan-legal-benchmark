@@ -1,0 +1,42 @@
+{
+  "total_records_to_review": 668,
+  "review_status": "PENDING_LEGAL_REVIEW",
+  "verified_by_legal_expert": false,
+  "priority_tier_breakdown": {
+    "HIGH_PRIORITY_AMENDMENT_SENSITIVE": 74,
+    "PRIORITY_MULTI_HOP_REASONING": 51,
+    "PRIORITY_FACTUAL_SCENARIO": 12,
+    "SPECIAL_REFUSAL_OR_OUT_OF_CORPUS": 88,
+    "ORDINARY_STATUTORY_RULE_OR_QA": 443
+  },
+  "category_breakdown": {
+    "factual_scenario": 14,
+    "grounded_qa": 225,
+    "grounded_refusal": 80,
+    "multi_hop": 56,
+    "statutory_rule": 283,
+    "out_of_corpus": 10
+  },
+  "statutory_code_breakdown": {
+    "constitution": 207,
+    "peca": 90,
+    "ppc": 361,
+    "none": 10
+  },
+  "amendment_sensitive_records_count": 74,
+  "progress_tracking": {
+    "total": 668,
+    "reviewed": 0,
+    "pending": 668,
+    "accepted": 0,
+    "needs_correction": 0,
+    "rejected": 0
+  },
+  "critical_unresolved_statutory_issues": [
+    "Federal Constitutional Court powers vs Supreme Court appellate jurisdiction under 27th Amendment (Act XXXII of 2025)",
+    "Social Media Protection and Regulatory Authority powers under PECA (Act II of 2025)",
+    "Omission of capital punishment under Section 354A PPC via Criminal Laws (Amdt) Act 2025 (Act XXVII of 2025)",
+    "Consequential CrPC Schedule II bailability/jurisdiction changes (procedural context)"
+  ],
+  "compliance_statement": "Automated verification establishes data pipeline integrity only. No record is certified for legal accuracy without review by an advocate qualified to practice in Pakistan."
+}

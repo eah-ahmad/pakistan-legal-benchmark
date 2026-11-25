@@ -1,0 +1,513 @@
+record_id,category,law,prompt_mode,classification,severity,defect_type,defect_explanation,recommended_action,question_quality_flag,answer_grounding_flag,citation_accuracy_flag,category_correctness_flag,completeness_flag,refusal_quality_flag,cited_chunk_ids,input_excerpt,output_excerpt
+sft_scenario_ppc_0000,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-19'],"What rule or requirement does [PPC Section 19] — """"Judge"""" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 19] — ""Judge""
+
+Statutory Text:
+“Judge”. The word “Judge” denotes not only every person who is officially designated "
+sft_scenario_ppc_0002,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-34'],"What rule or requirement does [PPC Section 34] — ""Acts done by several persons in furtherance of common intention"" — est","Governing Provision:
+[PPC Section 34] — Acts done by several persons in furtherance of common intention
+
+Statutory Text:
+Acts done by several persons "
+sft_scenario_ppc_0003,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-35'],"What rule or requirement does [PPC Section 35] — ""When such an act is criminal by reason of its being done with a crimin","Governing Provision:
+[PPC Section 35] — When such an act is criminal by reason of its being done with a criminal knowledge or intention
+
+Statutory Tex"
+sft_scenario_ppc_0004,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-36'],"What rule or requirement does [PPC Section 36] — ""Effect caused partly by act and partly by omission"" — establish under ","Governing Provision:
+[PPC Section 36] — Effect caused partly by act and partly by omission
+
+Statutory Text:
+Effect caused partly by act and partly by "
+sft_scenario_ppc_0006,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-38'],"What rule or requirement does [PPC Section 38] — ""Persons concerned in criminal act may be guilty of different offences""","Governing Provision:
+[PPC Section 38] — Persons concerned in criminal act may be guilty of different offences
+
+Statutory Text:
+Persons concerned in cr"
+sft_scenario_ppc_0007,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-39'],"What rule or requirement does [PPC Section 39] — """"Voluntarily"""" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 39] — ""Voluntarily""
+
+Statutory Text:
+“Voluntarily”. A person is said to cause an effect “voluntarily” when he causes"
+sft_scenario_ppc_0008,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-40'],"What rule or requirement does [PPC Section 40] — """"Offence"""" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 40] — ""Offence""
+
+Statutory Text:
+“Offence.” Except in the chapters and sections mentioned in clauses 2 and 3 of this"
+sft_scenario_ppc_0009,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-46'],"What rule or requirement does [PPC Section 46] — """"Death"""" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 46] — ""Death""
+
+Statutory Text:
+“Death.” The word “death” denotes the death of a human being, unless the contrary app"
+sft_scenario_ppc_0010,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-53'],"What rule or requirement does [PPC Section 53] — ""Punishments"" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 53] — Punishments
+
+Statutory Text:
+Punishments. The punishments to which offenders are liable under the provisions o"
+sft_scenario_ppc_0011,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-54'],"What rule or requirement does [PPC Section 54] — ""Commutation of sentence of death"" — establish under the Pakistan Penal","Governing Provision:
+[PPC Section 54] — Commutation of sentence of death
+
+Statutory Text:
+Commutation of sentence of death. In every case in which sen"
+sft_scenario_ppc_0012,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-55'],"What rule or requirement does [PPC Section 55] — ""Commutation of sentence of imprisonment for life"" — establish under th","Governing Provision:
+[PPC Section 55] — Commutation of sentence of imprisonment for life
+
+Statutory Text:
+Commutation of sentence of imprisonment for "
+sft_scenario_ppc_0013,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-55A'],"What rule or requirement does [PPC Section 55A] — ""Saving for President prerogative"" — establish under the Pakistan Pena","Governing Provision:
+[PPC Section 55A] — Saving for President prerogative
+
+Statutory Text:
+Saving for President prerogative. Nothing in section fifty-"
+sft_scenario_ppc_0014,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-57'],"What rule or requirement does [PPC Section 57] — ""Fractions of terms of punishment"" — establish under the Pakistan Penal","Governing Provision:
+[PPC Section 57] — Fractions of terms of punishment
+
+Statutory Text:
+Fractions of terms of punishment. In calculating fractions o"
+sft_scenario_ppc_0015,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-60'],"What rule or requirement does [PPC Section 60] — ""Sentence may be (in certain cases of imprisonment) wholly or partly ri","Governing Provision:
+[PPC Section 60] — Sentence may be (in certain cases of imprisonment) wholly or partly rigorous or simple
+
+Statutory Text:
+Senten"
+sft_scenario_ppc_0016,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-63'],"What rule or requirement does [PPC Section 63] — ""Amount of fine"" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 63] — Amount of fine
+
+Statutory Text:
+Amount of fine. Where no sum is expressed to which a fine may extend, the amou"
+sft_scenario_ppc_0017,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-64'],"What rule or requirement does [PPC Section 64] — ""Sentence of imprisonment for non-payment of fine"" — establish under th","Governing Provision:
+[PPC Section 64] — Sentence of imprisonment for non-payment of fine
+
+Statutory Text:
+Sentence of imprisonment for non-payment of "
+sft_scenario_ppc_0018,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-65'],"What rule or requirement does [PPC Section 65] — ""Limit to imprisonment for non-payment of fine, when imprisonment and f","Governing Provision:
+[PPC Section 65] — Limit to imprisonment for non-payment of fine, when imprisonment and fine awardable
+
+Statutory Text:
+Limit to "
+sft_scenario_ppc_0019,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-66'],"What rule or requirement does [PPC Section 66] — ""Description of imprisonment for non-payment of fine"" — establish under","Governing Provision:
+[PPC Section 66] — Description of imprisonment for non-payment of fine
+
+Statutory Text:
+Description of imprisonment for non-payme"
+sft_scenario_ppc_0020,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-67'],"What rule or requirement does [PPC Section 67] — ""Imprisonment for non-payment of fine, when offence punishable with fin","Governing Provision:
+[PPC Section 67] — Imprisonment for non-payment of fine, when offence punishable with fine only
+
+Statutory Text:
+Imprisonment for"
+sft_scenario_ppc_0021,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-68'],"What rule or requirement does [PPC Section 68] — ""Imprisonment to terminate on payment of fine"" — establish under the Pa","Governing Provision:
+[PPC Section 68] — Imprisonment to terminate on payment of fine
+
+Statutory Text:
+Imprisonment to terminate on payment of fine. Th"
+sft_scenario_ppc_0022,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-69'],"What rule or requirement does [PPC Section 69] — ""Termination of imprisonment on payment of proportional part of fine"" —","Governing Provision:
+[PPC Section 69] — Termination of imprisonment on payment of proportional part of fine
+
+Statutory Text:
+Termination of imprisonme"
+sft_scenario_ppc_0023,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-70'],"What rule or requirement does [PPC Section 70] — ""Fine leviable within six years, or during imprisonment. Death not to d","Governing Provision:
+[PPC Section 70] — Fine leviable within six years, or during imprisonment. Death not to discharge property from liability
+
+Statut"
+sft_scenario_ppc_0024,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-71'],"What rule or requirement does [PPC Section 71] — ""Limit of punishment of offence made up of several offences"" — establis","Governing Provision:
+[PPC Section 71] — Limit of punishment of offence made up of several offences
+
+Statutory Text:
+Limit of punishment of offence mad"
+sft_scenario_ppc_0025,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-72'],"What rule or requirement does [PPC Section 72] — ""Punishment of person guilty of one of several offences, the judgment s","Governing Provision:
+[PPC Section 72] — Punishment of person guilty of one of several offences, the judgment stating that it is doubtful of which
+
+Sta"
+sft_scenario_ppc_0026,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-73'],"What rule or requirement does [PPC Section 73] — ""Solitary confinement"" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 73] — Solitary confinement
+
+Statutory Text:
+Solitary confinement. Whenever any person is convicted of an offence for"
+sft_scenario_ppc_0027,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-74'],"What rule or requirement does [PPC Section 74] — ""Limit of solitary confinement"" — establish under the Pakistan Penal Co","Governing Provision:
+[PPC Section 74] — Limit of solitary confinement
+
+Statutory Text:
+Limit of solitary confinement. In executing a sentence of solit"
+sft_scenario_ppc_0028,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-75'],"What rule or requirement does [PPC Section 75] — ""Enhanced punishment for certain offences under Chapter XII or Chapter ","Governing Provision:
+[PPC Section 75] — Enhanced punishment for certain offences under Chapter XII or Chapter XVII after previous conviction
+
+Statutor"
+sft_scenario_ppc_0029,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-86'],"What rule or requirement does [PPC Section 86] — ""Offence requiring a particular intent or knowledge committed by one wh","Governing Provision:
+[PPC Section 86] — Offence requiring a particular intent or knowledge committed by one who is intoxicated
+
+Statutory Text:
+Offenc"
+sft_scenario_ppc_0030,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-87'],"What rule or requirement does [PPC Section 87] — ""Act not intended and not known to be likely to cause death or grievous","Governing Provision:
+[PPC Section 87] — Act not intended and not known to be likely to cause death or grievous hurt, done by consent
+
+Statutory Text:
+"
+sft_scenario_ppc_0031,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-88'],"What rule or requirement does [PPC Section 88] — ""Act not intended to cause death, done by consent in good faith for per","Governing Provision:
+[PPC Section 88] — Act not intended to cause death, done by consent in good faith for person's benefit
+
+Statutory Text:
+Act not i"
+sft_scenario_ppc_0032,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-89'],"What rule or requirement does [PPC Section 89] — ""Act done in good faith for benefit of child or insane person, by or by","Governing Provision:
+[PPC Section 89] — Act done in good faith for benefit of child or insane person, by or by consent of guardian
+
+Statutory Text:
+Ac"
+sft_scenario_ppc_0033,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-92'],"What rule or requirement does [PPC Section 92] — ""Act done in good faith for benefit of a person without consent"" — esta","Governing Provision:
+[PPC Section 92] — Act done in good faith for benefit of a person without consent
+
+Statutory Text:
+Act done in good faith for ben"
+sft_scenario_ppc_0034,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-93'],"What rule or requirement does [PPC Section 93] — ""Communication made in good faith"" — establish under the Pakistan Penal","Governing Provision:
+[PPC Section 93] — Communication made in good faith
+
+Statutory Text:
+Communication made in good faith. No communication made in g"
+sft_scenario_ppc_0035,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-94'],"What rule or requirement does [PPC Section 94] — ""Act to which a person is compelled by threats"" — establish under the P","Governing Provision:
+[PPC Section 94] — Act to which a person is compelled by threats
+
+Statutory Text:
+Act to which a person is compelled by threats. "
+sft_scenario_ppc_0036,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-99'],"What rule or requirement does [PPC Section 99] — ""Acts against which there is no right of private defence Extent to whic","Governing Provision:
+[PPC Section 99] — Acts against which there is no right of private defence Extent to which the right may be exercised
+
+Statutory "
+sft_scenario_ppc_0037,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-100'],"What rule or requirement does [PPC Section 100] — ""When the right of private defence of the body extends to causing deat","Governing Provision:
+[PPC Section 100] — When the right of private defence of the body extends to causing death
+
+Statutory Text:
+When the right of pri"
+sft_scenario_ppc_0038,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-101'],"What rule or requirement does [PPC Section 101] — ""When such right extends to causing any harm other than death"" — estab","Governing Provision:
+[PPC Section 101] — When such right extends to causing any harm other than death
+
+Statutory Text:
+When such right extends to caus"
+sft_scenario_ppc_0039,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-103'],"What rule or requirement does [PPC Section 103] — ""When the right of private defence of property extends to causing deat","Governing Provision:
+[PPC Section 103] — When the right of private defence of property extends to causing death
+
+Statutory Text:
+When the right of pri"
+sft_scenario_ppc_0040,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-104'],"What rule or requirement does [PPC Section 104] — ""When such right extends to causing any harm other than death"" — estab","Governing Provision:
+[PPC Section 104] — When such right extends to causing any harm other than death
+
+Statutory Text:
+When such right extends to caus"
+sft_scenario_ppc_0041,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-106'],"What rule or requirement does [PPC Section 106] — ""Right of private defence against deadly assault when there is risk of","Governing Provision:
+[PPC Section 106] — Right of private defence against deadly assault when there is risk of harm to innocent person
+
+Statutory Text"
+sft_scenario_ppc_0042,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-108'],"What rule or requirement does [PPC Section 108] — ""Abettor"" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 108] — Abettor
+
+Statutory Text:
+Abettor. A person abets an offence, who abets either the commission of an offence, o"
+sft_scenario_ppc_0043,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-109'],"What rule or requirement does [PPC Section 109] — ""Punishment of abetment if the act abetted is committed in consequence","Governing Provision:
+[PPC Section 109] — Punishment of abetment if the act abetted is committed in consequence and where no express provision is made "
+sft_scenario_ppc_0044,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-110'],"What rule or requirement does [PPC Section 110] — ""Punishment of abetment if person abetted does act with different inte","Governing Provision:
+[PPC Section 110] — Punishment of abetment if person abetted does act with different intention from that of abettor
+
+Statutory Te"
+sft_scenario_ppc_0045,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-111'],"What rule or requirement does [PPC Section 111] — ""Liability of abettor when one act abetted and different act done Prov","Governing Provision:
+[PPC Section 111] — Liability of abettor when one act abetted and different act done Proviso
+
+Statutory Text:
+Liability of abetto"
+sft_scenario_ppc_0046,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-112'],"What rule or requirement does [PPC Section 112] — ""Abettor when liable to cumulative punishment for act abetted and for ","Governing Provision:
+[PPC Section 112] — Abettor when liable to cumulative punishment for act abetted and for act done
+
+Statutory Text:
+Abettor when l"
+sft_scenario_ppc_0047,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-113'],"What rule or requirement does [PPC Section 113] — ""Liability of abettor for an effect caused by the act abetted differen","Governing Provision:
+[PPC Section 113] — Liability of abettor for an effect caused by the act abetted different from that intended by the abettor
+
+Sta"
+sft_scenario_ppc_0048,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-114'],"What rule or requirement does [PPC Section 114] — ""Abettor present when offence is committed"" — establish under the Paki","Governing Provision:
+[PPC Section 114] — Abettor present when offence is committed
+
+Statutory Text:
+Abettor present when offence is committed. Wheneve"
+sft_scenario_ppc_0049,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-115'],"What rule or requirement does [PPC Section 115] — ""Abetment of offence punishable with death or imprisonment for life__i","Governing Provision:
+[PPC Section 115] — Abetment of offence punishable with death or imprisonment for life__if offence not committed; if act causing "
+sft_scenario_ppc_0050,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-116'],"What rule or requirement does [PPC Section 116] — ""Abetment of offence punishable with imprisonment__if offence be not c","Governing Provision:
+[PPC Section 116] — Abetment of offence punishable with imprisonment__if offence be not committed; if abettor or person abetted b"
+sft_scenario_ppc_0052,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-118'],"What rule or requirement does [PPC Section 118] — ""Concealing design to commit offence punishable with death or imprison","Governing Provision:
+[PPC Section 118] — Concealing design to commit offence punishable with death or imprisonment for life__ if offence be committed;"
+sft_scenario_ppc_0053,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-119'],"What rule or requirement does [PPC Section 119] — ""Public servant concealing design to commit offence which it is his du","Governing Provision:
+[PPC Section 119] — Public servant concealing design to commit offence which it is his duty to prevent__ if offence be committed;"
+sft_scenario_ppc_0054,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-120'],"What rule or requirement does [PPC Section 120] — ""Concealing design to commit offence punishable with imprisonment__ if","Governing Provision:
+[PPC Section 120] — Concealing design to commit offence punishable with imprisonment__ if offence be committed; if offence be not"
+sft_scenario_ppc_0057,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-121A'],"What rule or requirement does [PPC Section 121A] — ""Conspiracy to commit offences punishable by section 121"" — establish","Governing Provision:
+[PPC Section 121A] — Conspiracy to commit offences punishable by section 121
+
+Statutory Text:
+Conspiracy to commit offences punis"
+sft_scenario_ppc_0058,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-122'],"What rule or requirement does [PPC Section 122] — ""Collecting arms, etc., with intention of waging war against Pakistan""","Governing Provision:
+[PPC Section 122] — Collecting arms, etc., with intention of waging war against Pakistan
+
+Statutory Text:
+Collecting arms, etc., "
+sft_scenario_ppc_0059,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-123'],"What rule or requirement does [PPC Section 123] — ""Concealing with intent to facilitate design to wage war"" — establish ","Governing Provision:
+[PPC Section 123] — Concealing with intent to facilitate design to wage war
+
+Statutory Text:
+Concealing with intent to facilities"
+sft_scenario_ppc_0060,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-123A'],"What rule or requirement does [PPC Section 123A] — ""Condemnation of the creation of the State, and advocacy of abolition","Governing Provision:
+[PPC Section 123A] — Condemnation of the creation of the State, and advocacy of abolition of its sovereignty
+
+Statutory Text:
+Con"
+sft_scenario_ppc_0062,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-124'],"What rule or requirement does [PPC Section 124] — ""Assaulting President, Governor, etc., with intent to compel or restra","Governing Provision:
+[PPC Section 124] — Assaulting President, Governor, etc., with intent to compel or restrain the exercise of any lawful power
+
+Sta"
+sft_scenario_ppc_0063,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-124A'],"What rule or requirement does [PPC Section 124A] — ""Sedition"" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 124A] — Sedition
+
+Statutory Text:
+Sedition. Whoever by words, either spoken or written, or by signs, or by visible r"
+sft_scenario_ppc_0064,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-125'],"What rule or requirement does [PPC Section 125] — ""Waging war against any Power in alliance with Pakistan"" — establish u","Governing Provision:
+[PPC Section 125] — Waging war against any Power in alliance with Pakistan
+
+Statutory Text:
+Waging war against any * Power in all"
+sft_scenario_ppc_0065,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-126'],"What rule or requirement does [PPC Section 126] — ""Committing depredation on territories of Power at peace with Pakistan","Governing Provision:
+[PPC Section 126] — Committing depredation on territories of Power at peace with Pakistan
+
+Statutory Text:
+Committing depredation"
+sft_scenario_ppc_0066,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-127'],"What rule or requirement does [PPC Section 127] — ""Receiving property taken by war or depredation mentioned in sections ","Governing Provision:
+[PPC Section 127] — Receiving property taken by war or depredation mentioned in sections 125 and 126
+
+Statutory Text:
+Receiving p"
+sft_scenario_ppc_0067,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-128'],"What rule or requirement does [PPC Section 128] — ""Public servant voluntarily allowing prisoner of State or war to escap","Governing Provision:
+[PPC Section 128] — Public servant voluntarily allowing prisoner of State or war to escape
+
+Statutory Text:
+Public servant volunt"
+sft_scenario_ppc_0068,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-129'],"What rule or requirement does [PPC Section 129] — ""Public servant negligently suffering such prisoner to escape"" — estab","Governing Provision:
+[PPC Section 129] — Public servant negligently suffering such prisoner to escape
+
+Statutory Text:
+Public servant negligently suff"
+sft_scenario_ppc_0069,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-130'],"What rule or requirement does [PPC Section 130] — ""Aiding escape of, rescuing or harbouring such prisoner"" — establish u","Governing Provision:
+[PPC Section 130] — Aiding escape of, rescuing or harbouring such prisoner
+
+Statutory Text:
+Aiding escape of, rescuing or harbour"
+sft_scenario_ppc_0070,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-131'],"What rule or requirement does [PPC Section 131] — ""Abetting mutiny, or attempting to seduce a soldier, sailor or airman ","Governing Provision:
+[PPC Section 131] — Abetting mutiny, or attempting to seduce a soldier, sailor or airman from his duty
+
+Statutory Text:
+Abetting "
+sft_scenario_ppc_0071,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-132'],"What rule or requirement does [PPC Section 132] — ""Abetment of mutiny, if mutiny is committed in consequence thereof"" — ","Governing Provision:
+[PPC Section 132] — Abetment of mutiny, if mutiny is committed in consequence thereof
+
+Statutory Text:
+Abetment of mutiny, if mut"
+sft_scenario_ppc_0073,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-134'],"What rule or requirement does [PPC Section 134] — ""Abetment of such assault, if the assault is committed"" — establish un","Governing Provision:
+[PPC Section 134] — Abetment of such assault, if the assault is committed
+
+Statutory Text:
+Abetment of such assault, if the assau"
+sft_scenario_ppc_0075,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-136'],"What rule or requirement does [PPC Section 136] — ""Harbouring deserter"" — establish under the Pakistan Penal Code?","Governing Provision:
+[PPC Section 136] — Harbouring deserter
+
+Statutory Text:
+Harbouring deserter. Whoever, except as hereinafter excepted, knowing or"
+sft_scenario_ppc_0076,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-137'],"What rule or requirement does [PPC Section 137] — ""Deserter concealed on board merchant vessel through negligence of mas","Governing Provision:
+[PPC Section 137] — Deserter concealed on board merchant vessel through negligence of master
+
+Statutory Text:
+Deserter concealed "
+sft_scenario_ppc_0077,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-138'],"What rule or requirement does [PPC Section 138] — ""Abetment of act of insubordination by soldier, sailor or airman"" — es","Governing Provision:
+[PPC Section 138] — Abetment of act of insubordination by soldier, sailor or airman
+
+Statutory Text:
+Abetment of act of insubordi"
+sft_scenario_ppc_0078,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-139'],"What rule or requirement does [PPC Section 139] — ""Persons subject to certain Acts"" — establish under the Pakistan Penal","Governing Provision:
+[PPC Section 139] — Persons subject to certain Acts
+
+Statutory Text:
+Persons subject to certain Acts. No person subject to the Pa"
+sft_scenario_ppc_0079,factual_scenario,ppc,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['ppc-140'],"What rule or requirement does [PPC Section 140] — ""Wearing garb or carrying token used by soldier, sailor or airman"" — e","Governing Provision:
+[PPC Section 140] — Wearing garb or carrying token used by soldier, sailor or airman
+
+Statutory Text:
+Wearing garb or carrying to"
+sft_scenario_constitution_0087,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-11'],"What rule or requirement does [Constitution Article 11] — ""Slavery, forced labour, etc., prohibited"" — establish under t","Governing Provision:
+[Constitution Article 11] — Slavery, forced labour, etc., prohibited
+
+Statutory Text:
+Slavery, forced labour, etc., prohibited. ("
+sft_scenario_constitution_0088,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-12'],"What rule or requirement does [Constitution Article 12] — ""Protection against retrospective punishment"" — establish unde","Governing Provision:
+[Constitution Article 12] — Protection against retrospective punishment
+
+Statutory Text:
+Protection against retrospective punishm"
+sft_scenario_constitution_0089,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-13'],"What rule or requirement does [Constitution Article 13] — ""Protection against double punishment and self-incrimination"" ","Governing Provision:
+[Constitution Article 13] — Protection against double punishment and self-incrimination
+
+Statutory Text:
+Protection against doubl"
+sft_scenario_constitution_0090,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-49'],"What rule or requirement does [Constitution Article 49] — ""Chairman or Speaker to act as, or perform functions of, Presi","Governing Provision:
+[Constitution Article 49] — Chairman or Speaker to act as, or perform functions of, President
+
+Statutory Text:
+Chairman or Speake"
+sft_scenario_constitution_0091,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-63'],"What rule or requirement does [Constitution Article 63] — ""Disqualifications for membership of Majlis-e-Shoora (Parliame","Governing Provision:
+[Constitution Article 63] — Disqualifications for membership of Majlis-e-Shoora (Parliament)
+
+Statutory Text:
+Disqualifications f"
+sft_scenario_constitution_0093,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-73'],"What rule or requirement does [Constitution Article 73] — ""Procedure with respect to Money Bills"" — establish under the ","Governing Provision:
+[Constitution Article 73] — Procedure with respect to Money Bills
+
+Statutory Text:
+Procedure with respect to Money Bills. (1) Not"
+sft_scenario_constitution_0094,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-81'],"What rule or requirement does [Constitution Article 81] — ""Expenditure charged upon Federal Consolidated Fund"" — establi","Governing Provision:
+[Constitution Article 81] — Expenditure charged upon Federal Consolidated Fund
+
+Statutory Text:
+Expenditure charged upon Federal "
+sft_scenario_constitution_0095,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-115'],"What rule or requirement does [Constitution Article 115] — ""Provincial Government’s consent required for financial measu","Governing Provision:
+[Constitution Article 115] — Provincial Government’s consent required for financial measures
+
+Statutory Text:
+Provincial Governme"
+sft_scenario_constitution_0096,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-121'],"What rule or requirement does [Constitution Article 121] — ""Expenditure charged upon Provincial Consolidated Fund"" — est","Governing Provision:
+[Constitution Article 121] — Expenditure charged upon Provincial Consolidated Fund
+
+Statutory Text:
+Expenditure charged upon Prov"
+sft_scenario_constitution_0097,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-162'],"What rule or requirement does [Constitution Article 162] — ""Prior sanction of President required to Bills affecting taxa","Governing Provision:
+[Constitution Article 162] — Prior sanction of President required to Bills affecting taxation in which Provinces are interested
+
+"
+sft_scenario_constitution_0098,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-165'],"What rule or requirement does [Constitution Article 165] — ""Exemption of certain public property from taxation"" — establ","Governing Provision:
+[Constitution Article 165] — Exemption of certain public property from taxation
+
+Statutory Text:
+Exemption of certain public prop"
+sft_scenario_constitution_0099,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-173'],"What rule or requirement does [Constitution Article 173] — ""Power to acquire property and to make contracts, etc"" — esta","Governing Provision:
+[Constitution Article 173] — Power to acquire property and to make contracts, etc
+
+Statutory Text:
+Power to acquire property and "
+sft_scenario_constitution_0100,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-185'],"What rule or requirement does [Constitution Article 185] — ""Appellate jurisdiction of the Supreme Court"" — establish und","Governing Provision:
+[Constitution Article 185] — Appellate jurisdiction of the Supreme Court
+
+Statutory Text:
+Appellate jurisdiction of the Supreme C"
+sft_scenario_constitution_0101,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-203DD'],"What rule or requirement does [Constitution Article 203DD] — ""Revisional and other jurisdiction of the Court"" — establis","Governing Provision:
+[Constitution Article 203DD] — Revisional and other jurisdiction of the Court
+
+Statutory Text:
+Revisional and other jurisdiction "
+sft_scenario_constitution_0102,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-203E'],"What rule or requirement does [Constitution Article 203E] — ""Powers and procedure of the Court"" — establish under the Co","Governing Provision:
+[Constitution Article 203E] — Powers and procedure of the Court
+
+Statutory Text:
+Powers and procedure of the Court. (1) For the p"
+sft_scenario_constitution_0103,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-203F'],"What rule or requirement does [Constitution Article 203F] — ""Appeal to Supreme Court"" — establish under the Constitution","Governing Provision:
+[Constitution Article 203F] — Appeal to Supreme Court
+
+Statutory Text:
+Appeal to Supreme Court. (1) Any party to any proceedings "
+sft_scenario_constitution_0105,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-224'],"What rule or requirement does [Constitution Article 224] — ""Time of Election and bye-election"" — establish under the Con","Governing Provision:
+[Constitution Article 224] — Time of Election and bye-election
+
+Statutory Text:
+Time of Election and bye-election. (1) A general "
+sft_scenario_constitution_0106,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-233'],"What rule or requirement does [Constitution Article 233] — ""Power to suspend Fundamental Rights, etc., during emergency ","Governing Provision:
+[Constitution Article 233] — Power to suspend Fundamental Rights, etc., during emergency period
+
+Statutory Text:
+Power to suspend"
+sft_scenario_constitution_0107,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-248'],"What rule or requirement does [Constitution Article 248] — ""Protection to President, Governor, Minister, etc"" — establis","Governing Provision:
+[Constitution Article 248] — Protection to President, Governor, Minister, etc
+
+Statutory Text:
+Protection to President, Governor,"
+sft_scenario_constitution_0108,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-264'],"What rule or requirement does [Constitution Article 264] — ""Effect of repeal of laws"" — establish under the Constitution","Governing Provision:
+[Constitution Article 264] — Effect of repeal of laws
+
+Statutory Text:
+Effect of repeal of laws. Where a law is repealed, or is d"
+sft_scenario_constitution_0109,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-270A'],"What rule or requirement does [Constitution Article 270A] — ""Affirmation of President’s Orders, etc"" — establish under t","Governing Provision:
+[Constitution Article 270A] — Affirmation of President’s Orders, etc
+
+Statutory Text:
+Affirmation of President’s Orders, etc. (1)"
+sft_scenario_constitution_0110,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-271'],"What rule or requirement does [Constitution Article 271] — ""First National Assembly"" — establish under the Constitution ","Governing Provision:
+[Constitution Article 271] — First National Assembly
+
+Statutory Text:
+First National Assembly. (1) Notwithstanding anything conta"
+sft_scenario_constitution_0111,factual_scenario,constitution,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['constitution-273'],"What rule or requirement does [Constitution Article 273] — ""First Provincial Assembly"" — establish under the Constitutio","Governing Provision:
+[Constitution Article 273] — First Provincial Assembly
+
+Statutory Text:
+First Provincial Assembly. (1) Notwithstanding anything c"
+sft_scenario_peca_0112,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-2B'],"What rule or requirement does [PECA Section 2B] — ""Powers and functions of the Authority"" — establish under the Preventi","Governing Provision:
+[PECA Section 2B] — Powers and functions of the Authority
+
+Statutory Text:
+Powers and functions of the Authority. (1) In addition"
+sft_scenario_peca_0113,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-2E'],"What rule or requirement does [PECA Section 2E] — ""Removal of Chairperson and members"" — establish under the Prevention ","Governing Provision:
+[PECA Section 2E] — Removal of Chairperson and members
+
+Statutory Text:
+Removal of Chairperson and members. (1) The Federal Gover"
+sft_scenario_peca_0114,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-2T'],"What rule or requirement does [PECA Section 2T] — ""Social Media Complaint Council"" — establish under the Prevention of E","Governing Provision:
+[PECA Section 2T] — Social Media Complaint Council
+
+Statutory Text:
+Social Media Complaint Council, (1) The Federal Government sh"
+sft_scenario_peca_0115,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-2V'],"What rule or requirement does [PECA Section 2V] — ""Tribunals"" — establish under the Prevention of Electronic Crimes Act,","Governing Provision:
+[PECA Section 2V] — Tribunals
+
+Statutory Text:
+Tribunals. (1) The Federal Government may, by notification in the official gazette"
+sft_scenario_peca_0134,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-21'],"What rule or requirement does [PECA Section 21] — ""Offences against modesty of a natural person and minor"" — establish u","Governing Provision:
+[PECA Section 21] — Offences against modesty of a natural person and minor
+
+Statutory Text:
+Offences against modesty of a natural"
+sft_scenario_peca_0135,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-22'],"What rule or requirement does [PECA Section 22] — ""Child pornography"" — establish under the Prevention of Electronic Cri","Governing Provision:
+[PECA Section 22] — Child pornography
+
+Statutory Text:
+Child pornography.— (1) Whoever intentionally produces, offers or makes av"
+sft_scenario_peca_0136,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-22A'],"What rule or requirement does [PECA Section 22A] — ""Online grooming, solicitation and cyber enticement"" — establish unde","Governing Provision:
+[PECA Section 22A] — Online grooming, solicitation and cyber enticement
+
+Statutory Text:
+Online grooming, solicitation and cyber "
+sft_scenario_peca_0137,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-22B'],"What rule or requirement does [PECA Section 22B] — ""Commercial sexual exploitation of children"" — establish under the Pr","Governing Provision:
+[PECA Section 22B] — Commercial sexual exploitation of children
+
+Statutory Text:
+Commercial sexual exploitation of children.—Subj"
+sft_scenario_peca_0138,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-22C'],"What rule or requirement does [PECA Section 22C] — ""Use of information system for kidnapping, abduction or trafficking o","Governing Provision:
+[PECA Section 22C] — Use of information system for kidnapping, abduction or trafficking of minor
+
+Statutory Text:
+Use of informat"
+sft_scenario_peca_0140,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-24'],"What rule or requirement does [PECA Section 24] — ""Cyber stalking"" — establish under the Prevention of Electronic Crimes","Governing Provision:
+[PECA Section 24] — Cyber stalking
+
+Statutory Text:
+Cyber stalking.— (1) A person commits the offence of cyber stalking who, with"
+sft_scenario_peca_0141,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-24A'],"What rule or requirement does [PECA Section 24A] — ""Cyberbullying"" — establish under the Prevention of Electronic Crimes","Governing Provision:
+[PECA Section 24A] — Cyberbullying
+
+Statutory Text:
+Cyberbullying. (1) A person commits the offence of cyberbullying who, with in"
+sft_scenario_peca_0142,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-25'],"What rule or requirement does [PECA Section 25] — ""Spamming"" — establish under the Prevention of Electronic Crimes Act, ","Governing Provision:
+[PECA Section 25] — Spamming
+
+Statutory Text:
+Spamming.— (1) A person commits the offence of spamming, who with intent transmits "
+sft_scenario_peca_0144,factual_scenario,peca,standalone,NEEDS_LEGAL_REVIEW,WARNING,CATEGORY_MISALIGNMENT,"Assigned category is 'factual_scenario', but input prompt is an abstract statutory rule query ('What rule or requirement does [Section] establish...'). Should be categorized as statutory_rule or rewritten with a substantive fact pattern.",RECLASSIFY_OR_EXPAND_SCENARIO,VALID,GROUNDED,VERIFIED,CATEGORY_MISALIGNMENT,COMPLETE,NOT_APPLICABLE,['peca-26A'],"What rule or requirement does [PECA Section 26A] — ""Punishment for false and fake information"" — establish under the Pre","Governing Provision:
+[PECA Section 26A] — Punishment for false and fake information
+
+Statutory Text:
+Punishment for false and fake information.—Whoeve"

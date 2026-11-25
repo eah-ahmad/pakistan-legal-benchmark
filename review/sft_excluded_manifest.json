@@ -1,0 +1,1189 @@
+{
+  "manifest_date": "2026-11-24",
+  "description": "Exclusion manifest of SFT candidate records held out from training to avoid benchmark evaluation contamination.",
+  "original_dataset": "review\\sft_candidates_full.jsonl",
+  "total_original_records": 766,
+  "clean_records_count": 725,
+  "excluded_records_count": 41,
+  "partition_invariant": "725 clean + 41 excluded = 766 total",
+  "review_status_preservation": "All clean and excluded records preserve original review_status 'PENDING_LEGAL_REVIEW'. None are legally approved.",
+  "excluded_candidates": [
+    {
+      "sft_id": "sft_rule_constitution_0103",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-9",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "9",
+          "title": "Security of person"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_018",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Save in accordance with law",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Save in accordance with law') which constitutes the sole discriminating fact of benchmark question dev_rule_const_018. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_constitution_0105",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-10",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "10",
+          "title": "Safeguards as to arrest and detention"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_019",
+          "dev_category": "statutory_rule",
+          "tested_fact": "The right to consult and be defended by a legal practitioner of his choice",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('The right to consult and be defended by a legal practitioner of his choice') which constitutes the sole discriminating fact of benchmark question dev_rule_const_019. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_constitution_0106",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-10A",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "10A",
+          "title": "Right to fair trial"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_020",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Right to fair trial for civil rights and criminal charges",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Right to fair trial for civil rights and criminal charges') which constitutes the sole discriminating fact of benchmark question dev_rule_const_020. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_constitution_0110",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-14",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "14",
+          "title": "Inviolability of dignity of man, etc"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_021",
+          "dev_category": "statutory_rule",
+          "tested_fact": "No person shall be subjected to torture for the purpose of extracting evidence",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('No person shall be subjected to torture for the purpose of extracting evidence') which constitutes the sole discriminating fact of benchmark question dev_rule_const_021. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_constitution_0115",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-19",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "19",
+          "title": "Freedom of speech, etc"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_mhop_ft_053",
+          "dev_category": "multi_hop",
+          "tested_fact": "Under Article 19 of the Constitution, freedom of speech, expression, and press is expressly \"subject to any reasonable restrictions imposed by law in ",
+          "reasoning": "SFT rule provides the full text of Article 19, including the exact qualification on reasonable restrictions in the interest of the glory of Islam, integrity, security or defence of Pakistan, public order, and morality. Benchmark question dev_mhop_ft_053 specifically evaluates this exact qualification (cosine similarity = 0.9098). To maintain rigorous evaluation hygiene and prevent direct prompt/answer memorization, this candidate is excluded from training."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_constitution_0116",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-19A",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "19A",
+          "title": "Right to information"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_024",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Subject to regulation and reasonable restrictions imposed by law",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Subject to regulation and reasonable restrictions imposed by law') which constitutes the sole discriminating fact of benchmark question dev_rule_const_024. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_constitution_0123",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-25A",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "25A",
+          "title": "Right to education"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_015",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Five to sixteen years",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Five to sixteen years') which constitutes the sole discriminating fact of benchmark question dev_rule_const_015. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_constitution_0149",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-51",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "51",
+          "title": "National Assembly"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_016",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Three hundred and thirty-six seats",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Three hundred and thirty-six seats') which constitutes the sole discriminating fact of benchmark question dev_rule_const_016. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_peca_0191",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-3",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "3",
+          "title": "Unauthorized access to information system or data"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_025",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to three months, or fine up to fifty thousand rupees, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Imprisonment up to three months, or fine up to fifty thousand rupees, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_025. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_peca_0192",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-4",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "4",
+          "title": "Unauthorized copying or transmission of data"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_030",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to six months, or fine up to one hundred thousand rupees, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Imprisonment up to six months, or fine up to one hundred thousand rupees, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_030. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_peca_0198",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-10",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "10",
+          "title": "Cyber terrorism"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_027",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Fourteen years, or fine up to fifty million rupees, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Fourteen years, or fine up to fifty million rupees, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_027. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_rule_peca_0199",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-11",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "11",
+          "title": "Hate speech"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_026",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Seven years, or fine, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Seven years, or fine, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_026. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_scenario_ppc_0080",
+      "category": "factual_scenario",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "ppc-143",
+          "law": "ppc",
+          "law_name": "Pakistan Penal Code",
+          "provision_type": "Section",
+          "number": "143",
+          "title": "Punishment"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_ppc_005",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to six months, or fine, or both",
+          "reasoning": "SFT factual scenario recites the governing provision and its penalty text ('Imprisonment up to six months, or fine, or both'), leaking the specific answer tested by benchmark rule question dev_rule_ppc_005."
+        }
+      ],
+      "substantive_finding": "SCENARIO_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_scenario_constitution_0086",
+      "category": "factual_scenario",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-10",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "10",
+          "title": "Safeguards as to arrest and detention"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_019",
+          "dev_category": "statutory_rule",
+          "tested_fact": "The right to consult and be defended by a legal practitioner of his choice",
+          "reasoning": "SFT factual scenario recites the governing provision and its penalty text ('The right to consult and be defended by a legal practitioner of his choice'), leaking the specific answer tested by benchmark rule question dev_rule_const_019."
+        }
+      ],
+      "substantive_finding": "SCENARIO_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_scenario_peca_0116",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-3",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "3",
+          "title": "Unauthorized access to information system or data"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_025",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to three months, or fine up to fifty thousand rupees, or both",
+          "reasoning": "SFT factual scenario recites the governing provision and its penalty text ('Imprisonment up to three months, or fine up to fifty thousand rupees, or both'), leaking the specific answer tested by benchmark rule question dev_rule_peca_025."
+        }
+      ],
+      "substantive_finding": "SCENARIO_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_scenario_peca_0117",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-4",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "4",
+          "title": "Unauthorized copying or transmission of data"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_030",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to six months, or fine up to one hundred thousand rupees, or both",
+          "reasoning": "SFT factual scenario recites the governing provision and its penalty text ('Imprisonment up to six months, or fine up to one hundred thousand rupees, or both'), leaking the specific answer tested by benchmark rule question dev_rule_peca_030."
+        }
+      ],
+      "substantive_finding": "SCENARIO_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_scenario_peca_0123",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-10",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "10",
+          "title": "Cyber terrorism"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_027",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Fourteen years, or fine up to fifty million rupees, or both",
+          "reasoning": "SFT factual scenario recites the governing provision and its penalty text ('Fourteen years, or fine up to fifty million rupees, or both'), leaking the specific answer tested by benchmark rule question dev_rule_peca_027."
+        }
+      ],
+      "substantive_finding": "SCENARIO_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_scenario_peca_0124",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-11",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "11",
+          "title": "Hate speech"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_026",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Seven years, or fine, or both",
+          "reasoning": "SFT factual scenario recites the governing provision and its penalty text ('Seven years, or fine, or both'), leaking the specific answer tested by benchmark rule question dev_rule_peca_026."
+        }
+      ],
+      "substantive_finding": "SCENARIO_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_scenario_peca_0127",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-14",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "14",
+          "title": "Electronic fraud"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_028",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to two years, or fine up to ten million rupees, or both",
+          "reasoning": "SFT factual scenario recites the governing provision and its penalty text ('Imprisonment up to two years, or fine up to ten million rupees, or both'), leaking the specific answer tested by benchmark rule question dev_rule_peca_028."
+        }
+      ],
+      "substantive_finding": "SCENARIO_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_scenario_peca_0129",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-16",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "16",
+          "title": "Unauthorized use of identity information"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_029",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to three years, or fine up to five million rupees, or both",
+          "reasoning": "SFT factual scenario recites the governing provision and its penalty text ('Imprisonment up to three years, or fine up to five million rupees, or both'), leaking the specific answer tested by benchmark rule question dev_rule_peca_029."
+        }
+      ],
+      "substantive_finding": "SCENARIO_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_multihop_ppc_0070",
+      "category": "multi_hop",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "ppc-141",
+          "law": "ppc",
+          "law_name": "Pakistan Penal Code",
+          "provision_type": "Section",
+          "number": "141",
+          "title": "Unlawful assembly"
+        },
+        {
+          "chunk_id": "ppc-142",
+          "law": "ppc",
+          "law_name": "Pakistan Penal Code",
+          "provision_type": "Section",
+          "number": "142",
+          "title": "Being member of unlawful assembly"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_ppc_006",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Five or more persons",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_ppc_006."
+        }
+      ],
+      "substantive_finding": "MULTIHOP_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_multihop_ppc_0071",
+      "category": "multi_hop",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "ppc-143",
+          "law": "ppc",
+          "law_name": "Pakistan Penal Code",
+          "provision_type": "Section",
+          "number": "143",
+          "title": "Punishment"
+        },
+        {
+          "chunk_id": "ppc-144",
+          "law": "ppc",
+          "law_name": "Pakistan Penal Code",
+          "provision_type": "Section",
+          "number": "144",
+          "title": "Joining unlawful assembly, armed with deadly weapon"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_ppc_005",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to six months, or fine, or both",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_ppc_005."
+        }
+      ],
+      "substantive_finding": "MULTIHOP_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_multihop_constitution_0084",
+      "category": "multi_hop",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-8",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "8",
+          "title": "Laws inconsistent with or in derogation of Fundamental Rights to be void"
+        },
+        {
+          "chunk_id": "constitution-9",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "9",
+          "title": "Security of person"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_018",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Save in accordance with law",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_const_018."
+        }
+      ],
+      "substantive_finding": "MULTIHOP_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_multihop_constitution_0085",
+      "category": "multi_hop",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-9A",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "9A",
+          "title": "Clean and healthy environment"
+        },
+        {
+          "chunk_id": "constitution-10",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "10",
+          "title": "Safeguards as to arrest and detention"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_019",
+          "dev_category": "statutory_rule",
+          "tested_fact": "The right to consult and be defended by a legal practitioner of his choice",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_const_019."
+        }
+      ],
+      "substantive_finding": "MULTIHOP_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_multihop_constitution_0088",
+      "category": "multi_hop",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-14",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "14",
+          "title": "Inviolability of dignity of man, etc"
+        },
+        {
+          "chunk_id": "constitution-15",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "15",
+          "title": "Freedom of movement, etc"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_021",
+          "dev_category": "statutory_rule",
+          "tested_fact": "No person shall be subjected to torture for the purpose of extracting evidence",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_const_021."
+        }
+      ],
+      "substantive_finding": "MULTIHOP_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_multihop_peca_0246",
+      "category": "multi_hop",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-3",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "3",
+          "title": "Unauthorized access to information system or data"
+        },
+        {
+          "chunk_id": "peca-4",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "4",
+          "title": "Unauthorized copying or transmission of data"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_025",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to three months, or fine up to fifty thousand rupees, or both",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_peca_025."
+        },
+        {
+          "dev_id": "dev_rule_peca_030",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to six months, or fine up to one hundred thousand rupees, or both",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_peca_030."
+        }
+      ],
+      "substantive_finding": "MULTIHOP_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_multihop_peca_0250",
+      "category": "multi_hop",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-11",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "11",
+          "title": "Hate speech"
+        },
+        {
+          "chunk_id": "peca-12",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "12",
+          "title": "Recruitment, funding and planning of terrorism"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_026",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Seven years, or fine, or both",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_peca_026."
+        }
+      ],
+      "substantive_finding": "MULTIHOP_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_multihop_peca_0252",
+      "category": "multi_hop",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-15",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "15",
+          "title": "Making, obtaining, or supplying device for use in offence"
+        },
+        {
+          "chunk_id": "peca-16",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "16",
+          "title": "Unauthorized use of identity information"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_029",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to three years, or fine up to five million rupees, or both",
+          "reasoning": "SFT multi-hop candidate recites the statutory text and consequence of the cited section, which contains the exact fact tested by benchmark rule question dev_rule_peca_029."
+        }
+      ],
+      "substantive_finding": "MULTIHOP_PROVISION_OVERLAP",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0131",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-9",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "9",
+          "title": "Security of person"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_018",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Save in accordance with law",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Save in accordance with law') which constitutes the sole discriminating fact of benchmark question dev_rule_const_018. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0133",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-10",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "10",
+          "title": "Safeguards as to arrest and detention"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_019",
+          "dev_category": "statutory_rule",
+          "tested_fact": "The right to consult and be defended by a legal practitioner of his choice",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('The right to consult and be defended by a legal practitioner of his choice') which constitutes the sole discriminating fact of benchmark question dev_rule_const_019. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0134",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-10A",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "10A",
+          "title": "Right to fair trial"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_020",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Right to fair trial for civil rights and criminal charges",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Right to fair trial for civil rights and criminal charges') which constitutes the sole discriminating fact of benchmark question dev_rule_const_020. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0138",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-14",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "14",
+          "title": "Inviolability of dignity of man, etc"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_021",
+          "dev_category": "statutory_rule",
+          "tested_fact": "No person shall be subjected to torture for the purpose of extracting evidence",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('No person shall be subjected to torture for the purpose of extracting evidence') which constitutes the sole discriminating fact of benchmark question dev_rule_const_021. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0144",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-19A",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "19A",
+          "title": "Right to information"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_024",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Subject to regulation and reasonable restrictions imposed by law",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Subject to regulation and reasonable restrictions imposed by law') which constitutes the sole discriminating fact of benchmark question dev_rule_const_024. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0151",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-25A",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "25A",
+          "title": "Right to education"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_015",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Five to sixteen years",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Five to sixteen years') which constitutes the sole discriminating fact of benchmark question dev_rule_const_015. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0177",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "constitution-51",
+          "law": "constitution",
+          "law_name": "Constitution of Pakistan",
+          "provision_type": "Article",
+          "number": "51",
+          "title": "National Assembly"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_const_016",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Three hundred and thirty-six seats",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Three hundred and thirty-six seats') which constitutes the sole discriminating fact of benchmark question dev_rule_const_016. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_peca_0240",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-3",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "3",
+          "title": "Unauthorized access to information system or data"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_025",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to three months, or fine up to fifty thousand rupees, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Imprisonment up to three months, or fine up to fifty thousand rupees, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_025. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_peca_0241",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-4",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "4",
+          "title": "Unauthorized copying or transmission of data"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_030",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to six months, or fine up to one hundred thousand rupees, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Imprisonment up to six months, or fine up to one hundred thousand rupees, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_030. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_peca_0247",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-10",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "10",
+          "title": "Cyber terrorism"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_027",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Fourteen years, or fine up to fifty million rupees, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Fourteen years, or fine up to fifty million rupees, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_027. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_peca_0248",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-11",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "11",
+          "title": "Hate speech"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_026",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Seven years, or fine, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Seven years, or fine, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_026. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_peca_0251",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-14",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "14",
+          "title": "Electronic fraud"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_028",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to two years, or fine up to ten million rupees, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Imprisonment up to two years, or fine up to ten million rupees, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_028. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    },
+    {
+      "sft_id": "sft_grounded_peca_0253",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "expected_citations": [
+        {
+          "chunk_id": "peca-16",
+          "law": "peca",
+          "law_name": "Prevention of Electronic Crimes Act, 2016",
+          "provision_type": "Section",
+          "number": "16",
+          "title": "Unauthorized use of identity information"
+        }
+      ],
+      "conflicting_benchmark_questions": [
+        {
+          "dev_id": "dev_rule_peca_029",
+          "dev_category": "statutory_rule",
+          "tested_fact": "Imprisonment up to three years, or fine up to five million rupees, or both",
+          "reasoning": "SFT candidate explicitly recites the exact penalty/threshold ('Imprisonment up to three years, or fine up to five million rupees, or both') which constitutes the sole discriminating fact of benchmark question dev_rule_peca_029. Retaining this candidate in training would directly contaminate the benchmark measurement for this provision."
+        }
+      ],
+      "substantive_finding": "DIRECT_STATUTORY_RULE_LEAKAGE",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "action": "EXCLUDE_FROM_TRAINING"
+    }
+  ]
+}

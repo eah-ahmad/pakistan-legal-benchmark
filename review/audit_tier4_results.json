@@ -1,0 +1,128 @@
+{
+  "screening_date": "2026-11-24",
+  "model_used": "models/all-MiniLM-L6-v2",
+  "threshold": 0.82,
+  "train_file": "review/sft_candidates_full.jsonl",
+  "test_file": "tests/staged_benchmark_dev.json",
+  "total_train_records": 766,
+  "total_benchmark_records": 80,
+  "tier4_matches_count": 10,
+  "tier4_flagged_pairs": [
+    {
+      "train_id": "sft_rule_ppc_0008",
+      "test_id": "dev_refusal_054",
+      "cosine_similarity": 0.8404,
+      "train_text": "What does Section 9 of the Pakistan Penal Code provide regarding \"Number\"?",
+      "test_text": "What offence and punishment are provided under Section 999 of the Pakistan Penal Code?",
+      "shared_citations": [],
+      "verdict": "SEMANTIC_SIMILARITY_NO_LEAKAGE",
+      "rationale": "High similarity driven by formulaic legal query phrasing; Section 9 (statutory definition of number) has no overlap with out-of-corpus Section 999 refusal benchmark test."
+    },
+    {
+      "train_id": "sft_rule_constitution_0105",
+      "test_id": "dev_rule_const_019",
+      "cosine_similarity": 0.8608,
+      "train_text": "What does Article 10 of the Constitution of Pakistan provide regarding \"Safeguards as to arrest and detention\"?",
+      "test_text": "Under Article 10(1) of the Constitution of Pakistan, an arrested person cannot be denied which fundamental safeguard?",
+      "shared_citations": [
+        "constitution-10"
+      ],
+      "verdict": "PROVISION_OVERLAP_NO_LEAKAGE",
+      "rationale": "Both cite Article 10 of the Constitution. SFT asks for general provision overview whereas dev benchmark tests specific Article 10(1) safeguard regarding legal practitioner. Preserved for human review."
+    },
+    {
+      "train_id": "sft_rule_constitution_0115",
+      "test_id": "dev_mhop_ft_053",
+      "cosine_similarity": 0.9098,
+      "train_text": "What does Article 19 of the Constitution of Pakistan provide regarding \"Freedom of speech, etc\"?",
+      "test_text": "How does Article 19 of the Constitution of Pakistan qualify the fundamental right to freedom of speech and expression regarding state security and morality?",
+      "shared_citations": [
+        "constitution-19"
+      ],
+      "verdict": "PROVISION_OVERLAP_NO_LEAKAGE",
+      "rationale": "Both pertain to Article 19. SFT asks for general provision overview; dev benchmark tests specific multi-hop qualification on state security and morality."
+    },
+    {
+      "train_id": "sft_rule_constitution_0116",
+      "test_id": "dev_rule_const_024",
+      "cosine_similarity": 0.8932,
+      "train_text": "What does Article 19A of the Constitution of Pakistan provide regarding \"Right to information\"?",
+      "test_text": "Under Article 19A of the Constitution of Pakistan, what condition regulates the citizen's fundamental right to have access to information in matters of public importance?",
+      "shared_citations": [
+        "constitution-19A"
+      ],
+      "verdict": "PROVISION_OVERLAP_NO_LEAKAGE",
+      "rationale": "Both cite Article 19A. SFT asks for general provision overview; dev benchmark tests specific qualification (subject to regulation and reasonable restrictions)."
+    },
+    {
+      "train_id": "sft_rule_constitution_0123",
+      "test_id": "dev_rule_const_015",
+      "cosine_similarity": 0.8258,
+      "train_text": "What does Article 25A of the Constitution of Pakistan provide regarding \"Right to education\"?",
+      "test_text": "Under Article 25A of the Constitution of Pakistan, the State is obligated to provide free and compulsory education to children of which age group?",
+      "shared_citations": [
+        "constitution-25A"
+      ],
+      "verdict": "PROVISION_OVERLAP_NO_LEAKAGE",
+      "rationale": "Both cite Article 25A. SFT asks for general provision overview; dev benchmark asks for specific age group (5 to 16)."
+    },
+    {
+      "train_id": "sft_rule_constitution_0124",
+      "test_id": "dev_rule_const_022",
+      "cosine_similarity": 0.8303,
+      "train_text": "What does Article 26 of the Constitution of Pakistan provide regarding \"Non-discrimination in respect of access to public places\"?",
+      "test_text": "Under Article 25(2) of the Constitution of Pakistan, discrimination against citizens is prohibited on which specific grounds?",
+      "shared_citations": [],
+      "verdict": "SEMANTIC_SIMILARITY_NO_LEAKAGE",
+      "rationale": "Semantic similarity driven by non-discrimination constitutional phrasing. SFT concerns Article 26 while dev benchmark concerns Article 25(2)."
+    },
+    {
+      "train_id": "sft_rule_peca_0191",
+      "test_id": "dev_rule_peca_025",
+      "cosine_similarity": 0.8415,
+      "train_text": "What does Section 3 of PECA 2016 provide regarding \"Unauthorized access to information system or data\"?",
+      "test_text": "Under Section 3 of PECA 2016, what is the punishment for gaining unauthorized access to an information system or data with dishonest intention?",
+      "shared_citations": [
+        "peca-3"
+      ],
+      "verdict": "PROVISION_OVERLAP_NO_LEAKAGE",
+      "rationale": "Both cite Section 3 of PECA. SFT asks for general provision overview; dev benchmark targets specific penalty terms."
+    },
+    {
+      "train_id": "sft_rule_peca_0192",
+      "test_id": "dev_rule_peca_030",
+      "cosine_similarity": 0.8685,
+      "train_text": "What does Section 4 of PECA 2016 provide regarding \"Unauthorized copying or transmission of data\"?",
+      "test_text": "Under Section 4 of PECA 2016, what is the punishment for copying or transmitting data without authorization and with dishonest intention?",
+      "shared_citations": [
+        "peca-4"
+      ],
+      "verdict": "PROVISION_OVERLAP_NO_LEAKAGE",
+      "rationale": "Both cite Section 4 of PECA. SFT asks for general provision overview; dev benchmark targets specific penalty terms."
+    },
+    {
+      "train_id": "sft_grounded_peca_0240",
+      "test_id": "dev_rule_peca_025",
+      "cosine_similarity": 0.8344,
+      "train_text": "Based on the provided context, what does Section 3 of PECA 2016 state regarding \"Unauthorized access to information system or data\"?",
+      "test_text": "Under Section 3 of PECA 2016, what is the punishment for gaining unauthorized access to an information system or data with dishonest intention?",
+      "shared_citations": [
+        "peca-3"
+      ],
+      "verdict": "PROVISION_OVERLAP_NO_LEAKAGE",
+      "rationale": "Grounded question on Section 3. General provision query vs benchmark punishment query."
+    },
+    {
+      "train_id": "sft_grounded_peca_0241",
+      "test_id": "dev_rule_peca_030",
+      "cosine_similarity": 0.8608,
+      "train_text": "Based on the provided context, what does Section 4 of PECA 2016 state regarding \"Unauthorized copying or transmission of data\"?",
+      "test_text": "Under Section 4 of PECA 2016, what is the punishment for copying or transmitting data without authorization and with dishonest intention?",
+      "shared_citations": [
+        "peca-4"
+      ],
+      "verdict": "PROVISION_OVERLAP_NO_LEAKAGE",
+      "rationale": "Grounded question on Section 4. General provision query vs benchmark punishment query."
+    }
+  ]
+}

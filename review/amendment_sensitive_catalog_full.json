@@ -1,0 +1,1039 @@
+{
+  "total": 74,
+  "records": [
+    {
+      "id": "sft_grefusal_constitution_0040",
+      "category": "grounded_refusal",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [],
+      "provision_titles": []
+    },
+    {
+      "id": "sft_grefusal_peca_0070",
+      "category": "grounded_refusal",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [],
+      "provision_titles": []
+    },
+    {
+      "id": "sft_grounded_constitution_0128",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-6"
+      ],
+      "provision_titles": [
+        "High treason"
+      ]
+    },
+    {
+      "id": "sft_grounded_constitution_0141",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-17"
+      ],
+      "provision_titles": [
+        "Freedom of association"
+      ]
+    },
+    {
+      "id": "sft_grounded_constitution_0195",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-68"
+      ],
+      "provision_titles": [
+        "Restriction on discussion in Majlis-e-Shoora (Parliament)"
+      ]
+    },
+    {
+      "id": "sft_grounded_constitution_0204",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-78"
+      ],
+      "provision_titles": [
+        "Federal Consolidated Fund and Public Account"
+      ]
+    },
+    {
+      "id": "sft_grounded_constitution_0207",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-81"
+      ],
+      "provision_titles": [
+        "Expenditure charged upon Federal Consolidated Fund"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0216",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2A"
+      ],
+      "provision_titles": [
+        "Establishment of the Authority"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0217",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2B"
+      ],
+      "provision_titles": [
+        "Powers and functions of the Authority"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0218",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2C"
+      ],
+      "provision_titles": [
+        "Complaint to the Authority on fake information"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0219",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2D"
+      ],
+      "provision_titles": [
+        "Composition of the Authority"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0220",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2E"
+      ],
+      "provision_titles": [
+        "Removal of Chairperson and members"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0221",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2F"
+      ],
+      "provision_titles": [
+        "Meetings of the Authority, etc"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0222",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2G"
+      ],
+      "provision_titles": [
+        "Powers and functions of the Chairperson"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0223",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2H"
+      ],
+      "provision_titles": [
+        "Chairperson and members not to engage themselves in certain business, etc"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0224",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2I"
+      ],
+      "provision_titles": [
+        "Officers, employees, etc"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0225",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2J"
+      ],
+      "provision_titles": [
+        "Officers, etc. deemed to be public servants"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0226",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2K"
+      ],
+      "provision_titles": [
+        "Fund"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0227",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2L"
+      ],
+      "provision_titles": [
+        "Budget"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0228",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2M"
+      ],
+      "provision_titles": [
+        "Accounts and audit"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0229",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2N"
+      ],
+      "provision_titles": [
+        "Annual report"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0230",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2O"
+      ],
+      "provision_titles": [
+        "Power of the Federal Government to Issue directives"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0231",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2P"
+      ],
+      "provision_titles": [
+        "Indemnity"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0232",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2Q"
+      ],
+      "provision_titles": [
+        "Enlistment"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0233",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2R"
+      ],
+      "provision_titles": [
+        "Unlawful or offensive online content"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0234",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2S"
+      ],
+      "provision_titles": [
+        "Handling of complaints by social media platforms"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0235",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2T"
+      ],
+      "provision_titles": [
+        "Social Media Complaint Council"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0236",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2U"
+      ],
+      "provision_titles": [
+        "Violation or non-implementation"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0237",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2V"
+      ],
+      "provision_titles": [
+        "Tribunals"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0238",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2W"
+      ],
+      "provision_titles": [
+        "Jurisdiction of the Tribunal"
+      ]
+    },
+    {
+      "id": "sft_grounded_peca_0239",
+      "category": "grounded_qa",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2X"
+      ],
+      "provision_titles": [
+        "Appeal against decisions of the Tribunal"
+      ]
+    },
+    {
+      "id": "sft_multihop_constitution_0178",
+      "category": "multi_hop",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-181",
+        "constitution-182"
+      ],
+      "provision_titles": [
+        "Acting Judges",
+        "Appointment of ad-hoc Judges"
+      ]
+    },
+    {
+      "id": "sft_multihop_constitution_0194",
+      "category": "multi_hop",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-204",
+        "constitution-205"
+      ],
+      "provision_titles": [
+        "Contempt of Court",
+        "Remuneration etc., of Judges"
+      ]
+    },
+    {
+      "id": "sft_multihop_peca_0256",
+      "category": "multi_hop",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-22A",
+        "peca-22B"
+      ],
+      "provision_titles": [
+        "Online grooming, solicitation and cyber enticement",
+        "Commercial sexual exploitation of children"
+      ]
+    },
+    {
+      "id": "sft_multihop_peca_0257",
+      "category": "multi_hop",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-22C"
+      ],
+      "provision_titles": [
+        "Use of information system for kidnapping, abduction or trafficking of minor"
+      ]
+    },
+    {
+      "id": "sft_multihop_peca_0258",
+      "category": "multi_hop",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-24A"
+      ],
+      "provision_titles": [
+        "Cyberbullying"
+      ]
+    },
+    {
+      "id": "sft_rule_constitution_0100",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-6"
+      ],
+      "provision_titles": [
+        "High treason"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0167",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2A"
+      ],
+      "provision_titles": [
+        "Establishment of the Authority"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0168",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2B"
+      ],
+      "provision_titles": [
+        "Powers and functions of the Authority"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0169",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2C"
+      ],
+      "provision_titles": [
+        "Complaint to the Authority on fake information"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0170",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2D"
+      ],
+      "provision_titles": [
+        "Composition of the Authority"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0171",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2E"
+      ],
+      "provision_titles": [
+        "Removal of Chairperson and members"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0172",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2F"
+      ],
+      "provision_titles": [
+        "Meetings of the Authority, etc"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0173",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2G"
+      ],
+      "provision_titles": [
+        "Powers and functions of the Chairperson"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0174",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2H"
+      ],
+      "provision_titles": [
+        "Chairperson and members not to engage themselves in certain business, etc"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0175",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2I"
+      ],
+      "provision_titles": [
+        "Officers, employees, etc"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0176",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2J"
+      ],
+      "provision_titles": [
+        "Officers, etc. deemed to be public servants"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0177",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2K"
+      ],
+      "provision_titles": [
+        "Fund"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0178",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2L"
+      ],
+      "provision_titles": [
+        "Budget"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0179",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2M"
+      ],
+      "provision_titles": [
+        "Accounts and audit"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0180",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2N"
+      ],
+      "provision_titles": [
+        "Annual report"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0181",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2O"
+      ],
+      "provision_titles": [
+        "Power of the Federal Government to Issue directives"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0182",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2P"
+      ],
+      "provision_titles": [
+        "Indemnity"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0183",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2Q"
+      ],
+      "provision_titles": [
+        "Enlistment"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0184",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2R"
+      ],
+      "provision_titles": [
+        "Unlawful or offensive online content"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0185",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2S"
+      ],
+      "provision_titles": [
+        "Handling of complaints by social media platforms"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0186",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2T"
+      ],
+      "provision_titles": [
+        "Social Media Complaint Council"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0187",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2U"
+      ],
+      "provision_titles": [
+        "Violation or non-implementation"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0188",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2V"
+      ],
+      "provision_titles": [
+        "Tribunals"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0189",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2W"
+      ],
+      "provision_titles": [
+        "Jurisdiction of the Tribunal"
+      ]
+    },
+    {
+      "id": "sft_rule_peca_0190",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2X"
+      ],
+      "provision_titles": [
+        "Appeal against decisions of the Tribunal"
+      ]
+    },
+    {
+      "id": "sft_scenario_constitution_0085",
+      "category": "factual_scenario",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-6"
+      ],
+      "provision_titles": [
+        "High treason"
+      ]
+    },
+    {
+      "id": "sft_scenario_constitution_0094",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-81"
+      ],
+      "provision_titles": [
+        "Expenditure charged upon Federal Consolidated Fund"
+      ]
+    },
+    {
+      "id": "sft_scenario_constitution_0100",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-185"
+      ],
+      "provision_titles": [
+        "Appellate jurisdiction of the Supreme Court"
+      ]
+    },
+    {
+      "id": "sft_scenario_constitution_0104",
+      "category": "factual_scenario",
+      "law": "constitution",
+      "amendment_scope": [
+        "27th_Amendment"
+      ],
+      "matched_chunks": [
+        "constitution-204"
+      ],
+      "provision_titles": [
+        "Contempt of Court"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0112",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2B"
+      ],
+      "provision_titles": [
+        "Powers and functions of the Authority"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0113",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2E"
+      ],
+      "provision_titles": [
+        "Removal of Chairperson and members"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0114",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2T"
+      ],
+      "provision_titles": [
+        "Social Media Complaint Council"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0115",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-2V"
+      ],
+      "provision_titles": [
+        "Tribunals"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0136",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-22A"
+      ],
+      "provision_titles": [
+        "Online grooming, solicitation and cyber enticement"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0137",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-22B"
+      ],
+      "provision_titles": [
+        "Commercial sexual exploitation of children"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0138",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-22C"
+      ],
+      "provision_titles": [
+        "Use of information system for kidnapping, abduction or trafficking of minor"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0141",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-24A"
+      ],
+      "provision_titles": [
+        "Cyberbullying"
+      ]
+    },
+    {
+      "id": "sft_scenario_peca_0144",
+      "category": "statutory_rule",
+      "law": "peca",
+      "amendment_scope": [
+        "PECA_2025"
+      ],
+      "matched_chunks": [
+        "peca-26A"
+      ],
+      "provision_titles": [
+        "Punishment for false and fake information"
+      ]
+    }
+  ]
+}

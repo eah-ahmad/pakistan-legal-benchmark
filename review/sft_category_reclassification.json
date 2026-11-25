@@ -1,0 +1,1325 @@
+{
+  "execution_date": "2026-11-24",
+  "source_dataset": "review\\sft_candidates_final_provisional.jsonl",
+  "derived_dataset": "review\\sft_candidates_668_reclassified.jsonl",
+  "total_records": 668,
+  "total_reclassified_records": 108,
+  "original_category_distribution": {
+    "statutory_rule": 175,
+    "factual_scenario": 122,
+    "multi_hop": 56,
+    "out_of_corpus": 10,
+    "grounded_qa": 225,
+    "grounded_refusal": 80
+  },
+  "revised_category_distribution": {
+    "statutory_rule": 283,
+    "factual_scenario": 14,
+    "multi_hop": 56,
+    "out_of_corpus": 10,
+    "grounded_qa": 225,
+    "grounded_refusal": 80
+  },
+  "category_delta": {
+    "factual_scenario": -108,
+    "statutory_rule": 108
+  },
+  "reclassified_audit_trail": [
+    {
+      "record_id": "sft_scenario_ppc_0000",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 19] \u2014 \"\"Judge\"\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-19"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0002",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 34] \u2014 \"Acts done by several persons in furtherance of common intention\" \u2014 est",
+      "expected_citations": [
+        "ppc-34"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0003",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 35] \u2014 \"When such an act is criminal by reason of its being done with a crimin",
+      "expected_citations": [
+        "ppc-35"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0004",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 36] \u2014 \"Effect caused partly by act and partly by omission\" \u2014 establish under ",
+      "expected_citations": [
+        "ppc-36"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0006",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 38] \u2014 \"Persons concerned in criminal act may be guilty of different offences\"",
+      "expected_citations": [
+        "ppc-38"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0007",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 39] \u2014 \"\"Voluntarily\"\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-39"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0008",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 40] \u2014 \"\"Offence\"\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-40"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0009",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 46] \u2014 \"\"Death\"\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-46"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0010",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 53] \u2014 \"Punishments\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-53"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0011",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 54] \u2014 \"Commutation of sentence of death\" \u2014 establish under the Pakistan Penal",
+      "expected_citations": [
+        "ppc-54"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0012",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 55] \u2014 \"Commutation of sentence of imprisonment for life\" \u2014 establish under th",
+      "expected_citations": [
+        "ppc-55"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0013",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 55A] \u2014 \"Saving for President prerogative\" \u2014 establish under the Pakistan Pena",
+      "expected_citations": [
+        "ppc-55A"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0014",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 57] \u2014 \"Fractions of terms of punishment\" \u2014 establish under the Pakistan Penal",
+      "expected_citations": [
+        "ppc-57"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0015",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 60] \u2014 \"Sentence may be (in certain cases of imprisonment) wholly or partly ri",
+      "expected_citations": [
+        "ppc-60"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0016",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 63] \u2014 \"Amount of fine\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-63"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0017",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 64] \u2014 \"Sentence of imprisonment for non-payment of fine\" \u2014 establish under th",
+      "expected_citations": [
+        "ppc-64"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0018",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 65] \u2014 \"Limit to imprisonment for non-payment of fine, when imprisonment and f",
+      "expected_citations": [
+        "ppc-65"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0019",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 66] \u2014 \"Description of imprisonment for non-payment of fine\" \u2014 establish under",
+      "expected_citations": [
+        "ppc-66"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0020",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 67] \u2014 \"Imprisonment for non-payment of fine, when offence punishable with fin",
+      "expected_citations": [
+        "ppc-67"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0021",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 68] \u2014 \"Imprisonment to terminate on payment of fine\" \u2014 establish under the Pa",
+      "expected_citations": [
+        "ppc-68"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0022",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 69] \u2014 \"Termination of imprisonment on payment of proportional part of fine\" \u2014",
+      "expected_citations": [
+        "ppc-69"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0023",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 70] \u2014 \"Fine leviable within six years, or during imprisonment. Death not to d",
+      "expected_citations": [
+        "ppc-70"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0024",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 71] \u2014 \"Limit of punishment of offence made up of several offences\" \u2014 establis",
+      "expected_citations": [
+        "ppc-71"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0025",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 72] \u2014 \"Punishment of person guilty of one of several offences, the judgment s",
+      "expected_citations": [
+        "ppc-72"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0026",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 73] \u2014 \"Solitary confinement\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-73"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0027",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 74] \u2014 \"Limit of solitary confinement\" \u2014 establish under the Pakistan Penal Co",
+      "expected_citations": [
+        "ppc-74"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0028",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 75] \u2014 \"Enhanced punishment for certain offences under Chapter XII or Chapter ",
+      "expected_citations": [
+        "ppc-75"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0029",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 86] \u2014 \"Offence requiring a particular intent or knowledge committed by one wh",
+      "expected_citations": [
+        "ppc-86"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0030",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 87] \u2014 \"Act not intended and not known to be likely to cause death or grievous",
+      "expected_citations": [
+        "ppc-87"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0031",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 88] \u2014 \"Act not intended to cause death, done by consent in good faith for per",
+      "expected_citations": [
+        "ppc-88"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0032",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 89] \u2014 \"Act done in good faith for benefit of child or insane person, by or by",
+      "expected_citations": [
+        "ppc-89"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0033",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 92] \u2014 \"Act done in good faith for benefit of a person without consent\" \u2014 esta",
+      "expected_citations": [
+        "ppc-92"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0034",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 93] \u2014 \"Communication made in good faith\" \u2014 establish under the Pakistan Penal",
+      "expected_citations": [
+        "ppc-93"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0035",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 94] \u2014 \"Act to which a person is compelled by threats\" \u2014 establish under the P",
+      "expected_citations": [
+        "ppc-94"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0036",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 99] \u2014 \"Acts against which there is no right of private defence Extent to whic",
+      "expected_citations": [
+        "ppc-99"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0037",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 100] \u2014 \"When the right of private defence of the body extends to causing deat",
+      "expected_citations": [
+        "ppc-100"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0038",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 101] \u2014 \"When such right extends to causing any harm other than death\" \u2014 estab",
+      "expected_citations": [
+        "ppc-101"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0039",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 103] \u2014 \"When the right of private defence of property extends to causing deat",
+      "expected_citations": [
+        "ppc-103"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0040",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 104] \u2014 \"When such right extends to causing any harm other than death\" \u2014 estab",
+      "expected_citations": [
+        "ppc-104"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0041",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 106] \u2014 \"Right of private defence against deadly assault when there is risk of",
+      "expected_citations": [
+        "ppc-106"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0042",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 108] \u2014 \"Abettor\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-108"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0043",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 109] \u2014 \"Punishment of abetment if the act abetted is committed in consequence",
+      "expected_citations": [
+        "ppc-109"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0044",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 110] \u2014 \"Punishment of abetment if person abetted does act with different inte",
+      "expected_citations": [
+        "ppc-110"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0045",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 111] \u2014 \"Liability of abettor when one act abetted and different act done Prov",
+      "expected_citations": [
+        "ppc-111"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0046",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 112] \u2014 \"Abettor when liable to cumulative punishment for act abetted and for ",
+      "expected_citations": [
+        "ppc-112"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0047",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 113] \u2014 \"Liability of abettor for an effect caused by the act abetted differen",
+      "expected_citations": [
+        "ppc-113"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0048",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 114] \u2014 \"Abettor present when offence is committed\" \u2014 establish under the Paki",
+      "expected_citations": [
+        "ppc-114"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0049",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 115] \u2014 \"Abetment of offence punishable with death or imprisonment for life__i",
+      "expected_citations": [
+        "ppc-115"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0050",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 116] \u2014 \"Abetment of offence punishable with imprisonment__if offence be not c",
+      "expected_citations": [
+        "ppc-116"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0052",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 118] \u2014 \"Concealing design to commit offence punishable with death or imprison",
+      "expected_citations": [
+        "ppc-118"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0053",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 119] \u2014 \"Public servant concealing design to commit offence which it is his du",
+      "expected_citations": [
+        "ppc-119"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0054",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 120] \u2014 \"Concealing design to commit offence punishable with imprisonment__ if",
+      "expected_citations": [
+        "ppc-120"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0057",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 121A] \u2014 \"Conspiracy to commit offences punishable by section 121\" \u2014 establish",
+      "expected_citations": [
+        "ppc-121A"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0058",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 122] \u2014 \"Collecting arms, etc., with intention of waging war against Pakistan\"",
+      "expected_citations": [
+        "ppc-122"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0059",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 123] \u2014 \"Concealing with intent to facilitate design to wage war\" \u2014 establish ",
+      "expected_citations": [
+        "ppc-123"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0060",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 123A] \u2014 \"Condemnation of the creation of the State, and advocacy of abolition",
+      "expected_citations": [
+        "ppc-123A"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0062",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 124] \u2014 \"Assaulting President, Governor, etc., with intent to compel or restra",
+      "expected_citations": [
+        "ppc-124"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0063",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 124A] \u2014 \"Sedition\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-124A"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0064",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 125] \u2014 \"Waging war against any Power in alliance with Pakistan\" \u2014 establish u",
+      "expected_citations": [
+        "ppc-125"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0065",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 126] \u2014 \"Committing depredation on territories of Power at peace with Pakistan",
+      "expected_citations": [
+        "ppc-126"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0066",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 127] \u2014 \"Receiving property taken by war or depredation mentioned in sections ",
+      "expected_citations": [
+        "ppc-127"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0067",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 128] \u2014 \"Public servant voluntarily allowing prisoner of State or war to escap",
+      "expected_citations": [
+        "ppc-128"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0068",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 129] \u2014 \"Public servant negligently suffering such prisoner to escape\" \u2014 estab",
+      "expected_citations": [
+        "ppc-129"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0069",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 130] \u2014 \"Aiding escape of, rescuing or harbouring such prisoner\" \u2014 establish u",
+      "expected_citations": [
+        "ppc-130"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0070",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 131] \u2014 \"Abetting mutiny, or attempting to seduce a soldier, sailor or airman ",
+      "expected_citations": [
+        "ppc-131"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0071",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 132] \u2014 \"Abetment of mutiny, if mutiny is committed in consequence thereof\" \u2014 ",
+      "expected_citations": [
+        "ppc-132"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0073",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 134] \u2014 \"Abetment of such assault, if the assault is committed\" \u2014 establish un",
+      "expected_citations": [
+        "ppc-134"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0075",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 136] \u2014 \"Harbouring deserter\" \u2014 establish under the Pakistan Penal Code?",
+      "expected_citations": [
+        "ppc-136"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0076",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 137] \u2014 \"Deserter concealed on board merchant vessel through negligence of mas",
+      "expected_citations": [
+        "ppc-137"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0077",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 138] \u2014 \"Abetment of act of insubordination by soldier, sailor or airman\" \u2014 es",
+      "expected_citations": [
+        "ppc-138"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0078",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 139] \u2014 \"Persons subject to certain Acts\" \u2014 establish under the Pakistan Penal",
+      "expected_citations": [
+        "ppc-139"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_ppc_0079",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PPC Section 140] \u2014 \"Wearing garb or carrying token used by soldier, sailor or airman\" \u2014 e",
+      "expected_citations": [
+        "ppc-140"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0087",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 11] \u2014 \"Slavery, forced labour, etc., prohibited\" \u2014 establish under t",
+      "expected_citations": [
+        "constitution-11"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0088",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 12] \u2014 \"Protection against retrospective punishment\" \u2014 establish unde",
+      "expected_citations": [
+        "constitution-12"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0089",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 13] \u2014 \"Protection against double punishment and self-incrimination\" ",
+      "expected_citations": [
+        "constitution-13"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0090",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 49] \u2014 \"Chairman or Speaker to act as, or perform functions of, Presi",
+      "expected_citations": [
+        "constitution-49"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0091",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 63] \u2014 \"Disqualifications for membership of Majlis-e-Shoora (Parliame",
+      "expected_citations": [
+        "constitution-63"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0093",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 73] \u2014 \"Procedure with respect to Money Bills\" \u2014 establish under the ",
+      "expected_citations": [
+        "constitution-73"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0094",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 81] \u2014 \"Expenditure charged upon Federal Consolidated Fund\" \u2014 establi",
+      "expected_citations": [
+        "constitution-81"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0095",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 115] \u2014 \"Provincial Government\u2019s consent required for financial measu",
+      "expected_citations": [
+        "constitution-115"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0096",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 121] \u2014 \"Expenditure charged upon Provincial Consolidated Fund\" \u2014 est",
+      "expected_citations": [
+        "constitution-121"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0097",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 162] \u2014 \"Prior sanction of President required to Bills affecting taxa",
+      "expected_citations": [
+        "constitution-162"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0098",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 165] \u2014 \"Exemption of certain public property from taxation\" \u2014 establ",
+      "expected_citations": [
+        "constitution-165"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0099",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 173] \u2014 \"Power to acquire property and to make contracts, etc\" \u2014 esta",
+      "expected_citations": [
+        "constitution-173"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0100",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 185] \u2014 \"Appellate jurisdiction of the Supreme Court\" \u2014 establish und",
+      "expected_citations": [
+        "constitution-185"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0101",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 203DD] \u2014 \"Revisional and other jurisdiction of the Court\" \u2014 establis",
+      "expected_citations": [
+        "constitution-203DD"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0102",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 203E] \u2014 \"Powers and procedure of the Court\" \u2014 establish under the Co",
+      "expected_citations": [
+        "constitution-203E"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0103",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 203F] \u2014 \"Appeal to Supreme Court\" \u2014 establish under the Constitution",
+      "expected_citations": [
+        "constitution-203F"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0105",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 224] \u2014 \"Time of Election and bye-election\" \u2014 establish under the Con",
+      "expected_citations": [
+        "constitution-224"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0106",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 233] \u2014 \"Power to suspend Fundamental Rights, etc., during emergency ",
+      "expected_citations": [
+        "constitution-233"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0107",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 248] \u2014 \"Protection to President, Governor, Minister, etc\" \u2014 establis",
+      "expected_citations": [
+        "constitution-248"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0108",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 264] \u2014 \"Effect of repeal of laws\" \u2014 establish under the Constitution",
+      "expected_citations": [
+        "constitution-264"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0109",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 270A] \u2014 \"Affirmation of President\u2019s Orders, etc\" \u2014 establish under t",
+      "expected_citations": [
+        "constitution-270A"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0110",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 271] \u2014 \"First National Assembly\" \u2014 establish under the Constitution ",
+      "expected_citations": [
+        "constitution-271"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_constitution_0111",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [Constitution Article 273] \u2014 \"First Provincial Assembly\" \u2014 establish under the Constitutio",
+      "expected_citations": [
+        "constitution-273"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0112",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 2B] \u2014 \"Powers and functions of the Authority\" \u2014 establish under the Preventi",
+      "expected_citations": [
+        "peca-2B"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0113",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 2E] \u2014 \"Removal of Chairperson and members\" \u2014 establish under the Prevention ",
+      "expected_citations": [
+        "peca-2E"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0114",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 2T] \u2014 \"Social Media Complaint Council\" \u2014 establish under the Prevention of E",
+      "expected_citations": [
+        "peca-2T"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0115",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 2V] \u2014 \"Tribunals\" \u2014 establish under the Prevention of Electronic Crimes Act,",
+      "expected_citations": [
+        "peca-2V"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0134",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 21] \u2014 \"Offences against modesty of a natural person and minor\" \u2014 establish u",
+      "expected_citations": [
+        "peca-21"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0135",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 22] \u2014 \"Child pornography\" \u2014 establish under the Prevention of Electronic Cri",
+      "expected_citations": [
+        "peca-22"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0136",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 22A] \u2014 \"Online grooming, solicitation and cyber enticement\" \u2014 establish unde",
+      "expected_citations": [
+        "peca-22A"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0137",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 22B] \u2014 \"Commercial sexual exploitation of children\" \u2014 establish under the Pr",
+      "expected_citations": [
+        "peca-22B"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0138",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 22C] \u2014 \"Use of information system for kidnapping, abduction or trafficking o",
+      "expected_citations": [
+        "peca-22C"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0140",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 24] \u2014 \"Cyber stalking\" \u2014 establish under the Prevention of Electronic Crimes",
+      "expected_citations": [
+        "peca-24"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0141",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 24A] \u2014 \"Cyberbullying\" \u2014 establish under the Prevention of Electronic Crimes",
+      "expected_citations": [
+        "peca-24A"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0142",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 25] \u2014 \"Spamming\" \u2014 establish under the Prevention of Electronic Crimes Act, ",
+      "expected_citations": [
+        "peca-25"
+      ]
+    },
+    {
+      "record_id": "sft_scenario_peca_0144",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "original_category": "factual_scenario",
+      "revised_category": "statutory_rule",
+      "justification": "Input prompt is an abstract statutory rule inquiry ('What rule or requirement does [Section] establish...') and output provides statutory text and legal rule analysis without applying law to a narrative fact pattern.",
+      "input_excerpt": "What rule or requirement does [PECA Section 26A] \u2014 \"Punishment for false and fake information\" \u2014 establish under the Pre",
+      "expected_citations": [
+        "peca-26A"
+      ]
+    }
+  ]
+}

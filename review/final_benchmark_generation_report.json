@@ -1,0 +1,31 @@
+{
+  "generation_date": "2026-11-24",
+  "benchmark_file": "tests\\benchmark_test.json",
+  "total_questions": 320,
+  "split": "final_test",
+  "category_distribution": {
+    "statutory_rule_mcq": 120,
+    "factual_scenario_mcq": 40,
+    "factual_scenario_freetext": 20,
+    "multi_hop_freetext": 30,
+    "negative_refusal_freetext": 50,
+    "retrieval_freetext": 60
+  },
+  "statute_distribution": {
+    "ppc": 140,
+    "constitution": 98,
+    "peca": 56,
+    "other_law": 12,
+    "foreign_law": 8,
+    "non_legal": 6
+  },
+  "verification_status": {
+    "all_records_pending_review": true,
+    "zero_records_legally_approved": true,
+    "corpus_grounded": true
+  },
+  "uniqueness_check": {
+    "unique_ids_count": 320,
+    "unique_questions_count": 320
+  }
+}

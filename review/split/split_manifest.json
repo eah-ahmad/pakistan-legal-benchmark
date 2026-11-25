@@ -1,0 +1,365 @@
+{
+  "actual_val_ratio": 0.100299,
+  "category_by_law": {
+    "input": {
+      "factual_scenario": {
+        "constitution": 3,
+        "peca": 1,
+        "ppc": 10
+      },
+      "grounded_qa": {
+        "constitution": 79,
+        "peca": 28,
+        "ppc": 118
+      },
+      "grounded_refusal": {
+        "constitution": 28,
+        "peca": 14,
+        "ppc": 38
+      },
+      "multi_hop": {
+        "constitution": 16,
+        "peca": 8,
+        "ppc": 32
+      },
+      "out_of_corpus": {
+        "none": 10
+      },
+      "statutory_rule": {
+        "constitution": 81,
+        "peca": 39,
+        "ppc": 163
+      }
+    },
+    "train": {
+      "factual_scenario": {
+        "constitution": 3,
+        "peca": 1,
+        "ppc": 9
+      },
+      "grounded_qa": {
+        "constitution": 71,
+        "peca": 25,
+        "ppc": 106
+      },
+      "grounded_refusal": {
+        "constitution": 25,
+        "peca": 13,
+        "ppc": 34
+      },
+      "multi_hop": {
+        "constitution": 14,
+        "peca": 7,
+        "ppc": 29
+      },
+      "out_of_corpus": {
+        "none": 9
+      },
+      "statutory_rule": {
+        "constitution": 73,
+        "peca": 35,
+        "ppc": 147
+      }
+    },
+    "validation": {
+      "factual_scenario": {
+        "ppc": 1
+      },
+      "grounded_qa": {
+        "constitution": 8,
+        "peca": 3,
+        "ppc": 12
+      },
+      "grounded_refusal": {
+        "constitution": 3,
+        "peca": 1,
+        "ppc": 4
+      },
+      "multi_hop": {
+        "constitution": 2,
+        "peca": 1,
+        "ppc": 3
+      },
+      "out_of_corpus": {
+        "none": 1
+      },
+      "statutory_rule": {
+        "constitution": 8,
+        "peca": 4,
+        "ppc": 16
+      }
+    }
+  },
+  "category_distribution": {
+    "input": {
+      "factual_scenario": 14,
+      "grounded_qa": 225,
+      "grounded_refusal": 80,
+      "multi_hop": 56,
+      "out_of_corpus": 10,
+      "statutory_rule": 283
+    },
+    "train": {
+      "factual_scenario": 13,
+      "grounded_qa": 202,
+      "grounded_refusal": 72,
+      "multi_hop": 50,
+      "out_of_corpus": 9,
+      "statutory_rule": 255
+    },
+    "validation": {
+      "factual_scenario": 1,
+      "grounded_qa": 23,
+      "grounded_refusal": 8,
+      "multi_hop": 6,
+      "out_of_corpus": 1,
+      "statutory_rule": 28
+    }
+  },
+  "counts": {
+    "train": 601,
+    "validation": 67
+  },
+  "id_overlap_checks": {
+    "benchmark_overlap_checked": true,
+    "benchmark_overlap_count": 0,
+    "train_ids_unique": true,
+    "train_plus_val_equals_input": true,
+    "train_val_overlap_count": 0,
+    "val_ids_unique": true
+  },
+  "input": {
+    "chatml_file": "review\\sft_qwen_chatml_668.jsonl",
+    "metadata_file": "review\\sft_qwen_metadata_sidecar_668.jsonl",
+    "record_count": 668,
+    "sha256": {
+      "review\\sft_qwen_chatml_668.jsonl": "7b16fca5bc3020726866ffb75496d0e1efe5c5f4d7bf4265f9a230d8cdd88ff6",
+      "review\\sft_qwen_metadata_sidecar_668.jsonl": "2d885b70d7b42f5d3c0841f4a9cbbbcf58af89da2130e0cdb894259c47dce051"
+    }
+  },
+  "law_distribution": {
+    "input": {
+      "constitution": 207,
+      "none": 10,
+      "peca": 90,
+      "ppc": 361
+    },
+    "train": {
+      "constitution": 186,
+      "none": 9,
+      "peca": 81,
+      "ppc": 325
+    },
+    "validation": {
+      "constitution": 21,
+      "none": 1,
+      "peca": 9,
+      "ppc": 36
+    }
+  },
+  "legal_review_status_counts": {
+    "input": {
+      "answer_grounding_status": {
+        "GROUNDED": 178,
+        "PENDING_REVIEW": 490
+      },
+      "question_quality_status": {
+        "PENDING_REVIEW": 490,
+        "SUITABLE": 178
+      },
+      "verification_status.review_status": {
+        "PENDING_LEGAL_REVIEW": 668
+      },
+      "verification_status.verified_by_legal_expert": {
+        "False": 668
+      }
+    },
+    "note": "Reported verbatim from the sidecar. This script never changes or sets any review/approval field.",
+    "train": {
+      "answer_grounding_status": {
+        "GROUNDED": 160,
+        "PENDING_REVIEW": 441
+      },
+      "question_quality_status": {
+        "PENDING_REVIEW": 441,
+        "SUITABLE": 160
+      },
+      "verification_status.review_status": {
+        "PENDING_LEGAL_REVIEW": 601
+      },
+      "verification_status.verified_by_legal_expert": {
+        "False": 601
+      }
+    },
+    "validation": {
+      "answer_grounding_status": {
+        "GROUNDED": 18,
+        "PENDING_REVIEW": 49
+      },
+      "question_quality_status": {
+        "PENDING_REVIEW": 49,
+        "SUITABLE": 18
+      },
+      "verification_status.review_status": {
+        "PENDING_LEGAL_REVIEW": 67
+      },
+      "verification_status.verified_by_legal_expert": {
+        "False": 67
+      }
+    }
+  },
+  "limitations": [
+    "category 'factual_scenario' has only 1 validation record(s) (of 14); metrics on it will be very noisy",
+    "category 'out_of_corpus' has only 1 validation record(s) (of 10); metrics on it will be very noisy",
+    "stratum (factual_scenario, constitution) has 3 records but 0 in validation",
+    "stratum (factual_scenario, peca) is a singleton; kept in train"
+  ],
+  "outputs": {
+    "chatml_train": "review\\split\\sft_qwen_chatml_train.jsonl",
+    "chatml_val": "review\\split\\sft_qwen_chatml_val.jsonl",
+    "manifest": "review\\split\\split_manifest.json",
+    "metadata_train": "review\\split\\sft_qwen_metadata_train.jsonl",
+    "metadata_val": "review\\split\\sft_qwen_metadata_val.jsonl"
+  },
+  "outputs_sha256": {
+    "chatml_train": "c32e79b4e87fdeddf562ce237346fe3992440226befa9d25c11336f8889f4d74",
+    "chatml_val": "3d6fb109d48d7aa49dfcf653bea7d13076b89b6578d6ae555d0ffa36351aef7a",
+    "metadata_train": "ccaaa1536bd8c043f1e1edf3ae8ed358b44ff50bf293f97c4e05eb17f42c6d75",
+    "metadata_val": "ed455ef1fbd4fdb21b5d752a6884e4d779c16cf420de2751dc7368995c522418"
+  },
+  "provision_overlap_audit": {
+    "by_category": {
+      "factual_scenario": 1,
+      "grounded_qa": 20,
+      "grounded_refusal": 7,
+      "multi_hop": 5,
+      "statutory_rule": 25
+    },
+    "note": "Audit only. Split is by record, not by provision, so the same statutory provision can appear in both partitions via different question types.",
+    "val_records_sharing_a_provision_with_train": 58,
+    "val_records_total": 67
+  },
+  "random_seed": 42,
+  "sidecar_alignment_checks": {
+    "input_chatml_vs_metadata_same_id_set": true,
+    "output_lines_byte_identical_to_input": true,
+    "train_same_ids_same_order": true,
+    "validation_same_ids_same_order": true
+  },
+  "stage": "stage2_split",
+  "strata": [
+    {
+      "category": "factual_scenario",
+      "law": "constitution",
+      "size": 3,
+      "train": 3,
+      "val": 0
+    },
+    {
+      "category": "factual_scenario",
+      "law": "peca",
+      "size": 1,
+      "train": 1,
+      "val": 0
+    },
+    {
+      "category": "factual_scenario",
+      "law": "ppc",
+      "size": 10,
+      "train": 9,
+      "val": 1
+    },
+    {
+      "category": "grounded_qa",
+      "law": "constitution",
+      "size": 79,
+      "train": 71,
+      "val": 8
+    },
+    {
+      "category": "grounded_qa",
+      "law": "peca",
+      "size": 28,
+      "train": 25,
+      "val": 3
+    },
+    {
+      "category": "grounded_qa",
+      "law": "ppc",
+      "size": 118,
+      "train": 106,
+      "val": 12
+    },
+    {
+      "category": "grounded_refusal",
+      "law": "constitution",
+      "size": 28,
+      "train": 25,
+      "val": 3
+    },
+    {
+      "category": "grounded_refusal",
+      "law": "peca",
+      "size": 14,
+      "train": 13,
+      "val": 1
+    },
+    {
+      "category": "grounded_refusal",
+      "law": "ppc",
+      "size": 38,
+      "train": 34,
+      "val": 4
+    },
+    {
+      "category": "multi_hop",
+      "law": "constitution",
+      "size": 16,
+      "train": 14,
+      "val": 2
+    },
+    {
+      "category": "multi_hop",
+      "law": "peca",
+      "size": 8,
+      "train": 7,
+      "val": 1
+    },
+    {
+      "category": "multi_hop",
+      "law": "ppc",
+      "size": 32,
+      "train": 29,
+      "val": 3
+    },
+    {
+      "category": "out_of_corpus",
+      "law": "none",
+      "size": 10,
+      "train": 9,
+      "val": 1
+    },
+    {
+      "category": "statutory_rule",
+      "law": "constitution",
+      "size": 81,
+      "train": 73,
+      "val": 8
+    },
+    {
+      "category": "statutory_rule",
+      "law": "peca",
+      "size": 39,
+      "train": 35,
+      "val": 4
+    },
+    {
+      "category": "statutory_rule",
+      "law": "ppc",
+      "size": 163,
+      "train": 147,
+      "val": 16
+    }
+  ],
+  "target_val_ratio": 0.1
+}

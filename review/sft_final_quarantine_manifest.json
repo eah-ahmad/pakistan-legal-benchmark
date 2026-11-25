@@ -1,0 +1,1540 @@
+{
+  "manifest_date": "2026-11-24",
+  "quarantine_phase": "FINAL_BENCHMARK_ANSWER_LEAKAGE_QUARANTINE",
+  "source_dataset": "review\\sft_candidates_provisional_clean.jsonl",
+  "source_total_count": 725,
+  "output_clean_dataset": "review\\sft_candidates_final_provisional.jsonl",
+  "output_clean_count": 668,
+  "output_quarantined_dataset": "review\\sft_final_quarantined_57.jsonl",
+  "output_quarantined_count": 57,
+  "audit_sources": {
+    "contamination_audit": "review\\final_benchmark_contamination_audit.json",
+    "independent_review": "review\\final_benchmark_leakage_independent_review.json"
+  },
+  "preserved_false_positives": [
+    {
+      "sft_id": "sft_scenario_ppc_0039",
+      "reason": "Topical statutory overlap with final_scen_ft_ppc_162; candidate contains no scenario facts or burglary characters.",
+      "retained_in_partition": "review\\sft_candidates_final_provisional.jsonl"
+    },
+    {
+      "sft_id": "sft_scenario_ppc_0084",
+      "reason": "Topical statutory overlap with final_scen_mcq_ppc_121; candidate contains no commercial plaza eviction facts.",
+      "retained_in_partition": "review\\sft_candidates_final_provisional.jsonl"
+    }
+  ],
+  "historical_quarantine_status": {
+    "first_quarantine_file": "review/sft_excluded_candidates.jsonl",
+    "first_quarantine_count": 41,
+    "second_quarantine_file": "review\\sft_final_quarantined_57.jsonl",
+    "second_quarantine_count": 57,
+    "total_quarantined_across_phases": 98,
+    "final_clean_remaining_from_original_766": 668
+  },
+  "quarantined_records": [
+    {
+      "sft_id": "sft_rule_ppc_0016",
+      "category": "statutory_rule",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_001"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-21"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_ppc_0016__final_rule_ppc_001",
+          "benchmark_id": "final_rule_ppc_001",
+          "relevant_corpus_chunk": "ppc-21",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every commissioned officer in the Military, Naval, or Air Forces of Pakistan') for provision ppc-21. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_001."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_ppc_0074",
+      "category": "statutory_rule",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_006"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-82"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_ppc_0074__final_rule_ppc_006",
+          "benchmark_id": "final_rule_ppc_006",
+          "relevant_corpus_chunk": "ppc-82",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Under ten years of age",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Under ten years of age') for provision ppc-82. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_006."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_ppc_0088",
+      "category": "statutory_rule",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_008"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-96"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_ppc_0088__final_rule_ppc_008",
+          "benchmark_id": "final_rule_ppc_008",
+          "relevant_corpus_chunk": "ppc-96",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Nothing is an offence which is done in the exercise of the right of private defence",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing is an offence which is done in the exercise of the right of private defence') for provision ppc-96. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_008."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_constitution_0098",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_063"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-4"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_constitution_0098__final_rule_const_063",
+          "benchmark_id": "final_rule_const_063",
+          "relevant_corpus_chunk": "constitution-4",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "To enjoy the protection of law and to be treated in accordance with law",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('To enjoy the protection of law and to be treated in accordance with law') for provision constitution-4. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_063."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_constitution_0112",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_073"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-16"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_constitution_0112__final_rule_const_073",
+          "benchmark_id": "final_rule_const_073",
+          "relevant_corpus_chunk": "constitution-16",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order') for provision constitution-16. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_073."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_constitution_0122",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_079"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-25"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_constitution_0122__final_rule_const_079",
+          "benchmark_id": "final_rule_const_079",
+          "relevant_corpus_chunk": "constitution-25",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Nothing in this Article shall prevent the State from making any special provision for the protection of women and children",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing in this Article shall prevent the State from making any special provision for the protection of women and children') for provision constitution-25. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_079."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_constitution_0148",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_084"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-50"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_constitution_0148__final_rule_const_084",
+          "benchmark_id": "final_rule_const_084",
+          "relevant_corpus_chunk": "constitution-50",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "The President and two Houses to be known respectively as the National Assembly and the Senate",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('The President and two Houses to be known respectively as the National Assembly and the Senate') for provision constitution-50. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_084."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_constitution_0157",
+      "category": "statutory_rule",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_087"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-59"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_constitution_0157__final_rule_const_087",
+          "benchmark_id": "final_rule_const_087",
+          "relevant_corpus_chunk": "constitution-59",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Ninety-six members",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Ninety-six members') for provision constitution-59. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_087."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_peca_0193",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_103"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-5"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_peca_0193__final_rule_peca_103",
+          "benchmark_id": "final_rule_peca_103",
+          "relevant_corpus_chunk": "peca-5",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-5. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_103."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_peca_0194",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_104"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-6"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_peca_0194__final_rule_peca_104",
+          "benchmark_id": "final_rule_peca_104",
+          "relevant_corpus_chunk": "peca-6",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-6. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_104."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_peca_0195",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_105"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-7"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_peca_0195__final_rule_peca_105",
+          "benchmark_id": "final_rule_peca_105",
+          "relevant_corpus_chunk": "peca-7",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both') for provision peca-7. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_105."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_peca_0196",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_106"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-8"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_peca_0196__final_rule_peca_106",
+          "benchmark_id": "final_rule_peca_106",
+          "relevant_corpus_chunk": "peca-8",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both') for provision peca-8. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_106."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_rule_peca_0197",
+      "category": "statutory_rule",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_107"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-9"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_rule_peca_0197__final_rule_peca_107",
+          "benchmark_id": "final_rule_peca_107",
+          "relevant_corpus_chunk": "peca-9",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+          "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_107 on shared provision peca-9. Quarantining prevents evaluation contamination."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_ppc_0001",
+      "category": "factual_scenario",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_001"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-21"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_ppc_0001__final_rule_ppc_001",
+          "benchmark_id": "final_rule_ppc_001",
+          "relevant_corpus_chunk": "ppc-21",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every commissioned officer in the Military, Naval, or Air Forces of Pakistan') for provision ppc-21. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_001."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_ppc_0055",
+      "category": "factual_scenario",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_015"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-120B"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_ppc_0055__final_rule_ppc_015",
+          "benchmark_id": "final_rule_ppc_015",
+          "relevant_corpus_chunk": "ppc-120B",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "In the same manner as if he had abetted such offence",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('In the same manner as if he had abetted such offence') for provision ppc-120B. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_015."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0118",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_103"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-5"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0118__final_rule_peca_103",
+          "benchmark_id": "final_rule_peca_103",
+          "relevant_corpus_chunk": "peca-5",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-5. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_103."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0119",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_104"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-6"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0119__final_rule_peca_104",
+          "benchmark_id": "final_rule_peca_104",
+          "relevant_corpus_chunk": "peca-6",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-6. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_104."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0121",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_106"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-8"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0121__final_rule_peca_106",
+          "benchmark_id": "final_rule_peca_106",
+          "relevant_corpus_chunk": "peca-8",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both') for provision peca-8. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_106."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0122",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_107"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-9"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0122__final_rule_peca_107",
+          "benchmark_id": "final_rule_peca_107",
+          "relevant_corpus_chunk": "peca-9",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+          "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_107 on shared provision peca-9. Quarantining prevents evaluation contamination."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0125",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_110"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-12"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0125__final_rule_peca_110",
+          "benchmark_id": "final_rule_peca_110",
+          "relevant_corpus_chunk": "peca-12",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to seven years, or with fine, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to seven years, or with fine, or with both') for provision peca-12. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_110."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0126",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_111"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-13"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0126__final_rule_peca_111",
+          "benchmark_id": "final_rule_peca_111",
+          "relevant_corpus_chunk": "peca-13",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both') for provision peca-13. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_111."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0128",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_113"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-15"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0128__final_rule_peca_113",
+          "benchmark_id": "final_rule_peca_113",
+          "relevant_corpus_chunk": "peca-15",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both') for provision peca-15. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_113."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0130",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_115"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-17"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0130__final_rule_peca_115",
+          "benchmark_id": "final_rule_peca_115",
+          "relevant_corpus_chunk": "peca-17",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-17. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_115."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0131",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_116"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-18"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0131__final_rule_peca_116",
+          "benchmark_id": "final_rule_peca_116",
+          "relevant_corpus_chunk": "peca-18",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-18. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_116."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0132",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_117"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-19"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0132__final_rule_peca_117",
+          "benchmark_id": "final_rule_peca_117",
+          "relevant_corpus_chunk": "peca-19",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-19. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_117."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0133",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_118"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-20"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0133__final_rule_peca_118",
+          "benchmark_id": "final_rule_peca_118",
+          "relevant_corpus_chunk": "peca-20",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+          "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_118 on shared provision peca-20. Quarantining prevents evaluation contamination."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_scenario_peca_0139",
+      "category": "factual_scenario",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_119"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-23"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_scenario_peca_0139__final_rule_peca_119",
+          "benchmark_id": "final_rule_peca_119",
+          "relevant_corpus_chunk": "peca-23",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to two years, or with fine which may extend to one million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to two years, or with fine which may extend to one million rupees, or with both') for provision peca-23. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_119."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_multihop_ppc_0008",
+      "category": "multi_hop",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_001"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-21"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_multihop_ppc_0008__final_rule_ppc_001",
+          "benchmark_id": "final_rule_ppc_001",
+          "relevant_corpus_chunk": "ppc-21",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every commissioned officer in the Military, Naval, or Air Forces of Pakistan') for provision ppc-21. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_001."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_multihop_ppc_0044",
+      "category": "multi_hop",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_008"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-96"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_multihop_ppc_0044__final_rule_ppc_008",
+          "benchmark_id": "final_rule_ppc_008",
+          "relevant_corpus_chunk": "ppc-96",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Nothing is an offence which is done in the exercise of the right of private defence",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing is an offence which is done in the exercise of the right of private defence') for provision ppc-96. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_008."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_multihop_ppc_0057",
+      "category": "multi_hop",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_015"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-120B"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_multihop_ppc_0057__final_rule_ppc_015",
+          "benchmark_id": "final_rule_ppc_015",
+          "relevant_corpus_chunk": "ppc-120B",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "In the same manner as if he had abetted such offence",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('In the same manner as if he had abetted such offence') for provision ppc-120B. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_015."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_multihop_ppc_0072",
+      "category": "multi_hop",
+      "law": "ppc",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_019"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-146"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_multihop_ppc_0072__final_rule_ppc_019",
+          "benchmark_id": "final_rule_ppc_019",
+          "relevant_corpus_chunk": "ppc-146",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly') for provision ppc-146. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_019."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_multihop_constitution_0082",
+      "category": "multi_hop",
+      "law": "constitution",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_063"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-4"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_multihop_constitution_0082__final_rule_const_063",
+          "benchmark_id": "final_rule_const_063",
+          "relevant_corpus_chunk": "constitution-4",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "To enjoy the protection of law and to be treated in accordance with law",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('To enjoy the protection of law and to be treated in accordance with law') for provision constitution-4. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_063."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_multihop_peca_0247",
+      "category": "multi_hop",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 2,
+      "affected_benchmark_questions": [
+        "final_rule_peca_103",
+        "final_rule_peca_104"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-5",
+        "peca-6"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_multihop_peca_0247__final_rule_peca_103",
+          "benchmark_id": "final_rule_peca_103",
+          "relevant_corpus_chunk": "peca-5",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-5. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_103."
+        },
+        {
+          "pair_id": "sft_multihop_peca_0247__final_rule_peca_104",
+          "benchmark_id": "final_rule_peca_104",
+          "relevant_corpus_chunk": "peca-6",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-6. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_104."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_multihop_peca_0248",
+      "category": "multi_hop",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 2,
+      "affected_benchmark_questions": [
+        "final_rule_peca_105",
+        "final_rule_peca_106"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-7",
+        "peca-8"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_multihop_peca_0248__final_rule_peca_105",
+          "benchmark_id": "final_rule_peca_105",
+          "relevant_corpus_chunk": "peca-7",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both') for provision peca-7. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_105."
+        },
+        {
+          "pair_id": "sft_multihop_peca_0248__final_rule_peca_106",
+          "benchmark_id": "final_rule_peca_106",
+          "relevant_corpus_chunk": "peca-8",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both') for provision peca-8. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_106."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_multihop_peca_0254",
+      "category": "multi_hop",
+      "law": "peca",
+      "prompt_mode": "standalone",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_118"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-20"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_multihop_peca_0254__final_rule_peca_118",
+          "benchmark_id": "final_rule_peca_118",
+          "relevant_corpus_chunk": "peca-20",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+          "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_118 on shared provision peca-20. Quarantining prevents evaluation contamination."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_ppc_0016",
+      "category": "grounded_qa",
+      "law": "ppc",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_001"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-21"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_ppc_0016__final_rule_ppc_001",
+          "benchmark_id": "final_rule_ppc_001",
+          "relevant_corpus_chunk": "ppc-21",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every commissioned officer in the Military, Naval, or Air Forces of Pakistan') for provision ppc-21. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_001."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_ppc_0074",
+      "category": "grounded_qa",
+      "law": "ppc",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_006"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-82"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_ppc_0074__final_rule_ppc_006",
+          "benchmark_id": "final_rule_ppc_006",
+          "relevant_corpus_chunk": "ppc-82",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Under ten years of age",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Under ten years of age') for provision ppc-82. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_006."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_ppc_0088",
+      "category": "grounded_qa",
+      "law": "ppc",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_008"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-96"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_ppc_0088__final_rule_ppc_008",
+          "benchmark_id": "final_rule_ppc_008",
+          "relevant_corpus_chunk": "ppc-96",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Nothing is an offence which is done in the exercise of the right of private defence",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing is an offence which is done in the exercise of the right of private defence') for provision ppc-96. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_008."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_ppc_0115",
+      "category": "grounded_qa",
+      "law": "ppc",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_ppc_015"
+      ],
+      "relevant_corpus_chunks": [
+        "ppc-120B"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_ppc_0115__final_rule_ppc_015",
+          "benchmark_id": "final_rule_ppc_015",
+          "relevant_corpus_chunk": "ppc-120B",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "In the same manner as if he had abetted such offence",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('In the same manner as if he had abetted such offence') for provision ppc-120B. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_015."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0126",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_063"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-4"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_constitution_0126__final_rule_const_063",
+          "benchmark_id": "final_rule_const_063",
+          "relevant_corpus_chunk": "constitution-4",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "To enjoy the protection of law and to be treated in accordance with law",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('To enjoy the protection of law and to be treated in accordance with law') for provision constitution-4. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_063."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0140",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_073"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-16"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_constitution_0140__final_rule_const_073",
+          "benchmark_id": "final_rule_const_073",
+          "relevant_corpus_chunk": "constitution-16",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order') for provision constitution-16. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_073."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0150",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_079"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-25"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_constitution_0150__final_rule_const_079",
+          "benchmark_id": "final_rule_const_079",
+          "relevant_corpus_chunk": "constitution-25",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Nothing in this Article shall prevent the State from making any special provision for the protection of women and children",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing in this Article shall prevent the State from making any special provision for the protection of women and children') for provision constitution-25. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_079."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0176",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_084"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-50"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_constitution_0176__final_rule_const_084",
+          "benchmark_id": "final_rule_const_084",
+          "relevant_corpus_chunk": "constitution-50",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "The President and two Houses to be known respectively as the National Assembly and the Senate",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('The President and two Houses to be known respectively as the National Assembly and the Senate') for provision constitution-50. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_084."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0185",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_087"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-59"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_constitution_0185__final_rule_const_087",
+          "benchmark_id": "final_rule_const_087",
+          "relevant_corpus_chunk": "constitution-59",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Ninety-six members",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Ninety-six members') for provision constitution-59. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_087."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_constitution_0201",
+      "category": "grounded_qa",
+      "law": "constitution",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_const_092"
+      ],
+      "relevant_corpus_chunks": [
+        "constitution-75"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_constitution_0201__final_rule_const_092",
+          "benchmark_id": "final_rule_const_092",
+          "relevant_corpus_chunk": "constitution-75",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Within ten days",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Within ten days') for provision constitution-75. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_092."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0242",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_103"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-5"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0242__final_rule_peca_103",
+          "benchmark_id": "final_rule_peca_103",
+          "relevant_corpus_chunk": "peca-5",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-5. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_103."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0243",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_104"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-6"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0243__final_rule_peca_104",
+          "benchmark_id": "final_rule_peca_104",
+          "relevant_corpus_chunk": "peca-6",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-6. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_104."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0244",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_105"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-7"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0244__final_rule_peca_105",
+          "benchmark_id": "final_rule_peca_105",
+          "relevant_corpus_chunk": "peca-7",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both') for provision peca-7. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_105."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0245",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_106"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-8"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0245__final_rule_peca_106",
+          "benchmark_id": "final_rule_peca_106",
+          "relevant_corpus_chunk": "peca-8",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both') for provision peca-8. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_106."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0246",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_107"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-9"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0246__final_rule_peca_107",
+          "benchmark_id": "final_rule_peca_107",
+          "relevant_corpus_chunk": "peca-9",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+          "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_107 on shared provision peca-9. Quarantining prevents evaluation contamination."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0249",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_110"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-12"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0249__final_rule_peca_110",
+          "benchmark_id": "final_rule_peca_110",
+          "relevant_corpus_chunk": "peca-12",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to seven years, or with fine, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to seven years, or with fine, or with both') for provision peca-12. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_110."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0250",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_111"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-13"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0250__final_rule_peca_111",
+          "benchmark_id": "final_rule_peca_111",
+          "relevant_corpus_chunk": "peca-13",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both') for provision peca-13. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_111."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0252",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_113"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-15"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0252__final_rule_peca_113",
+          "benchmark_id": "final_rule_peca_113",
+          "relevant_corpus_chunk": "peca-15",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both') for provision peca-15. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_113."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0254",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_115"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-17"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0254__final_rule_peca_115",
+          "benchmark_id": "final_rule_peca_115",
+          "relevant_corpus_chunk": "peca-17",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-17. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_115."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0255",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_116"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-18"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0255__final_rule_peca_116",
+          "benchmark_id": "final_rule_peca_116",
+          "relevant_corpus_chunk": "peca-18",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-18. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_116."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0256",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_117"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-19"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0256__final_rule_peca_117",
+          "benchmark_id": "final_rule_peca_117",
+          "relevant_corpus_chunk": "peca-19",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-19. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_117."
+        }
+      ]
+    },
+    {
+      "sft_id": "sft_grounded_peca_0257",
+      "category": "grounded_qa",
+      "law": "peca",
+      "prompt_mode": "grounded",
+      "review_status": "PENDING_LEGAL_REVIEW",
+      "adjudication_status": "uncontested",
+      "leakage_pairs_count": 1,
+      "affected_benchmark_questions": [
+        "final_rule_peca_118"
+      ],
+      "relevant_corpus_chunks": [
+        "peca-20"
+      ],
+      "leakage_details": [
+        {
+          "pair_id": "sft_grounded_peca_0257__final_rule_peca_118",
+          "benchmark_id": "final_rule_peca_118",
+          "relevant_corpus_chunk": "peca-20",
+          "original_audit_classification": "ANSWER_LEAKAGE",
+          "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+          "tested_benchmark_answer": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+          "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_118 on shared provision peca-20. Quarantining prevents evaluation contamination."
+        }
+      ]
+    }
+  ]
+}

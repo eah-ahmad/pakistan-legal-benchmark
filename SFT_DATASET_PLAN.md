@@ -38,12 +38,12 @@ To prevent legal anachronisms and ensure alignment between the RAG index and fin
 
 | Statutory Instrument | Source File in Repo | Verified Text Content & Amendments Present in Repo | Law in Force as of Cutoff Date (Nov 2026) | Status in Experiment & Excluded Provisions |
 |---|---|---|---|---|
-| **Constitution of the Islamic Republic of Pakistan, 1973** | `raw/constitution.txt` (extracted from `Pakistan_Constitution.pdf`, 467 KB; 191 chunks in `chunks.json`) | Contains both the **26th Amendment Act, 2024 (Act XXVI of 2024)** (Constitutional Benches under Art. 191A & 202A) **AND** the **27th Amendment Act, 2025 (Act XXXII of 2025)** (establishing Chapter 1A: The Federal Constitutional Court under Art. 175B–175L and amended Art. 175A). | The 26th Amendment (2024) and 27th Amendment (2025) are both enacted constitutional law. | **Included:** Articles 1 through 280 as captured in `raw/constitution.txt`, including Chapter 1A (Federal Constitutional Court).<br>**Excluded:** Subsequent subordinate court procedural rules or post-2025 constitutional proposals. |
-| **Pakistan Penal Code (Act XLV of 1860)** | `raw/ppc.txt` (extracted from `Penal_code.pdf`, 522 KB; 766 chunks in `chunks.json`) | Codified text up to **Dated: 30-11-2025**. Explicitly reflects omissions by the **Criminal Laws (Amendment) Act, 2025 (Act XXVII of 2025)** (e.g. at lines 6747 and 7431). | Codified penal law reflecting the Criminal Laws (Amendment) Act, 2025. | **Included:** Sections 1 through 511 as present in `raw/ppc.txt`.<br>**Excluded:** Provincial criminal law amendments (e.g. Punjab/Sindh specific enactments); federal codified text is the sole authority. |
-| **Prevention of Electronic Crimes Act, 2016 (PECA)** | `raw/peca.txt` (extracted from `PECA.pdf`, 105 KB; 56 chunks in `chunks.json`) | Enacted **Act No. XL of 2016** (Sections 1 through 56). Does **NOT** contain the subsequent **PECA (Amendment) Act, 2025**. | In the real world, PECA has been subject to the PECA (Amendment) Act, 2025 and contentious judicial challenges. | **Frozen Baseline Rule:** The project corpus contains **only** the original enacted 2016 text. The PECA Amendment Act, 2025 is **intentionally excluded** from positive training targets and must be treated as out-of-corpus. |
+| **Constitution of the Islamic Republic of Pakistan, 1973** | `raw/constitution.txt` (extracted from `Pakistan_Constitution.pdf`, 467 KB; 311 chunks in `chunks.json`) | Contains both the **26th Amendment Act, 2024 (Act XXVI of 2024)** (Constitutional Benches under Art. 191A & 202A) **AND** the **27th Amendment Act, 2025 (Act XXXII of 2025)** (establishing Chapter 1A: The Federal Constitutional Court under Art. 175B–175L and amended Art. 175A). | The 26th Amendment (2024) and 27th Amendment (2025) are both enacted constitutional law. | **Included:** Articles 1 through 280 as captured in `raw/constitution.txt`, including Chapter 1A (Federal Constitutional Court).<br>**Excluded:** Subsequent subordinate court procedural rules or post-2025 constitutional proposals. |
+| **Pakistan Penal Code (Act XLV of 1860)** | `raw/ppc.txt` (extracted from `Penal_code.pdf`, 522 KB; 611 chunks in `chunks.json`) | Codified text up to **Dated: 30-11-2025**. Explicitly reflects omissions by the **Criminal Laws (Amendment) Act, 2025 (Act XXVII of 2025)** (e.g. at lines 6747 and 7431). | Codified penal law reflecting the Criminal Laws (Amendment) Act, 2025. | **Included:** Sections 1 through 511 as present in `raw/ppc.txt`.<br>**Excluded:** Provincial criminal law amendments (e.g. Punjab/Sindh specific enactments); federal codified text is the sole authority. |
+| **Prevention of Electronic Crimes Act, 2016 (PECA)** | `raw/peca.txt` (extracted from `PECA.pdf`, 105 KB; 91 chunks in `chunks.json`) | Enacted **Act No. XL of 2016** as amended through **Act No. II of 2025** (Sections 1 through 56, with insertions 2A–2X, 22A–22C, 26A, 43A, 45A, 50A, 51A). | Codified cybercrime law incorporating the Criminal Laws (Amendment) Act, 2023 and PECA (Amendment) Act, 2025. | **Included:** Sections 1 through 56 as codified in `raw/peca.txt`, including NCCIA and SMPRA provisions.<br>**Status:** Fully incorporated in the verified corpus baseline. |
 
 > [!IMPORTANT]
-> **Corpus Alignment Rule:** Ground-truth legal correctness is strictly anchored to the text inside `raw/*.txt` and `chunks.json`. SFT generation must not generate answers or citations based on external amendments (e.g., PECA Amendment Act 2025) that do not exist in the project's retrieval index.
+> **Corpus Alignment Rule:** Ground-truth legal correctness is strictly anchored to the text inside `raw/*.txt` and `chunks.json`. SFT generation must reflect the exact verified statutory text in the project's retrieval index (including Act II of 2025 for PECA). Legislation absent from the corpus (e.g., Code of Criminal Procedure, Anti-Terrorism Act) must be treated as out-of-corpus refusals.
 
 ---
 
@@ -162,7 +162,7 @@ Rather than forcing an identical refusal sentence for every failure mode, the SF
    - *Target Behavior:* Explicitly state that the cited section does not exist under the referenced statute.  
    - *Example Output:* `"Under Pakistani law, the Pakistan Penal Code, 1860 does not contain a Section 999. The Code concludes at Section 511."`
 2. **Out-of-Corpus Domestic Legal Questions (`refusal_type: "out_of_corpus_law"`):**  
-   - Inquiries about Pakistani laws outside the three project statutes (e.g., Code of Criminal Procedure 1898, Qanun-e-Shahadat Order 1984, Companies Act 2017) or amendments not in the corpus (e.g. PECA Amendment Act 2025).  
+   - Inquiries about Pakistani laws outside the three project statutes (e.g., Code of Criminal Procedure 1898, Qanun-e-Shahadat Order 1984, Anti-Terrorism Act 1997, Companies Act 2017).  
    - *Target Behavior:* Clarify that the question concerns a statute or amendment outside the project scope and refuse substantive analysis. These examples do **not** teach substantive CrPC/QSO law; they teach jurisdictional scope awareness.  
    - *Example Output:* `"This question concerns the Code of Criminal Procedure (CrPC), 1898. The system's statutory authority is limited to the Constitution of Pakistan, the Pakistan Penal Code, and PECA 2016. Because this matter is governed by external procedural law, it cannot be answered from the available statutory corpus."`
 3. **Missing-Context Questions (`refusal_type: "missing_context"`):**  
@@ -184,7 +184,7 @@ Rather than forcing an identical refusal sentence for every failure mode, the SF
 | **Context-Grounded QA** | **40%** (Provisional) | Preceded by `CONTEXT:\n[...]`. Prompt contains instruction + context + question. | **Teaches Evidence Faithfulness:** The model learns to prioritize provided text, adhere strictly to excerpted clauses, cite only from the supplied context, and refuse when the context is insufficient. |
 
 > [!NOTE]
-> **Provisional Ratio Notice:** The 60/40 ratio is an **experimental starting point**, not a mathematically proven optimum. It balances the need for the model to generate robust answers in Arm 3 without requiring retrieved text, while providing sufficient open-book training signal (340 examples) so Arm 4 reliably conditions on ChromaDB retrieved passages.
+> **Provisional Ratio Notice:** The 60/40 ratio is an **experimental starting point**, not a mathematically proven optimum. It balances the need for the model to generate robust answers in Arm 3 without requiring retrieved text (510 standalone examples, 60%), while providing sufficient open-book training signal (340 grounded-context examples, 40%) so Arm 4 reliably conditions on ChromaDB retrieved passages.
 
 ### 5.2 Preventing Cross-Mode Failure
 - **Standalone SFT:** Standalone examples instruct the model to answer from established Pakistani statutory law. Uncertainty is trained via explicit non-existent sections and out-of-corpus laws, not by teaching the model to refuse merely because context is absent.
@@ -270,7 +270,7 @@ The training and evaluation workflow guarantees absolute comparability across th
 
 ```
                             HELD-OUT EVALUATION BENCHMARK
-           (Current: 60 MCQs / 18 OOS -> Planned Target: 80 Dev + 320 Final)
+           (Current: 80 Dev Questions -> Planned Final: 320 Evaluation Questions)
                                            |
          +---------------------------------+---------------------------------+
          |                                 |                                 |
@@ -303,14 +303,16 @@ The training and evaluation workflow guarantees absolute comparability across th
 
 ### 9.1 Actual Existing Benchmark Status (Clarification of Facts)
 - **Currently Implemented and Validated:**
-  - `tests/mcq_dev.json` contains **20 items**.
-  - `tests/mcq_final.json` contains **40 items**.
-  - `tests/out_of_scope.json` contains **18 items**.
-  - `tests/retrieval_test.json` contains **30 items**.
-- **Planned Target (Pending Implementation):** The expanded 400-question benchmark (80 dev and 320 final) is an approved design target in `BENCHMARK_DESIGN_PROPOSAL.md`, but the questions have **not yet been drafted, compiled, or populated into the JSON files**.
-- **Readiness Claim Correction:** The plan is ready in terms of design specification, but dataset generation tooling cannot run against the 400-question benchmark until the questions are drafted and built into `tests/`.
+  - `tests/staged_benchmark_dev.json` exists and contains **80 questions** (31 statutory rules, 15 factual scenarios, 7 multi-hop inquiries, 12 out-of-scope refusals, and 15 retrieval queries). It serves as the primary development benchmark and must be quarantined against all SFT training data.
+  - `DEV_LEGAL_REVIEW_PACKAGE.md` exists and provides 100% (80/80) section parity with `tests/staged_benchmark_dev.json`.
+  - **Review Status Distinction:** The 80 development questions have been programmatically and substantively audited against the frozen corpus (58 fully verified). However, formal final expert legal sign-off for the remaining 22 scenario and multi-hop questions is staged for human advocate review; full legal sign-off should not be claimed until completed.
+  - Legacy prototype splits (`tests/mcq_dev.json`, `tests/mcq_final.json`, `tests/out_of_scope.json`, `tests/retrieval_test.json`) remain in the repository for historical baseline continuity.
+- **Planned Target (Pending Implementation):** The expanded 320-question final evaluation benchmark (`tests/staged_benchmark_final.json`) specified in `BENCHMARK_EXPANSION_PLAN.md` is an approved design target, but its items have **not yet been generated or populated into JSON**. The final benchmark is not complete and must remain cleanly isolated from all SFT data once drafted.
+- **Readiness Claim Correction:** The plan is ready in terms of architectural specification. SFT dataset generation tooling must enforce quarantine against both the existing 80 development questions and the planned 320 final questions.
 
 ### 9.2 Decisions to Finalize During Dataset Generation Tooling
-1. **Benchmark Expansion Execution:** Decide whether to generate the 850 SFT training examples first against the existing 60-question MCQ benchmark, or to draft the 400-question benchmark first to enable the full 4-tier contamination check.
-2. **Implementation of `check_contamination.py`:** Build the automated screening tool to enforce Tier 1 and Tier 2 string/hash rejections and route Tier 3/4 flags to reviewer queues.
-3. **Fine-Tuning Token Constraints:** Finalize whether training sequence length should be capped at 2,048 or 4,096 tokens on Colab GPUs.
+1. **Benchmark Quarantine Sequencing:** Establish the quarantine workflow across both evaluation splits:
+   - Primary Quarantine: SFT dataset generation must immediately enforce strict 4-tier contamination screening against the compiled **80 development benchmark questions** (`tests/staged_benchmark_dev.json`).
+   - Secondary Quarantine: When the **320 final evaluation questions** (`tests/staged_benchmark_final.json`) are subsequently drafted, cross-quarantine must be executed bidirectionally to ensure zero leakage between the SFT dataset and the final evaluation suite.
+2. **Implementation of `check_contamination.py`:** Build the automated screening tool to enforce Tier 1 (exact match) and Tier 2 (normalized hash) automatic rejections, and route Tier 3 (8-gram containment) and Tier 4 (dense semantic similarity $\ge 0.82$) flags to reviewer queues.
+3. **Fine-Tuning Token Constraints:** Finalize whether training sequence length should be capped at 2,048 or 4,096 tokens on Colab GPUs based on assistant completion lengths and context block sizes.

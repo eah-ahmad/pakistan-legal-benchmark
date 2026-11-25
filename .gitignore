@@ -19,6 +19,10 @@ ENV/
 scratch/
 *.log
 chunk_diagnostics.txt
+.pytest_cache/
+
+# Large model artifacts / sentence transformers
+models/
 
 # OS / Editor specific
 .DS_Store

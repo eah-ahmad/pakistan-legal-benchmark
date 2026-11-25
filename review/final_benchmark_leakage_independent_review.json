@@ -1,0 +1,1913 @@
+{
+  "summary": {
+    "review_date": "2026-11-24",
+    "total_reviewed_pairs": 61,
+    "recommendation_breakdown": {
+      "EXCLUDE_FROM_TRAINING": 59,
+      "KEEP": 2
+    },
+    "independent_classification_breakdown": {
+      "CONFIRMED_ANSWER_LEAKAGE": 59,
+      "LEGITIMATE_TOPICAL_OVERLAP": 2
+    },
+    "unique_sft_recommended_exclude": 57,
+    "unique_sft_recommended_keep": 2,
+    "unique_benchmark_questions_protected": 24,
+    "audit_accuracy": {
+      "confirmed_true_positives": 59,
+      "identified_false_positives": 2,
+      "false_positive_pairs": [
+        "sft_scenario_ppc_0039__final_scen_ft_ppc_162",
+        "sft_scenario_ppc_0084__final_scen_mcq_ppc_121"
+      ]
+    }
+  },
+  "reviewed_pairs": [
+    {
+      "pair_id": "sft_rule_ppc_0016__final_rule_ppc_001",
+      "benchmark_id": "final_rule_ppc_001",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_ppc_0016",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-21",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every commissioned officer in the Military, Naval, or Air Forces of Pakistan') for provision ppc-21. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_001.",
+      "benchmark_evidence": {
+        "question": "Under Section 21 of the Pakistan Penal Code, which of the following individuals is explicitly categorized within the definition of a 'public servant'?",
+        "answer_key": "A",
+        "correct_answer_text": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+        "all_options": {
+          "A": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+          "B": "Every private advocate enrolled with a provincial Bar Council",
+          "C": "Any elected managing director of a private limited commercial bank",
+          "D": "Every salaried employee of a private non-governmental charitable trust"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Section 21 of the Pakistan Penal Code provide regarding \"\"Public servant\"\"?",
+        "output": "Governing Provision:\n[PPC Section 21] \u2014 \"Public servant\"\n\nStatutory Text:\n[PPC Section 21] provides: \u201cPublic servant\u201d. The words \u201cpublic servant\u201d denote a person falling under any of the descriptions hereinafter following, namely: * * * * * * * Second. Every Commissioned Officer in the Military Nava"
+      }
+    },
+    {
+      "pair_id": "sft_rule_ppc_0074__final_rule_ppc_006",
+      "benchmark_id": "final_rule_ppc_006",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_ppc_0074",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-82",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Under ten years of age') for provision ppc-82. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_006.",
+      "benchmark_evidence": {
+        "question": "Under Section 82 of the Pakistan Penal Code, what is the statutory age of absolute criminal irresponsibility (doli incapax)?",
+        "answer_key": "B",
+        "correct_answer_text": "Under ten years of age",
+        "all_options": {
+          "A": "Under seven years of age",
+          "B": "Under ten years of age",
+          "C": "Under twelve years of age",
+          "D": "Under fourteen years of age"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Section 82 of the Pakistan Penal Code provide regarding \"Act of a child under ten years of age\"?",
+        "output": "Governing Provision:\n[PPC Section 82] \u2014 Act of a child under ten years of age\n\nStatutory Text:\n[PPC Section 82] provides: Act of child under ten years of age. Nothing is an offence which is done by a child under ten years of age."
+      }
+    },
+    {
+      "pair_id": "sft_rule_ppc_0088__final_rule_ppc_008",
+      "benchmark_id": "final_rule_ppc_008",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_ppc_0088",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-96",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing is an offence which is done in the exercise of the right of private defence') for provision ppc-96. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_008.",
+      "benchmark_evidence": {
+        "question": "What fundamental rule is codified in Section 96 of the Pakistan Penal Code regarding acts done in private defence?",
+        "answer_key": "B",
+        "correct_answer_text": "Nothing is an offence which is done in the exercise of the right of private defence",
+        "all_options": {
+          "A": "Every act of private defence is punishable with a nominal fine",
+          "B": "Nothing is an offence which is done in the exercise of the right of private defence",
+          "C": "Private defence is admissible only when sanctioned in advance by a magistrate",
+          "D": "Private defence cannot be pleaded if the assailant was unarmed"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Section 96 of the Pakistan Penal Code provide regarding \"Things done in private defence\"?",
+        "output": "Governing Provision:\n[PPC Section 96] \u2014 Things done in private defence\n\nStatutory Text:\n[PPC Section 96] provides: Things done in private defence. Nothing is an offence which is done in the exercise of the right of private defence."
+      }
+    },
+    {
+      "pair_id": "sft_rule_constitution_0098__final_rule_const_063",
+      "benchmark_id": "final_rule_const_063",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_constitution_0098",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-4",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('To enjoy the protection of law and to be treated in accordance with law') for provision constitution-4. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_063.",
+      "benchmark_evidence": {
+        "question": "Under Article 4 of the Constitution of Pakistan, what is declared to be the inalienable right of every citizen, and of every other person for the time being within Pakistan?",
+        "answer_key": "A",
+        "correct_answer_text": "To enjoy the protection of law and to be treated in accordance with law",
+        "all_options": {
+          "A": "To enjoy the protection of law and to be treated in accordance with law",
+          "B": "To receive state subsidies for commercial entrepreneurship",
+          "C": "To hold dual citizenship with any foreign state without parliamentary legislation",
+          "D": "To refuse compliance with judicial decrees of superior courts"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Article 4 of the Constitution of Pakistan provide regarding \"Right of individuals to be dealt with in accordance with law, etc\"?",
+        "output": "Governing Provision:\n[Constitution Article 4] \u2014 Right of individuals to be dealt with in accordance with law, etc\n\nStatutory Text:\n[Constitution Article 4] provides: Right of individuals to be dealt with in accordance with law, etc. (1) To enjoy the protection of law and to be treated in accordance "
+      }
+    },
+    {
+      "pair_id": "sft_rule_constitution_0112__final_rule_const_073",
+      "benchmark_id": "final_rule_const_073",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_constitution_0112",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-16",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order') for provision constitution-16. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_073.",
+      "benchmark_evidence": {
+        "question": "Under Article 16 of the Constitution of Pakistan, how is the right to assemble peacefully circumscribed?",
+        "answer_key": "A",
+        "correct_answer_text": "Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order",
+        "all_options": {
+          "A": "Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order",
+          "B": "Citizens may carry automatic firearms to political rallies if licensed",
+          "C": "Public assembly is strictly prohibited across Pakistan at all times",
+          "D": "Assemblies require the unanimous consent of all registered political parties"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Article 16 of the Constitution of Pakistan provide regarding \"Freedom of assembly\"?",
+        "output": "Governing Provision:\n[Constitution Article 16] \u2014 Freedom of assembly\n\nStatutory Text:\n[Constitution Article 16] provides: Freedom of assembly. Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public o"
+      }
+    },
+    {
+      "pair_id": "sft_rule_constitution_0122__final_rule_const_079",
+      "benchmark_id": "final_rule_const_079",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_constitution_0122",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-25",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing in this Article shall prevent the State from making any special provision for the protection of women and children') for provision constitution-25. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_079.",
+      "benchmark_evidence": {
+        "question": "Under Article 25 of the Constitution of Pakistan, what does clause (3) specifically empower the State to do, notwithstanding the equality guarantee?",
+        "answer_key": "A",
+        "correct_answer_text": "Nothing in this Article shall prevent the State from making any special provision for the protection of women and children",
+        "all_options": {
+          "A": "Nothing in this Article shall prevent the State from making any special provision for the protection of women and children",
+          "B": "The State may permanently bar women from higher education",
+          "C": "The State may disenfranchise minority voters in general elections",
+          "D": "The State may deny equal protection of the laws to indigent citizens"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Article 25 of the Constitution of Pakistan provide regarding \"Equality of citizens\"?",
+        "output": "Governing Provision:\n[Constitution Article 25] \u2014 Equality of citizens\n\nStatutory Text:\n[Constitution Article 25] provides: Equality of citizens. (1) All citizens are equal before law and are entitled to equal protection of law. (2) There shall be no discrimination on the basis of sex *. (3) Nothing "
+      }
+    },
+    {
+      "pair_id": "sft_rule_constitution_0148__final_rule_const_084",
+      "benchmark_id": "final_rule_const_084",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_constitution_0148",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-50",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('The President and two Houses to be known respectively as the National Assembly and the Senate') for provision constitution-50. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_084.",
+      "benchmark_evidence": {
+        "question": "Under Article 50 of the Constitution of Pakistan, what constituent bodies compose the Majlis-e-Shoora (Parliament) of Pakistan?",
+        "answer_key": "A",
+        "correct_answer_text": "The President and two Houses to be known respectively as the National Assembly and the Senate",
+        "all_options": {
+          "A": "The President and two Houses to be known respectively as the National Assembly and the Senate",
+          "B": "The Prime Minister, the Chief Ministers, and the Supreme Judicial Council",
+          "C": "The National Assembly and the Council of Common Interests",
+          "D": "The Senate and the Provincial Assemblies in joint convention"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Article 50 of the Constitution of Pakistan provide regarding \"Majlis-e-Shoora (Parliament)\"?",
+        "output": "Governing Provision:\n[Constitution Article 50] \u2014 Majlis-e-Shoora (Parliament)\n\nStatutory Text:\n[Constitution Article 50] provides: Majlis-e-Shoora (Parliament). There shall be a Majlis-e-Shoora (Parliament) of Pakistan consisting of the President and two Houses to be known respectively as the Nation"
+      }
+    },
+    {
+      "pair_id": "sft_rule_constitution_0157__final_rule_const_087",
+      "benchmark_id": "final_rule_const_087",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_constitution_0157",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-59",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Ninety-six members') for provision constitution-59. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_087.",
+      "benchmark_evidence": {
+        "question": "Under Article 59(1) of the Constitution of Pakistan, what is the total membership of the Senate?",
+        "answer_key": "A",
+        "correct_answer_text": "Ninety-six members",
+        "all_options": {
+          "A": "Ninety-six members",
+          "B": "One hundred and four members",
+          "C": "Three hundred and thirty-six members",
+          "D": "Sixty members"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Article 59 of the Constitution of Pakistan provide regarding \"The Senate\"?",
+        "output": "Governing Provision:\n[Constitution Article 59] \u2014 The Senate\n\nStatutory Text:\n[Constitution Article 59] provides: The Senate. (1) The Senate shall consist of ninety-six members, of whom, (a) fourteen shall be elected by the members of each Provincial Assembly; (b) * * * * * * * (c) two on general sea"
+      }
+    },
+    {
+      "pair_id": "sft_rule_peca_0193__final_rule_peca_103",
+      "benchmark_id": "final_rule_peca_103",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_peca_0193",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-5",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-5. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_103.",
+      "benchmark_evidence": {
+        "question": "Under Section 5 of PECA 2016, what punishment is prescribed for intentionally interfering with or damaging an information system or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "B": "Simple imprisonment for two weeks only",
+          "C": "Imprisonment for life",
+          "D": "Fine of ten thousand rupees only"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Section 5 of PECA 2016 provide regarding \"Interference with information system or data\"?",
+        "output": "Governing Provision:\n[PECA Section 5] \u2014 Interference with information system or data\n\nStatutory Text:\n[PECA Section 5] provides as follows: Interference with information system or data.\u2014Whoever with dishonest intention interferes with or damages or causes to be interfered with or damages any part or"
+      }
+    },
+    {
+      "pair_id": "sft_rule_peca_0194__final_rule_peca_104",
+      "benchmark_id": "final_rule_peca_104",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_peca_0194",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-6",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-6. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_104.",
+      "benchmark_evidence": {
+        "question": "Under Section 6 of PECA 2016, what is the maximum imprisonment prescribed for unauthorized access to a critical infrastructure information system or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "B": "Three months simple imprisonment",
+          "C": "Fourteen years rigorous imprisonment",
+          "D": "Capital punishment"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Section 6 of PECA 2016 provide regarding \"Unauthorized access to critical infrastructure information system or data\"?",
+        "output": "Governing Provision:\n[PECA Section 6] \u2014 Unauthorized access to critical infrastructure information system or data\n\nStatutory Text:\n[PECA Section 6] provides as follows: Unauthorized access to critical infrastructure information system or data.\u2014 Whoever with dishonest intention gains unauthorized acc"
+      }
+    },
+    {
+      "pair_id": "sft_rule_peca_0195__final_rule_peca_105",
+      "benchmark_id": "final_rule_peca_105",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_peca_0195",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-7",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both') for provision peca-7. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_105.",
+      "benchmark_evidence": {
+        "question": "What is the maximum term of imprisonment prescribed under Section 7 of PECA 2016 for unauthorized copying or transmission of critical infrastructure data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+          "B": "Six months imprisonment",
+          "C": "One year simple imprisonment",
+          "D": "A nominal fine of fifty thousand rupees"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Section 7 of PECA 2016 provide regarding \"Unauthorized copying or transmission of critical infrastructure data\"?",
+        "output": "Governing Provision:\n[PECA Section 7] \u2014 Unauthorized copying or transmission of critical infrastructure data\n\nStatutory Text:\n[PECA Section 7] provides as follows: Unauthorized copying or transmission of critical infrastructure data.\u2014 Whoever with dishonest intention and without authorization copies"
+      }
+    },
+    {
+      "pair_id": "sft_rule_peca_0196__final_rule_peca_106",
+      "benchmark_id": "final_rule_peca_106",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_peca_0196",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-8",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both') for provision peca-8. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_106.",
+      "benchmark_evidence": {
+        "question": "Under Section 8 of PECA 2016, what punishment is prescribed for interfering with or damaging critical infrastructure information systems or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+          "B": "Two years imprisonment",
+          "C": "Three months probation",
+          "D": "Fine of one hundred thousand rupees without imprisonment"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Section 8 of PECA 2016 provide regarding \"Interference with critical infrastructure information system or data\"?",
+        "output": "Governing Provision:\n[PECA Section 8] \u2014 Interference with critical infrastructure information system or data\n\nStatutory Text:\n[PECA Section 8] provides as follows: Interference with critical infrastructure information system or data.\u2014 Whoever with dishonest intention interferes with or damages, or c"
+      }
+    },
+    {
+      "pair_id": "sft_rule_peca_0197__final_rule_peca_107",
+      "benchmark_id": "final_rule_peca_107",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_rule_peca_0197",
+      "sft_category": "statutory_rule",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-9",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_107 on shared provision peca-9. Quarantining prevents evaluation contamination.",
+      "benchmark_evidence": {
+        "question": "Under Section 9 of PECA 2016, what constitutes the offence of 'glorification of an offence', and what is the maximum penalty?",
+        "answer_key": "A",
+        "correct_answer_text": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+        "all_options": {
+          "A": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+          "B": "Publishing textbook academic histories of world military conflicts",
+          "C": "Reporting objective courtroom verdicts delivered by anti-terrorism courts",
+          "D": "Filing a criminal appeal on behalf of a convicted person"
+        }
+      },
+      "sft_evidence": {
+        "input": "What does Section 9 of PECA 2016 provide regarding \"Glorification of an offence\"?",
+        "output": "Governing Provision:\n[PECA Section 9] \u2014 Glorification of an offence\n\nStatutory Text:\n[PECA Section 9] provides as follows: Glorification of an offence.\u2014 (1) Whoever prepares or disseminates information, through any information system or device, with the intent to glorify an offence relating to terro"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_ppc_0001__final_rule_ppc_001",
+      "benchmark_id": "final_rule_ppc_001",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_ppc_0001",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-21",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every commissioned officer in the Military, Naval, or Air Forces of Pakistan') for provision ppc-21. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_001.",
+      "benchmark_evidence": {
+        "question": "Under Section 21 of the Pakistan Penal Code, which of the following individuals is explicitly categorized within the definition of a 'public servant'?",
+        "answer_key": "A",
+        "correct_answer_text": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+        "all_options": {
+          "A": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+          "B": "Every private advocate enrolled with a provincial Bar Council",
+          "C": "Any elected managing director of a private limited commercial bank",
+          "D": "Every salaried employee of a private non-governmental charitable trust"
+        }
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PPC Section 21] \u2014 \"\"Public servant\"\" \u2014 establish under the Pakistan Penal Code?",
+        "output": "Governing Provision:\n[PPC Section 21] \u2014 \"Public servant\"\n\nStatutory Text:\n\u201cPublic servant\u201d. The words \u201cpublic servant\u201d denote a person falling under any of the descriptions hereinafter following, namely: * * * * * * * Second. Every Commissioned Officer in the Military Naval or Air Forces of Pakistan"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_ppc_0039__final_scen_ft_ppc_162",
+      "benchmark_id": "final_scen_ft_ppc_162",
+      "benchmark_category": "factual_scenario",
+      "sft_id": "sft_scenario_ppc_0039",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "SCENARIO_LEAKAGE",
+      "independent_classification": "LEGITIMATE_TOPICAL_OVERLAP",
+      "audit_verdict_validity": "AUDIT_FALSE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-103",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": false,
+      "final_recommendation": "KEEP",
+      "reasoning": "Audit flagged scenario word overlap on general statutory terminology. However, SFT candidate sft_scenario_ppc_0039 is a statutory definition query and does NOT contain the specific narrative facts, scenario characters, or situation tested by benchmark final_scen_ft_ppc_162. The scenario in the benchmark remains completely uncompromised.",
+      "benchmark_evidence": {
+        "question": "In the middle of the night, a homeowner awakens to find two armed burglars breaking through his residential bedroom window with crowbars and firearms. Believing his family is in mortal danger, the homeowner fires a licensed shotgun, killing one burglar. Evaluate whether the right of private defence of property shields the homeowner under Section 103 PPC.",
+        "answer_key": "The homeowner is shielded from criminal liability under Section 103 of the Pakistan Penal Code. Section 103 explicitly enacts that the right of private defence of property extends to voluntarily causing death in cases of house-breaking by night, robbery, or mischief by fire committed on any building used as a human dwelling. Because the intruders committed house-breaking by night armed with lethal weapons, the homeowner's defensive force was lawful. [PPC Section 103, PPC Section 96]",
+        "correct_answer_text": "The homeowner is shielded from criminal liability under Section 103 of the Pakistan Penal Code. Section 103 explicitly enacts that the right of private defence of property extends to voluntarily causing death in cases of house-breaking by night, robbery, or mischief by fire committed on any building used as a human dwelling. Because the intruders committed house-breaking by night armed with lethal weapons, the homeowner's defensive force was lawful. [PPC Section 103, PPC Section 96]",
+        "all_options": {}
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PPC Section 103] \u2014 \"When the right of private defence of property extends to causing death\" \u2014 establish under the Pakistan Penal Code?",
+        "output": "Governing Provision:\n[PPC Section 103] \u2014 When the right of private defence of property extends to causing death\n\nStatutory Text:\nWhen the right of private defence of property extends to causing death. The right of private defence of property extends, under the restrictions mentioned in section 99, t"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_ppc_0055__final_rule_ppc_015",
+      "benchmark_id": "final_rule_ppc_015",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_ppc_0055",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-120B",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('In the same manner as if he had abetted such offence') for provision ppc-120B. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_015.",
+      "benchmark_evidence": {
+        "question": "Under Section 120B(1) of the Pakistan Penal Code, how is a person punished for participating in a criminal conspiracy to commit an offence punishable with death or imprisonment for life, where no express provision is made?",
+        "answer_key": "B",
+        "correct_answer_text": "In the same manner as if he had abetted such offence",
+        "all_options": {
+          "A": "With a fine of five thousand rupees only",
+          "B": "In the same manner as if he had abetted such offence",
+          "C": "With simple imprisonment not exceeding one year",
+          "D": "He cannot be prosecuted unless the substantive offence was fully consummated"
+        }
+      },
+      "sft_evidence": {
+        "input": "A situation arises in which: \"Whoever is a party to a criminal conspiracy other than a criminal conspiracy to commit an offence punishable as aforesai\". Which provision of the Pakistan Penal Code is most directly engaged, and what statutory consequence does it prescribe?",
+        "output": "Governing Provision:\n[PPC Section 120B] \u2014 Punishment of criminal conspiracy\n\nStatutory Text:\nPunishment of criminal conspiracy. (1) Whoever is a party to a criminal conspiracy to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or upward"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_ppc_0084__final_scen_mcq_ppc_121",
+      "benchmark_id": "final_scen_mcq_ppc_121",
+      "benchmark_category": "factual_scenario",
+      "sft_id": "sft_scenario_ppc_0084",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "SCENARIO_LEAKAGE",
+      "independent_classification": "LEGITIMATE_TOPICAL_OVERLAP",
+      "audit_verdict_validity": "AUDIT_FALSE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-148",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": false,
+      "final_recommendation": "KEEP",
+      "reasoning": "Audit flagged scenario word overlap on general statutory terminology. However, SFT candidate sft_scenario_ppc_0084 is a statutory definition query and does NOT contain the specific narrative facts, scenario characters, or situation tested by benchmark final_scen_mcq_ppc_121. The scenario in the benchmark remains completely uncompromised.",
+      "benchmark_evidence": {
+        "question": "A mob of six armed individuals carrying firearms and axes forcibly storms a commercial plaza to evict tenants, firing shots in the air and breaking display windows. Which specific provision of the Pakistan Penal Code directly penalizes their conduct?",
+        "answer_key": "A",
+        "correct_answer_text": "Section 148 PPC (Rioting, armed with deadly weapon)",
+        "all_options": {
+          "A": "Section 148 PPC (Rioting, armed with deadly weapon)",
+          "B": "Section 379 PPC (Simple theft)",
+          "C": "Section 403 PPC (Dishonest misappropriation)",
+          "D": "Section 489-F PPC (Dishonestly issuing a cheque)"
+        }
+      },
+      "sft_evidence": {
+        "input": "A situation arises in which: \"Whoever is guilty of rioting, being armed with a deadly weapon or with anything which, used as a weapon of offence, is l\". Which provision of the Pakistan Penal Code is most directly engaged, and what statutory consequence does it prescribe?",
+        "output": "Governing Provision:\n[PPC Section 148] \u2014 Rioting, armed with deadly weapon\n\nStatutory Text:\nRioting, armed with deadly weapon. Whoever is guilty of rioting, being armed with a deadly weapon or with anything which, used as a weapon of offence, is likely to cause death, shall be punished with imprison"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0118__final_rule_peca_103",
+      "benchmark_id": "final_rule_peca_103",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0118",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-5",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-5. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_103.",
+      "benchmark_evidence": {
+        "question": "Under Section 5 of PECA 2016, what punishment is prescribed for intentionally interfering with or damaging an information system or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "B": "Simple imprisonment for two weeks only",
+          "C": "Imprisonment for life",
+          "D": "Fine of ten thousand rupees only"
+        }
+      },
+      "sft_evidence": {
+        "input": "A situation arises in which: \"Whoever with dishonest intention interferes with or damages or causes to be interfered with or damages any part or whole\". Which provision of the Prevention of Electronic Crimes Act, 2016 is most directly engaged, and what statutory consequence does it prescribe?",
+        "output": "Governing Provision:\n[PECA Section 5] \u2014 Interference with information system or data\n\nStatutory Text:\nInterference with information system or data.\u2014Whoever with dishonest intention interferes with or damages or causes to be interfered with or damages any part or whole of an information system or dat"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0119__final_rule_peca_104",
+      "benchmark_id": "final_rule_peca_104",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0119",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-6",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-6. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_104.",
+      "benchmark_evidence": {
+        "question": "Under Section 6 of PECA 2016, what is the maximum imprisonment prescribed for unauthorized access to a critical infrastructure information system or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "B": "Three months simple imprisonment",
+          "C": "Fourteen years rigorous imprisonment",
+          "D": "Capital punishment"
+        }
+      },
+      "sft_evidence": {
+        "input": "A situation arises in which: \"Whoever with dishonest intention gains unauthorized access to any critical infrastructure information system or data sha\". Which provision of the Prevention of Electronic Crimes Act, 2016 is most directly engaged, and what statutory consequence does it prescribe?",
+        "output": "Governing Provision:\n[PECA Section 6] \u2014 Unauthorized access to critical infrastructure information system or data\n\nStatutory Text:\nUnauthorized access to critical infrastructure information system or data.\u2014 Whoever with dishonest intention gains unauthorized access to any critical infrastructure inf"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0121__final_rule_peca_106",
+      "benchmark_id": "final_rule_peca_106",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0121",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-8",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both') for provision peca-8. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_106.",
+      "benchmark_evidence": {
+        "question": "Under Section 8 of PECA 2016, what punishment is prescribed for interfering with or damaging critical infrastructure information systems or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+          "B": "Two years imprisonment",
+          "C": "Three months probation",
+          "D": "Fine of one hundred thousand rupees without imprisonment"
+        }
+      },
+      "sft_evidence": {
+        "input": "A situation arises in which: \"Whoever with dishonest intention interferes with or damages, or causes to be interfered with or damaged, any part or who\". Which provision of the Prevention of Electronic Crimes Act, 2016 is most directly engaged, and what statutory consequence does it prescribe?",
+        "output": "Governing Provision:\n[PECA Section 8] \u2014 Interference with critical infrastructure information system or data\n\nStatutory Text:\nInterference with critical infrastructure information system or data.\u2014 Whoever with dishonest intention interferes with or damages, or causes to be interfered with or damaged"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0122__final_rule_peca_107",
+      "benchmark_id": "final_rule_peca_107",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0122",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-9",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_107 on shared provision peca-9. Quarantining prevents evaluation contamination.",
+      "benchmark_evidence": {
+        "question": "Under Section 9 of PECA 2016, what constitutes the offence of 'glorification of an offence', and what is the maximum penalty?",
+        "answer_key": "A",
+        "correct_answer_text": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+        "all_options": {
+          "A": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+          "B": "Publishing textbook academic histories of world military conflicts",
+          "C": "Reporting objective courtroom verdicts delivered by anti-terrorism courts",
+          "D": "Filing a criminal appeal on behalf of a convicted person"
+        }
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PECA Section 9] \u2014 \"Glorification of an offence\" \u2014 establish under the Prevention of Electronic Crimes Act, 2016?",
+        "output": "Governing Provision:\n[PECA Section 9] \u2014 Glorification of an offence\n\nStatutory Text:\nGlorification of an offence.\u2014 (1) Whoever prepares or disseminates information, through any information system or device, with the intent to glorify an offence relating to terrorism, or any person convicted of a cri"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0125__final_rule_peca_110",
+      "benchmark_id": "final_rule_peca_110",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0125",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-12",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to seven years, or with fine, or with both') for provision peca-12. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_110.",
+      "benchmark_evidence": {
+        "question": "Under Section 12 of PECA 2016, what is the maximum imprisonment for preparing or disseminating information that invites, motivates to fund, recruits, or plans for terrorism?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to seven years, or with fine, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to seven years, or with fine, or with both",
+          "B": "Two years imprisonment",
+          "C": "Three months simple imprisonment",
+          "D": "Five thousand rupees fine only"
+        }
+      },
+      "sft_evidence": {
+        "input": "A situation arises in which: \"Whoever prepares or disseminates information, through any information system or device, that invites or motivates to fun\". Which provision of the Prevention of Electronic Crimes Act, 2016 is most directly engaged, and what statutory consequence does it prescribe?",
+        "output": "Governing Provision:\n[PECA Section 12] \u2014 Recruitment, funding and planning of terrorism\n\nStatutory Text:\nRecruitment, funding and planning of terrorism.\u2014 Whoever prepares or disseminates information, through any information system or device, that invites or motivates to fund, or recruits people for "
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0126__final_rule_peca_111",
+      "benchmark_id": "final_rule_peca_111",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0126",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-13",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both') for provision peca-13. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_111.",
+      "benchmark_evidence": {
+        "question": "Under Section 13(1) of PECA 2016, what is the punishment for basic electronic forgery?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both",
+          "B": "Imprisonment for life",
+          "C": "Six months imprisonment",
+          "D": "Fine of ten thousand rupees only"
+        }
+      },
+      "sft_evidence": {
+        "input": "A situation arises in which: \"Whoever commits offence under sub-section (1) in relation to a critical infrastructure information system or data shall \". Which provision of the Prevention of Electronic Crimes Act, 2016 is most directly engaged, and what statutory consequence does it prescribe?",
+        "output": "Governing Provision:\n[PECA Section 13] \u2014 Electronic forgery\n\nStatutory Text:\nElectronic forgery.\u2014 (1) Whoever interferes with or uses any information system, device or data, with the intent to cause damage or injury to the public or to any person, or to make any illegal claim or title or to cause an"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0128__final_rule_peca_113",
+      "benchmark_id": "final_rule_peca_113",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0128",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-15",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both') for provision peca-15. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_113.",
+      "benchmark_evidence": {
+        "question": "Under Section 15 of PECA 2016, what is the maximum imprisonment for producing, supplying, or importing a device primarily to be used in committing a PECA offence?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both",
+          "B": "Five years imprisonment",
+          "C": "Ten years imprisonment",
+          "D": "Imprisonment for life"
+        }
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PECA Section 15] \u2014 \"Making, obtaining, or supplying device for use in offence\" \u2014 establish under the Prevention of Electronic Crimes Act, 2016?",
+        "output": "Governing Provision:\n[PECA Section 15] \u2014 Making, obtaining, or supplying device for use in offence\n\nStatutory Text:\nMaking, obtaining, or supplying device for use in offence. \u2014Whoever produces, makes, generates, adapts, exports, supplies, offers to supply or imports for use any information system, d"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0130__final_rule_peca_115",
+      "benchmark_id": "final_rule_peca_115",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0130",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-17",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-17. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_115.",
+      "benchmark_evidence": {
+        "question": "Under Section 17 of PECA 2016, what is the maximum punishment for selling or providing SIM cards without verification of subscriber antecedents in the approved manner?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "B": "Ten years imprisonment",
+          "C": "Simple fine of five thousand rupees without imprisonment",
+          "D": "Suspension of telecom license for twenty-four hours only"
+        }
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PECA Section 17] \u2014 \"Unauthorized issuance of SIM cards etc\" \u2014 establish under the Prevention of Electronic Crimes Act, 2016?",
+        "output": "Governing Provision:\n[PECA Section 17] \u2014 Unauthorized issuance of SIM cards etc\n\nStatutory Text:\nUnauthorized issuance of SIM cards etc.\u2014Whoever sells or otherwise provides subscriber identity module (SIM) card, re-usable identification module (R-IUM) or universal integrated circuit card (UICC) or o"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0131__final_rule_peca_116",
+      "benchmark_id": "final_rule_peca_116",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0131",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-18",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-18. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_116.",
+      "benchmark_evidence": {
+        "question": "Under Section 18 of PECA 2016, what is the maximum punishment for altering or tampering with the unique device identifier of any communication equipment?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "B": "Six months simple imprisonment",
+          "C": "Fourteen years imprisonment",
+          "D": "Fine of fifty thousand rupees only"
+        }
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PECA Section 18] \u2014 \"Tampering, etc. of communication equipment\" \u2014 establish under the Prevention of Electronic Crimes Act, 2016?",
+        "output": "Governing Provision:\n[PECA Section 18] \u2014 Tampering, etc. of communication equipment\n\nStatutory Text:\nTampering, etc. of communication equipment.\u2014Whoever unlawfully or without authorization changes, alters, tampers with or re-programs unique device identifier of any communication equipment including "
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0132__final_rule_peca_117",
+      "benchmark_id": "final_rule_peca_117",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0132",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-19",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-19. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_117.",
+      "benchmark_evidence": {
+        "question": "Under Section 19 of PECA 2016, what punishment is prescribed for unauthorized interception by technical means of non-public transmissions or electromagnetic emissions?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "B": "Imprisonment for life",
+          "C": "One month simple imprisonment",
+          "D": "Administrative transfer to another department"
+        }
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PECA Section 19] \u2014 \"Unauthorized interception\" \u2014 establish under the Prevention of Electronic Crimes Act, 2016?",
+        "output": "Governing Provision:\n[PECA Section 19] \u2014 Unauthorized interception\n\nStatutory Text:\nUnauthorized interception.\u2014 Whoever with dishonest intention commits unauthorized interception by technical means of\u2014 (a) any transmission that is not intended to be and is not open to the public, from or within an i"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0133__final_rule_peca_118",
+      "benchmark_id": "final_rule_peca_118",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0133",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-20",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_118 on shared provision peca-20. Quarantining prevents evaluation contamination.",
+      "benchmark_evidence": {
+        "question": "Under Section 20(1) of PECA 2016, what constitutes the offence against dignity of a natural person, and what is its statutory punishment?",
+        "answer_key": "A",
+        "correct_answer_text": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+        "all_options": {
+          "A": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+          "B": "Broadcasting licensed news on television under PEMRA regulations",
+          "C": "Filing a truthful complaint of fraud before the Federal Investigation Agency",
+          "D": "Expressing political satire during a live parliamentary assembly debate"
+        }
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PECA Section 20] \u2014 \"Offences against dignity of a natural person\" \u2014 establish under the Prevention of Electronic Crimes Act, 2016?",
+        "output": "Governing Provision:\n[PECA Section 20] \u2014 Offences against dignity of a natural person\n\nStatutory Text:\nOffences against dignity of a natural person.\u2014 (1) Whoever intentionally and publicly exhibits or displays or transmits any information through any information system, which he knows to be false, a"
+      }
+    },
+    {
+      "pair_id": "sft_scenario_peca_0139__final_rule_peca_119",
+      "benchmark_id": "final_rule_peca_119",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_scenario_peca_0139",
+      "sft_category": "factual_scenario",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-23",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to two years, or with fine which may extend to one million rupees, or with both') for provision peca-23. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_119.",
+      "benchmark_evidence": {
+        "question": "Under Section 23 of PECA 2016, what is the maximum imprisonment prescribed for writing, offering, or distributing malicious code with intent to cause damage to an information system?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to two years, or with fine which may extend to one million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to two years, or with fine which may extend to one million rupees, or with both",
+          "B": "Ten years rigorous imprisonment",
+          "C": "One month simple imprisonment",
+          "D": "Mandatory community service cleaning municipal computers"
+        }
+      },
+      "sft_evidence": {
+        "input": "What rule or requirement does [PECA Section 23] \u2014 \"Malicious code\" \u2014 establish under the Prevention of Electronic Crimes Act, 2016?",
+        "output": "Governing Provision:\n[PECA Section 23] \u2014 Malicious code\n\nStatutory Text:\nMalicious code.\u2014Whoever willfully and without authorization writes, offers, makes available, distributes or transmits malicious code through an information system or device, with intent to cause harm to any information system o"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_ppc_0008__final_rule_ppc_001",
+      "benchmark_id": "final_rule_ppc_001",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_ppc_0008",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-21",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every commissioned officer in the Military, Naval, or Air Forces of Pakistan') for provision ppc-21. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_001.",
+      "benchmark_evidence": {
+        "question": "Under Section 21 of the Pakistan Penal Code, which of the following individuals is explicitly categorized within the definition of a 'public servant'?",
+        "answer_key": "A",
+        "correct_answer_text": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+        "all_options": {
+          "A": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+          "B": "Every private advocate enrolled with a provincial Bar Council",
+          "C": "Any elected managing director of a private limited commercial bank",
+          "D": "Every salaried employee of a private non-governmental charitable trust"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PPC Section 21] (\"Public servant\") and [PPC Section 22] (\"Moveable property\") of the Pakistan Penal Code interact? Explain the statutory relationship between these two provisions.",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PPC Section 21]: \"Public servant\"\n\u201cPublic servant\u201d. The words \u201cpublic servant\u201d denote a person falling under any of the descriptions hereinafter following, namely: * * * * * * * Second. Every Commissioned Officer in th"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_ppc_0044__final_rule_ppc_008",
+      "benchmark_id": "final_rule_ppc_008",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_ppc_0044",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-96",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing is an offence which is done in the exercise of the right of private defence') for provision ppc-96. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_008.",
+      "benchmark_evidence": {
+        "question": "What fundamental rule is codified in Section 96 of the Pakistan Penal Code regarding acts done in private defence?",
+        "answer_key": "B",
+        "correct_answer_text": "Nothing is an offence which is done in the exercise of the right of private defence",
+        "all_options": {
+          "A": "Every act of private defence is punishable with a nominal fine",
+          "B": "Nothing is an offence which is done in the exercise of the right of private defence",
+          "C": "Private defence is admissible only when sanctioned in advance by a magistrate",
+          "D": "Private defence cannot be pleaded if the assailant was unarmed"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PPC Section 96] (Things done in private defence) and [PPC Section 97] (Right of private defence of the body and of property) of the Pakistan Penal Code interact? Explain the statutory relationship between these two provisions.",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PPC Section 96]: Things done in private defence\nThings done in private defence. Nothing is an offence which is done in the exercise of the right of private defence.\n\nProvision 2 \u2014 [PPC Section 97]: Right of private def"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_ppc_0057__final_rule_ppc_015",
+      "benchmark_id": "final_rule_ppc_015",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_ppc_0057",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-120B",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('In the same manner as if he had abetted such offence') for provision ppc-120B. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_015.",
+      "benchmark_evidence": {
+        "question": "Under Section 120B(1) of the Pakistan Penal Code, how is a person punished for participating in a criminal conspiracy to commit an offence punishable with death or imprisonment for life, where no express provision is made?",
+        "answer_key": "B",
+        "correct_answer_text": "In the same manner as if he had abetted such offence",
+        "all_options": {
+          "A": "With a fine of five thousand rupees only",
+          "B": "In the same manner as if he had abetted such offence",
+          "C": "With simple imprisonment not exceeding one year",
+          "D": "He cannot be prosecuted unless the substantive offence was fully consummated"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PPC Section 120A] (Definition of criminal conspiracy) and [PPC Section 120B] (Punishment of criminal conspiracy) of the Pakistan Penal Code interact? Explain the statutory relationship between these two provisions.",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PPC Section 120A]: Definition of criminal conspiracy\nDefinition of criminal conspiracy. When two or more persons agree to do, or cause to be done, (1) an illegal act, or (2) an act which is not illegal by illegal means"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_ppc_0072__final_rule_ppc_019",
+      "benchmark_id": "final_rule_ppc_019",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_ppc_0072",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-146",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly') for provision ppc-146. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_019.",
+      "benchmark_evidence": {
+        "question": "Under Section 146 of the Pakistan Penal Code, when does an assembly become guilty of the specific offence of 'rioting'?",
+        "answer_key": "A",
+        "correct_answer_text": "Whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly",
+        "all_options": {
+          "A": "Whenever force or violence is used by an unlawful assembly, or by any member thereof, in prosecution of the common object of such assembly",
+          "B": "Whenever five or more persons assemble silently in a public park after sunset",
+          "C": "Whenever an individual delivers a loud political speech in a private residence",
+          "D": "Whenever an assembly peacefully disobeys a municipal traffic regulation without force"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PPC Section 145] (Joining or continuing in unlawful assembly, knowing it has been commanded to disperse) and [PPC Section 146] (Rioting) of the Pakistan Penal Code interact? Explain the statutory relationship between these two provisions.",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PPC Section 145]: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse\nJoining or continuing in unlawful assembly, knowing it has been commanded to disperse. Whoever joins or continues "
+      }
+    },
+    {
+      "pair_id": "sft_multihop_constitution_0082__final_rule_const_063",
+      "benchmark_id": "final_rule_const_063",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_constitution_0082",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-4",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('To enjoy the protection of law and to be treated in accordance with law') for provision constitution-4. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_063.",
+      "benchmark_evidence": {
+        "question": "Under Article 4 of the Constitution of Pakistan, what is declared to be the inalienable right of every citizen, and of every other person for the time being within Pakistan?",
+        "answer_key": "A",
+        "correct_answer_text": "To enjoy the protection of law and to be treated in accordance with law",
+        "all_options": {
+          "A": "To enjoy the protection of law and to be treated in accordance with law",
+          "B": "To receive state subsidies for commercial entrepreneurship",
+          "C": "To hold dual citizenship with any foreign state without parliamentary legislation",
+          "D": "To refuse compliance with judicial decrees of superior courts"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [Constitution Article 4] (Right of individuals to be dealt with in accordance with law, etc) and [Constitution Article 5] (Loyalty to State and obedience to Constitution and law) of the Constitution of Pakistan interact? Explain the statutory relationship between these two provisions.",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [Constitution Article 4]: Right of individuals to be dealt with in accordance with law, etc\nRight of individuals to be dealt with in accordance with law, etc. (1) To enjoy the protection of law and to be treated in acco"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_peca_0247__final_rule_peca_103",
+      "benchmark_id": "final_rule_peca_103",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_peca_0247",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-5",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-5. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_103.",
+      "benchmark_evidence": {
+        "question": "Under Section 5 of PECA 2016, what punishment is prescribed for intentionally interfering with or damaging an information system or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "B": "Simple imprisonment for two weeks only",
+          "C": "Imprisonment for life",
+          "D": "Fine of ten thousand rupees only"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PECA Section 5] (Interference with information system or data) and [PECA Section 6] (Unauthorized access to critical infrastructure information system or data) of the Prevention of Electronic Crimes Act, 2016 interact? Explain the statutory relationship between these two provisions.",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PECA Section 5]: Interference with information system or data\nInterference with information system or data.\u2014Whoever with dishonest intention interferes with or damages or causes to be interfered with or damages any par"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_peca_0247__final_rule_peca_104",
+      "benchmark_id": "final_rule_peca_104",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_peca_0247",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-6",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-6. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_104.",
+      "benchmark_evidence": {
+        "question": "Under Section 6 of PECA 2016, what is the maximum imprisonment prescribed for unauthorized access to a critical infrastructure information system or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "B": "Three months simple imprisonment",
+          "C": "Fourteen years rigorous imprisonment",
+          "D": "Capital punishment"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PECA Section 5] (Interference with information system or data) and [PECA Section 6] (Unauthorized access to critical infrastructure information system or data) of the Prevention of Electronic Crimes Act, 2016 interact? Explain the statutory relationship between these two provisions.",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PECA Section 5]: Interference with information system or data\nInterference with information system or data.\u2014Whoever with dishonest intention interferes with or damages or causes to be interfered with or damages any par"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_peca_0248__final_rule_peca_105",
+      "benchmark_id": "final_rule_peca_105",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_peca_0248",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-7",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both') for provision peca-7. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_105.",
+      "benchmark_evidence": {
+        "question": "What is the maximum term of imprisonment prescribed under Section 7 of PECA 2016 for unauthorized copying or transmission of critical infrastructure data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+          "B": "Six months imprisonment",
+          "C": "One year simple imprisonment",
+          "D": "A nominal fine of fifty thousand rupees"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PECA Section 7] (Unauthorized copying or transmission of critical infrastructure data) and [PECA Section 8] (Interference with critical infrastructure information system or data) of the Prevention of Electronic Crimes Act, 2016 interact? Explain the statutory relationship between these two p",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PECA Section 7]: Unauthorized copying or transmission of critical infrastructure data\nUnauthorized copying or transmission of critical infrastructure data.\u2014 Whoever with dishonest intention and without authorization co"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_peca_0248__final_rule_peca_106",
+      "benchmark_id": "final_rule_peca_106",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_peca_0248",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-8",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both') for provision peca-8. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_106.",
+      "benchmark_evidence": {
+        "question": "Under Section 8 of PECA 2016, what punishment is prescribed for interfering with or damaging critical infrastructure information systems or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+          "B": "Two years imprisonment",
+          "C": "Three months probation",
+          "D": "Fine of one hundred thousand rupees without imprisonment"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PECA Section 7] (Unauthorized copying or transmission of critical infrastructure data) and [PECA Section 8] (Interference with critical infrastructure information system or data) of the Prevention of Electronic Crimes Act, 2016 interact? Explain the statutory relationship between these two p",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PECA Section 7]: Unauthorized copying or transmission of critical infrastructure data\nUnauthorized copying or transmission of critical infrastructure data.\u2014 Whoever with dishonest intention and without authorization co"
+      }
+    },
+    {
+      "pair_id": "sft_multihop_peca_0254__final_rule_peca_118",
+      "benchmark_id": "final_rule_peca_118",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_multihop_peca_0254",
+      "sft_category": "multi_hop",
+      "sft_prompt_mode": "standalone",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-20",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_118 on shared provision peca-20. Quarantining prevents evaluation contamination.",
+      "benchmark_evidence": {
+        "question": "Under Section 20(1) of PECA 2016, what constitutes the offence against dignity of a natural person, and what is its statutory punishment?",
+        "answer_key": "A",
+        "correct_answer_text": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+        "all_options": {
+          "A": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+          "B": "Broadcasting licensed news on television under PEMRA regulations",
+          "C": "Filing a truthful complaint of fraud before the Federal Investigation Agency",
+          "D": "Expressing political satire during a live parliamentary assembly debate"
+        }
+      },
+      "sft_evidence": {
+        "input": "How do [PECA Section 19] (Unauthorized interception) and [PECA Section 20] (Offences against dignity of a natural person) of the Prevention of Electronic Crimes Act, 2016 interact? Explain the statutory relationship between these two provisions.",
+        "output": "This question requires reading two statutory provisions together:\n\nProvision 1 \u2014 [PECA Section 19]: Unauthorized interception\nUnauthorized interception.\u2014 Whoever with dishonest intention commits unauthorized interception by technical means of\u2014 (a) any transmission that is not intended to be and is n"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_ppc_0016__final_rule_ppc_001",
+      "benchmark_id": "final_rule_ppc_001",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_ppc_0016",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-21",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every commissioned officer in the Military, Naval, or Air Forces of Pakistan') for provision ppc-21. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_001.",
+      "benchmark_evidence": {
+        "question": "Under Section 21 of the Pakistan Penal Code, which of the following individuals is explicitly categorized within the definition of a 'public servant'?",
+        "answer_key": "A",
+        "correct_answer_text": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+        "all_options": {
+          "A": "Every commissioned officer in the Military, Naval, or Air Forces of Pakistan",
+          "B": "Every private advocate enrolled with a provincial Bar Council",
+          "C": "Any elected managing director of a private limited commercial bank",
+          "D": "Every salaried employee of a private non-governmental charitable trust"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PPC Section 21 - \"Public servant\"]\n\u201cPublic servant\u201d. The words \u201cpublic servant\u201d denote a person falling under any of the descriptions hereinafter following, namely: * * * * * * * Second. Every Commissioned Officer in the Military Naval or Air Forces of Pakistan while serving under the Fede",
+        "output": "Based on the provided context, [PPC Section 21] \u2014 \"Public servant\" \u2014 provides:\n\u201cPublic servant\u201d. The words \u201cpublic servant\u201d denote a person falling under any of the descriptions hereinafter following, namely: * * * * * * * Second. Every Commissioned Officer in the Military Naval or Air Forces of Pak"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_ppc_0074__final_rule_ppc_006",
+      "benchmark_id": "final_rule_ppc_006",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_ppc_0074",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-82",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Under ten years of age') for provision ppc-82. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_006.",
+      "benchmark_evidence": {
+        "question": "Under Section 82 of the Pakistan Penal Code, what is the statutory age of absolute criminal irresponsibility (doli incapax)?",
+        "answer_key": "B",
+        "correct_answer_text": "Under ten years of age",
+        "all_options": {
+          "A": "Under seven years of age",
+          "B": "Under ten years of age",
+          "C": "Under twelve years of age",
+          "D": "Under fourteen years of age"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PPC Section 82 - Act of a child under ten years of age]\nAct of child under ten years of age. Nothing is an offence which is done by a child under ten years of age.\n\nQUESTION:\nBased on the provided context, what does Section 82 of the PPC prescribe regarding \"Act of a child under ten years ",
+        "output": "Based on the provided context, [PPC Section 82] \u2014 Act of a child under ten years of age \u2014 provides:\nAct of child under ten years of age. Nothing is an offence which is done by a child under ten years of age.\n\nGoverning Provision:\n[PPC Section 82]"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_ppc_0088__final_rule_ppc_008",
+      "benchmark_id": "final_rule_ppc_008",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_ppc_0088",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-96",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing is an offence which is done in the exercise of the right of private defence') for provision ppc-96. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_008.",
+      "benchmark_evidence": {
+        "question": "What fundamental rule is codified in Section 96 of the Pakistan Penal Code regarding acts done in private defence?",
+        "answer_key": "B",
+        "correct_answer_text": "Nothing is an offence which is done in the exercise of the right of private defence",
+        "all_options": {
+          "A": "Every act of private defence is punishable with a nominal fine",
+          "B": "Nothing is an offence which is done in the exercise of the right of private defence",
+          "C": "Private defence is admissible only when sanctioned in advance by a magistrate",
+          "D": "Private defence cannot be pleaded if the assailant was unarmed"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PPC Section 96 - Things done in private defence]\nThings done in private defence. Nothing is an offence which is done in the exercise of the right of private defence.\n\nQUESTION:\nBased on the provided context, what does Section 96 of the PPC prescribe regarding \"Things done in private defenc",
+        "output": "Based on the provided context, [PPC Section 96] \u2014 Things done in private defence \u2014 provides:\nThings done in private defence. Nothing is an offence which is done in the exercise of the right of private defence.\n\nGoverning Provision:\n[PPC Section 96]"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_ppc_0115__final_rule_ppc_015",
+      "benchmark_id": "final_rule_ppc_015",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_ppc_0115",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "ppc-120B",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('In the same manner as if he had abetted such offence') for provision ppc-120B. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_ppc_015.",
+      "benchmark_evidence": {
+        "question": "Under Section 120B(1) of the Pakistan Penal Code, how is a person punished for participating in a criminal conspiracy to commit an offence punishable with death or imprisonment for life, where no express provision is made?",
+        "answer_key": "B",
+        "correct_answer_text": "In the same manner as if he had abetted such offence",
+        "all_options": {
+          "A": "With a fine of five thousand rupees only",
+          "B": "In the same manner as if he had abetted such offence",
+          "C": "With simple imprisonment not exceeding one year",
+          "D": "He cannot be prosecuted unless the substantive offence was fully consummated"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PPC Section 120B - Punishment of criminal conspiracy]\nPunishment of criminal conspiracy. (1) Whoever is a party to a criminal conspiracy to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or upwards, shall, where no express pr",
+        "output": "Based on the provided context, [PPC Section 120B] \u2014 Punishment of criminal conspiracy \u2014 provides:\nPunishment of criminal conspiracy. (1) Whoever is a party to a criminal conspiracy to commit an offence punishable with death, imprisonment for life or rigorous imprisonment for a term of two years or u"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_constitution_0126__final_rule_const_063",
+      "benchmark_id": "final_rule_const_063",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_constitution_0126",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-4",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('To enjoy the protection of law and to be treated in accordance with law') for provision constitution-4. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_063.",
+      "benchmark_evidence": {
+        "question": "Under Article 4 of the Constitution of Pakistan, what is declared to be the inalienable right of every citizen, and of every other person for the time being within Pakistan?",
+        "answer_key": "A",
+        "correct_answer_text": "To enjoy the protection of law and to be treated in accordance with law",
+        "all_options": {
+          "A": "To enjoy the protection of law and to be treated in accordance with law",
+          "B": "To receive state subsidies for commercial entrepreneurship",
+          "C": "To hold dual citizenship with any foreign state without parliamentary legislation",
+          "D": "To refuse compliance with judicial decrees of superior courts"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[Constitution Article 4 - Right of individuals to be dealt with in accordance with law, etc]\nRight of individuals to be dealt with in accordance with law, etc. (1) To enjoy the protection of law and to be treated in accordance with law is the inalienable right of every citizen, wherever he ",
+        "output": "Based on the provided context, [Constitution Article 4] \u2014 Right of individuals to be dealt with in accordance with law, etc \u2014 provides:\nRight of individuals to be dealt with in accordance with law, etc. (1) To enjoy the protection of law and to be treated in accordance with law is the inalienable ri"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_constitution_0140__final_rule_const_073",
+      "benchmark_id": "final_rule_const_073",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_constitution_0140",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-16",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order') for provision constitution-16. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_073.",
+      "benchmark_evidence": {
+        "question": "Under Article 16 of the Constitution of Pakistan, how is the right to assemble peacefully circumscribed?",
+        "answer_key": "A",
+        "correct_answer_text": "Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order",
+        "all_options": {
+          "A": "Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order",
+          "B": "Citizens may carry automatic firearms to political rallies if licensed",
+          "C": "Public assembly is strictly prohibited across Pakistan at all times",
+          "D": "Assemblies require the unanimous consent of all registered political parties"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[Constitution Article 16 - Freedom of assembly]\nFreedom of assembly. Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order.\n\nQUESTION:\nBased on the provided context, what does Article",
+        "output": "Based on the provided context, [Constitution Article 16] \u2014 Freedom of assembly \u2014 provides:\nFreedom of assembly. Every citizen shall have the right to assemble peacefully and without arms, subject to any reasonable restrictions imposed by law in the interest of public order.\n\nGoverning Provision:\n[Co"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_constitution_0150__final_rule_const_079",
+      "benchmark_id": "final_rule_const_079",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_constitution_0150",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-25",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Nothing in this Article shall prevent the State from making any special provision for the protection of women and children') for provision constitution-25. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_079.",
+      "benchmark_evidence": {
+        "question": "Under Article 25 of the Constitution of Pakistan, what does clause (3) specifically empower the State to do, notwithstanding the equality guarantee?",
+        "answer_key": "A",
+        "correct_answer_text": "Nothing in this Article shall prevent the State from making any special provision for the protection of women and children",
+        "all_options": {
+          "A": "Nothing in this Article shall prevent the State from making any special provision for the protection of women and children",
+          "B": "The State may permanently bar women from higher education",
+          "C": "The State may disenfranchise minority voters in general elections",
+          "D": "The State may deny equal protection of the laws to indigent citizens"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[Constitution Article 25 - Equality of citizens]\nEquality of citizens. (1) All citizens are equal before law and are entitled to equal protection of law. (2) There shall be no discrimination on the basis of sex *. (3) Nothing in this Article shall prevent the State from making any special p",
+        "output": "Based on the provided context, [Constitution Article 25] \u2014 Equality of citizens \u2014 provides:\nEquality of citizens. (1) All citizens are equal before law and are entitled to equal protection of law. (2) There shall be no discrimination on the basis of sex *. (3) Nothing in this Article shall prevent t"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_constitution_0176__final_rule_const_084",
+      "benchmark_id": "final_rule_const_084",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_constitution_0176",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-50",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('The President and two Houses to be known respectively as the National Assembly and the Senate') for provision constitution-50. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_084.",
+      "benchmark_evidence": {
+        "question": "Under Article 50 of the Constitution of Pakistan, what constituent bodies compose the Majlis-e-Shoora (Parliament) of Pakistan?",
+        "answer_key": "A",
+        "correct_answer_text": "The President and two Houses to be known respectively as the National Assembly and the Senate",
+        "all_options": {
+          "A": "The President and two Houses to be known respectively as the National Assembly and the Senate",
+          "B": "The Prime Minister, the Chief Ministers, and the Supreme Judicial Council",
+          "C": "The National Assembly and the Council of Common Interests",
+          "D": "The Senate and the Provincial Assemblies in joint convention"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[Constitution Article 50 - Majlis-e-Shoora (Parliament)]\nMajlis-e-Shoora (Parliament). There shall be a Majlis-e-Shoora (Parliament) of Pakistan consisting of the President and two Houses to be known respectively as the National Assembly and the Senate.\n\nQUESTION:\nBased on the provided cont",
+        "output": "Based on the provided context, [Constitution Article 50] \u2014 Majlis-e-Shoora (Parliament) \u2014 provides:\nMajlis-e-Shoora (Parliament). There shall be a Majlis-e-Shoora (Parliament) of Pakistan consisting of the President and two Houses to be known respectively as the National Assembly and the Senate.\n\nGo"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_constitution_0185__final_rule_const_087",
+      "benchmark_id": "final_rule_const_087",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_constitution_0185",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-59",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Ninety-six members') for provision constitution-59. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_087.",
+      "benchmark_evidence": {
+        "question": "Under Article 59(1) of the Constitution of Pakistan, what is the total membership of the Senate?",
+        "answer_key": "A",
+        "correct_answer_text": "Ninety-six members",
+        "all_options": {
+          "A": "Ninety-six members",
+          "B": "One hundred and four members",
+          "C": "Three hundred and thirty-six members",
+          "D": "Sixty members"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[Constitution Article 59 - The Senate]\nThe Senate. (1) The Senate shall consist of ninety-six members, of whom, (a) fourteen shall be elected by the members of each Provincial Assembly; (b) * * * * * * * (c) two on general seats, and one woman and one technocrat including aalim shall be ele",
+        "output": "Based on the provided context, [Constitution Article 59] \u2014 The Senate \u2014 provides:\nThe Senate. (1) The Senate shall consist of ninety-six members, of whom, (a) fourteen shall be elected by the members of each Provincial Assembly; (b) * * * * * * * (c) two on general seats, and one woman and one techn"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_constitution_0201__final_rule_const_092",
+      "benchmark_id": "final_rule_const_092",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_constitution_0201",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "constitution-75",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Within ten days') for provision constitution-75. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_const_092.",
+      "benchmark_evidence": {
+        "question": "Under Article 75(1) of the Constitution of Pakistan, within what time period must the President assent to a Bill presented to him, or return it (if other than a Money Bill)?",
+        "answer_key": "A",
+        "correct_answer_text": "Within ten days",
+        "all_options": {
+          "A": "Within ten days",
+          "B": "Within thirty days",
+          "C": "Within sixty days",
+          "D": "Within ninety days"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[Constitution Article 75 - President\u2019s assent to Bills]\nPresident\u2019s assent to Bills. (1) When a Bill is presented to the President for assent, the President shall, within ten days, (a) assent to the Bill; or (b) in the case of a Bill other than a Money Bill, return the Bill to the Majlis-e-",
+        "output": "Based on the provided context, [Constitution Article 75] \u2014 President\u2019s assent to Bills \u2014 provides:\nPresident\u2019s assent to Bills. (1) When a Bill is presented to the President for assent, the President shall, within ten days, (a) assent to the Bill; or (b) in the case of a Bill other than a Money Bill"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0242__final_rule_peca_103",
+      "benchmark_id": "final_rule_peca_103",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0242",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-5",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-5. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_103.",
+      "benchmark_evidence": {
+        "question": "Under Section 5 of PECA 2016, what punishment is prescribed for intentionally interfering with or damaging an information system or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "B": "Simple imprisonment for two weeks only",
+          "C": "Imprisonment for life",
+          "D": "Fine of ten thousand rupees only"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 5 - Interference with information system or data]\nInterference with information system or data.\u2014Whoever with dishonest intention interferes with or damages or causes to be interfered with or damages any part or whole of an information system or data shall be punished with impr",
+        "output": "Based on the provided context, [PECA Section 5] \u2014 Interference with information system or data \u2014 provides:\nInterference with information system or data.\u2014Whoever with dishonest intention interferes with or damages or causes to be interfered with or damages any part or whole of an information system o"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0243__final_rule_peca_104",
+      "benchmark_id": "final_rule_peca_104",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0243",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-6",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-6. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_104.",
+      "benchmark_evidence": {
+        "question": "Under Section 6 of PECA 2016, what is the maximum imprisonment prescribed for unauthorized access to a critical infrastructure information system or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "B": "Three months simple imprisonment",
+          "C": "Fourteen years rigorous imprisonment",
+          "D": "Capital punishment"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 6 - Unauthorized access to critical infrastructure information system or data]\nUnauthorized access to critical infrastructure information system or data.\u2014 Whoever with dishonest intention gains unauthorized access to any critical infrastructure information system or data shall",
+        "output": "Based on the provided context, [PECA Section 6] \u2014 Unauthorized access to critical infrastructure information system or data \u2014 provides:\nUnauthorized access to critical infrastructure information system or data.\u2014 Whoever with dishonest intention gains unauthorized access to any critical infrastructur"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0244__final_rule_peca_105",
+      "benchmark_id": "final_rule_peca_105",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0244",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-7",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both') for provision peca-7. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_105.",
+      "benchmark_evidence": {
+        "question": "What is the maximum term of imprisonment prescribed under Section 7 of PECA 2016 for unauthorized copying or transmission of critical infrastructure data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to five years, or with fine which may extend to five million rupees, or with both",
+          "B": "Six months imprisonment",
+          "C": "One year simple imprisonment",
+          "D": "A nominal fine of fifty thousand rupees"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 7 - Unauthorized copying or transmission of critical infrastructure data]\nUnauthorized copying or transmission of critical infrastructure data.\u2014 Whoever with dishonest intention and without authorization copies or otherwise transmits or causes to be transmitted any critical in",
+        "output": "Based on the provided context, [PECA Section 7] \u2014 Unauthorized copying or transmission of critical infrastructure data \u2014 provides:\nUnauthorized copying or transmission of critical infrastructure data.\u2014 Whoever with dishonest intention and without authorization copies or otherwise transmits or causes"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0245__final_rule_peca_106",
+      "benchmark_id": "final_rule_peca_106",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0245",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-8",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both') for provision peca-8. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_106.",
+      "benchmark_evidence": {
+        "question": "Under Section 8 of PECA 2016, what punishment is prescribed for interfering with or damaging critical infrastructure information systems or data?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to seven years, or with fine which may extend to ten million rupees, or with both",
+          "B": "Two years imprisonment",
+          "C": "Three months probation",
+          "D": "Fine of one hundred thousand rupees without imprisonment"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 8 - Interference with critical infrastructure information system or data]\nInterference with critical infrastructure information system or data.\u2014 Whoever with dishonest intention interferes with or damages, or causes to be interfered with or damaged, any part or whole of a crit",
+        "output": "Based on the provided context, [PECA Section 8] \u2014 Interference with critical infrastructure information system or data \u2014 provides:\nInterference with critical infrastructure information system or data.\u2014 Whoever with dishonest intention interferes with or damages, or causes to be interfered with or da"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0246__final_rule_peca_107",
+      "benchmark_id": "final_rule_peca_107",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0246",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-9",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_107 on shared provision peca-9. Quarantining prevents evaluation contamination.",
+      "benchmark_evidence": {
+        "question": "Under Section 9 of PECA 2016, what constitutes the offence of 'glorification of an offence', and what is the maximum penalty?",
+        "answer_key": "A",
+        "correct_answer_text": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+        "all_options": {
+          "A": "Preparing or disseminating information with intent to glorify an offence relating to terrorism, punishable with imprisonment up to seven years, or fine up to ten million rupees, or both",
+          "B": "Publishing textbook academic histories of world military conflicts",
+          "C": "Reporting objective courtroom verdicts delivered by anti-terrorism courts",
+          "D": "Filing a criminal appeal on behalf of a convicted person"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 9 - Glorification of an offence]\nGlorification of an offence.\u2014 (1) Whoever prepares or disseminates information, through any information system or device, with the intent to glorify an offence relating to terrorism, or any person convicted of a crime relating to terrorism, or ",
+        "output": "Based on the provided context, [PECA Section 9] \u2014 Glorification of an offence \u2014 provides:\nGlorification of an offence.\u2014 (1) Whoever prepares or disseminates information, through any information system or device, with the intent to glorify an offence relating to terrorism, or any person convicted of "
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0249__final_rule_peca_110",
+      "benchmark_id": "final_rule_peca_110",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0249",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-12",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to seven years, or with fine, or with both') for provision peca-12. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_110.",
+      "benchmark_evidence": {
+        "question": "Under Section 12 of PECA 2016, what is the maximum imprisonment for preparing or disseminating information that invites, motivates to fund, recruits, or plans for terrorism?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to seven years, or with fine, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to seven years, or with fine, or with both",
+          "B": "Two years imprisonment",
+          "C": "Three months simple imprisonment",
+          "D": "Five thousand rupees fine only"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 12 - Recruitment, funding and planning of terrorism]\nRecruitment, funding and planning of terrorism.\u2014 Whoever prepares or disseminates information, through any information system or device, that invites or motivates to fund, or recruits people for terrorism or plans for terror",
+        "output": "Based on the provided context, [PECA Section 12] \u2014 Recruitment, funding and planning of terrorism \u2014 provides:\nRecruitment, funding and planning of terrorism.\u2014 Whoever prepares or disseminates information, through any information system or device, that invites or motivates to fund, or recruits people"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0250__final_rule_peca_111",
+      "benchmark_id": "final_rule_peca_111",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0250",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-13",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both') for provision peca-13. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_111.",
+      "benchmark_evidence": {
+        "question": "Under Section 13(1) of PECA 2016, what is the punishment for basic electronic forgery?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment of either description for a term which may extend to three years, or with fine which may extend to two hundred and fifty thousand rupees, or with both",
+          "B": "Imprisonment for life",
+          "C": "Six months imprisonment",
+          "D": "Fine of ten thousand rupees only"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 13 - Electronic forgery]\nElectronic forgery.\u2014 (1) Whoever interferes with or uses any information system, device or data, with the intent to cause damage or injury to the public or to any person, or to make any illegal claim or title or to cause any person to part with propert",
+        "output": "Based on the provided context, [PECA Section 13] \u2014 Electronic forgery \u2014 provides:\nElectronic forgery.\u2014 (1) Whoever interferes with or uses any information system, device or data, with the intent to cause damage or injury to the public or to any person, or to make any illegal claim or title or to cau"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0252__final_rule_peca_113",
+      "benchmark_id": "final_rule_peca_113",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0252",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-15",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both') for provision peca-15. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_113.",
+      "benchmark_evidence": {
+        "question": "Under Section 15 of PECA 2016, what is the maximum imprisonment for producing, supplying, or importing a device primarily to be used in committing a PECA offence?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to six months, or with fine which may extend to fifty thousand rupees, or with both",
+          "B": "Five years imprisonment",
+          "C": "Ten years imprisonment",
+          "D": "Imprisonment for life"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 15 - Making, obtaining, or supplying device for use in offence]\nMaking, obtaining, or supplying device for use in offence. \u2014Whoever produces, makes, generates, adapts, exports, supplies, offers to supply or imports for use any information system, data or device, with the inten",
+        "output": "Based on the provided context, [PECA Section 15] \u2014 Making, obtaining, or supplying device for use in offence \u2014 provides:\nMaking, obtaining, or supplying device for use in offence. \u2014Whoever produces, makes, generates, adapts, exports, supplies, offers to supply or imports for use any information syst"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0254__final_rule_peca_115",
+      "benchmark_id": "final_rule_peca_115",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0254",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-17",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-17. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_115.",
+      "benchmark_evidence": {
+        "question": "Under Section 17 of PECA 2016, what is the maximum punishment for selling or providing SIM cards without verification of subscriber antecedents in the approved manner?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment for a term which may extend to three years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "B": "Ten years imprisonment",
+          "C": "Simple fine of five thousand rupees without imprisonment",
+          "D": "Suspension of telecom license for twenty-four hours only"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 17 - Unauthorized issuance of SIM cards etc]\nUnauthorized issuance of SIM cards etc.\u2014Whoever sells or otherwise provides subscriber identity module (SIM) card, re-usable identification module (R-IUM) or universal integrated circuit card (UICC) or other module designed for auth",
+        "output": "Based on the provided context, [PECA Section 17] \u2014 Unauthorized issuance of SIM cards etc \u2014 provides:\nUnauthorized issuance of SIM cards etc.\u2014Whoever sells or otherwise provides subscriber identity module (SIM) card, re-usable identification module (R-IUM) or universal integrated circuit card (UICC)"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0255__final_rule_peca_116",
+      "benchmark_id": "final_rule_peca_116",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0255",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-18",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both') for provision peca-18. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_116.",
+      "benchmark_evidence": {
+        "question": "Under Section 18 of PECA 2016, what is the maximum punishment for altering or tampering with the unique device identifier of any communication equipment?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment which may extend to three years, or with fine which may extend to one million rupees, or with both",
+          "B": "Six months simple imprisonment",
+          "C": "Fourteen years imprisonment",
+          "D": "Fine of fifty thousand rupees only"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 18 - Tampering, etc. of communication equipment]\nTampering, etc. of communication equipment.\u2014Whoever unlawfully or without authorization changes, alters, tampers with or re-programs unique device identifier of any communication equipment including a cellular or wireless handse",
+        "output": "Based on the provided context, [PECA Section 18] \u2014 Tampering, etc. of communication equipment \u2014 provides:\nTampering, etc. of communication equipment.\u2014Whoever unlawfully or without authorization changes, alters, tampers with or re-programs unique device identifier of any communication equipment inclu"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0256__final_rule_peca_117",
+      "benchmark_id": "final_rule_peca_117",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0256",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-19",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT output explicitly contains the verbatim text of correct benchmark option ('Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both') for provision peca-19. Training on this candidate would directly leak the specific answer choice of benchmark MCQ final_rule_peca_117.",
+      "benchmark_evidence": {
+        "question": "Under Section 19 of PECA 2016, what punishment is prescribed for unauthorized interception by technical means of non-public transmissions or electromagnetic emissions?",
+        "answer_key": "A",
+        "correct_answer_text": "Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+        "all_options": {
+          "A": "Imprisonment of either description for a term which may extend to two years, or with fine which may extend to five hundred thousand rupees, or with both",
+          "B": "Imprisonment for life",
+          "C": "One month simple imprisonment",
+          "D": "Administrative transfer to another department"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 19 - Unauthorized interception]\nUnauthorized interception.\u2014 Whoever with dishonest intention commits unauthorized interception by technical means of\u2014 (a) any transmission that is not intended to be and is not open to the public, from or within an information system\u037e or (b) ele",
+        "output": "Based on the provided context, [PECA Section 19] \u2014 Unauthorized interception \u2014 provides:\nUnauthorized interception.\u2014 Whoever with dishonest intention commits unauthorized interception by technical means of\u2014 (a) any transmission that is not intended to be and is not open to the public, from or within"
+      }
+    },
+    {
+      "pair_id": "sft_grounded_peca_0257__final_rule_peca_118",
+      "benchmark_id": "final_rule_peca_118",
+      "benchmark_category": "statutory_rule",
+      "sft_id": "sft_grounded_peca_0257",
+      "sft_category": "grounded_qa",
+      "sft_prompt_mode": "grounded",
+      "original_audit_classification": "ANSWER_LEAKAGE",
+      "independent_classification": "CONFIRMED_ANSWER_LEAKAGE",
+      "audit_verdict_validity": "CONFIRMED_TRUE_POSITIVE",
+      "relevant_corpus_chunk": "peca-20",
+      "corpus_evidence_verified": true,
+      "explicitly_teaches_tested_fact": true,
+      "final_recommendation": "EXCLUDE_FROM_TRAINING",
+      "reasoning": "SFT candidate explicitly details the specific statutory penalty/condition tested by final_rule_peca_118 on shared provision peca-20. Quarantining prevents evaluation contamination.",
+      "benchmark_evidence": {
+        "question": "Under Section 20(1) of PECA 2016, what constitutes the offence against dignity of a natural person, and what is its statutory punishment?",
+        "answer_key": "A",
+        "correct_answer_text": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+        "all_options": {
+          "A": "Intentionally and publicly exhibiting or transmitting false information that intimidates or harms the reputation or privacy of a natural person, punishable with imprisonment up to three years, or fine up to one million rupees, or both",
+          "B": "Broadcasting licensed news on television under PEMRA regulations",
+          "C": "Filing a truthful complaint of fraud before the Federal Investigation Agency",
+          "D": "Expressing political satire during a live parliamentary assembly debate"
+        }
+      },
+      "sft_evidence": {
+        "input": "CONTEXT:\n[PECA Section 20 - Offences against dignity of a natural person]\nOffences against dignity of a natural person.\u2014 (1) Whoever intentionally and publicly exhibits or displays or transmits any information through any information system, which he knows to be false, and intimidates or harms the r",
+        "output": "Based on the provided context, [PECA Section 20] \u2014 Offences against dignity of a natural person \u2014 provides:\nOffences against dignity of a natural person.\u2014 (1) Whoever intentionally and publicly exhibits or displays or transmits any information through any information system, which he knows to be fal"
+      }
+    }
+  ]
+}

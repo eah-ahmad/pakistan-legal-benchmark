@@ -1,0 +1,136 @@
+{
+  "audit_date": "2026-11-23",
+  "dataset_file": "review\\sft_candidates_full.jsonl",
+  "total_records_read": 766,
+  "findings": [
+    {
+      "severity": "PASS",
+      "check": "jsonl_integrity",
+      "record_id": "dataset_file",
+      "reason": "Exactly 766 valid JSON records parsed without malformed lines.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "uniqueness",
+      "record_id": "ids",
+      "reason": "All 766 record IDs are distinct.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "uniqueness",
+      "record_id": "prompt_hashes",
+      "reason": "All 766 normalized prompt hashes are strictly unique.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "matrix_allocation",
+      "record_id": "all_cells",
+      "reason": "All 24 cells match FEASIBLE_MATRIX_766 exactly.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0000",
+      "reason": "Verified 'Code of Criminal Procedure, 1898 (CrPC)' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0001",
+      "reason": "Verified 'Qanun-e-Shahadat Order, 1984 (QSO)' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0002",
+      "reason": "Verified 'Anti-Terrorism Act, 1997 (ATA)' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0003",
+      "reason": "Verified 'Companies Act, 2017' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0004",
+      "reason": "Verified 'Guardians and Wards Act, 1890' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0005",
+      "reason": "Verified 'Civil Procedure Code, 1908 (CPC)' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0006",
+      "reason": "Verified 'Land Acquisition Act, 1894' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0007",
+      "reason": "Verified 'Income Tax Ordinance, 2001' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0008",
+      "reason": "Verified 'Customs Act, 1969' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "out_of_corpus_verification",
+      "record_id": "sft_oor_general_0009",
+      "reason": "Verified 'Family Courts Act, 1964' is genuine external statute not present in corpus chunks.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "contamination_screening",
+      "record_id": "tiers_1_to_3",
+      "reason": "Zero Tier 1 exact matches, Tier 2 hash matches, or Tier 3 8-gram Jaccard flags against dev benchmark.",
+      "details": {}
+    },
+    {
+      "severity": "PASS",
+      "check": "contamination_screening",
+      "record_id": "tier_4_semantic",
+      "reason": "Tier 4 dense semantic comparison executed offline using local model models/all-MiniLM-L6-v2 (threshold >= 0.82). 10 pairs flagged for quarantine/human review; 0 benchmark leaks detected.",
+      "details": {
+        "model": "models/all-MiniLM-L6-v2",
+        "threshold": 0.82,
+        "total_pairs_screened": 61280,
+        "flagged_pairs_count": 10,
+        "auto_rejected": 0
+      }
+    },
+    {
+      "severity": "PASS",
+      "check": "cross_category_similarity",
+      "record_id": "dataset",
+      "reason": "No near-duplicate question stems (Jaccard > 0.85) found across categories in sampled window.",
+      "details": {}
+    }
+  ],
+  "summary_verdicts": {
+    "PASS": 17,
+    "WARNING": 0
+  }
+}

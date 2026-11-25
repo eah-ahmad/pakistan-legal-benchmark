@@ -1,0 +1,36 @@
+{
+  "conversion_date": "2026-11-24",
+  "stage": "STAGE_1_CHATML_CONVERSION",
+  "source_dataset": "review\\sft_candidates_668_reclassified.jsonl",
+  "total_source_records_read": 668,
+  "valid_chatml_records": 668,
+  "valid_metadata_sidecar_records": 668,
+  "quarantined_malformed_records": 0,
+  "conversion_success_rate": "100.00%",
+  "outputs": {
+    "chatml_dataset": "review\\sft_qwen_chatml_668.jsonl",
+    "metadata_sidecar": "review\\sft_qwen_metadata_sidecar_668.jsonl",
+    "quarantine_file": "review\\sft_qwen_quarantine_malformed.jsonl"
+  },
+  "category_distribution": {
+    "statutory_rule": 283,
+    "factual_scenario": 14,
+    "multi_hop": 56,
+    "out_of_corpus": 10,
+    "grounded_qa": 225,
+    "grounded_refusal": 80
+  },
+  "law_distribution": {
+    "ppc": 361,
+    "constitution": 207,
+    "peca": 90,
+    "none": 10
+  },
+  "invariants_verified": {
+    "exactly_one_system_user_assistant": true,
+    "zero_dropped_records": true,
+    "metadata_sidecar_1_to_1_mapped": true,
+    "review_status_preserved": true,
+    "zero_records_legally_approved": true
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "generation_date": "2026-11-23",
+  "output_file": "C:\\Users\\ahmed\\Desktop\\all_programming\\files\\review\\sft_candidates_full.jsonl",
+  "total_in_quarantine_file": 766,
+  "category_distribution": {
+    "statutory_rule": 200,
+    "factual_scenario": 144,
+    "multi_hop": 72,
+    "out_of_corpus": 10,
+    "grounded_qa": 260,
+    "grounded_refusal": 80
+  },
+  "law_distribution": {
+    "ppc": 377,
+    "constitution": 238,
+    "peca": 141,
+    "none": 10
+  },
+  "targets": {
+    "category": {
+      "statutory_rule": 200,
+      "factual_scenario": 144,
+      "multi_hop": 72,
+      "out_of_corpus": 10,
+      "grounded_qa": 260,
+      "grounded_refusal": 80
+    },
+    "law": {
+      "ppc": 400,
+      "constitution": 300,
+      "peca": 150
+    }
+  },
+  "candidate_accounting": {
+    "total_candidates_processed": 954,
+    "accepted_suitable": 766,
+    "rejected_unsuitable": 187,
+    "skipped_duplicate": 1,
+    "validation_error": 0,
+    "reconciliation": {
+      "reconciled": true,
+      "total_candidates_processed": 954,
+      "sum_outcomes": 954,
+      "sum_by_category": 954,
+      "sum_by_law": 954
+    },
+    "by_category": {
+      "statutory_rule": {
+        "accepted_suitable": 200,
+        "rejected_unsuitable": 0,
+        "skipped_duplicate": 0,
+        "validation_error": 0,
+        "total_candidates": 200
+      },
+      "factual_scenario": {
+        "accepted_suitable": 144,
+        "rejected_unsuitable": 0,
+        "skipped_duplicate": 1,
+        "validation_error": 0,
+        "total_candidates": 145
+      },
+      "multi_hop": {
+        "accepted_suitable": 72,
+        "rejected_unsuitable": 187,
+        "skipped_duplicate": 0,
+        "validation_error": 0,
+        "total_candidates": 259
+      },
+      "out_of_corpus": {
+        "accepted_suitable": 10,
+        "rejected_unsuitable": 0,
+        "skipped_duplicate": 0,
+        "validation_error": 0,
+        "total_candidates": 10
+      },
+      "grounded_qa": {
+        "accepted_suitable": 260,
+        "rejected_unsuitable": 0,
+        "skipped_duplicate": 0,
+        "validation_error": 0,
+        "total_candidates": 260
+      },
+      "grounded_refusal": {
+        "accepted_suitable": 80,
+        "rejected_unsuitable": 0,
+        "skipped_duplicate": 0,
+        "validation_error": 0,
+        "total_candidates": 80
+      }
+    },
+    "by_law": {
+      "ppc": {
+        "accepted_suitable": 377,
+        "rejected_unsuitable": 42,
+        "skipped_duplicate": 0,
+        "validation_error": 0,
+        "total_candidates": 419
+      },
+      "constitution": {
+        "accepted_suitable": 238,
+        "rejected_unsuitable": 133,
+        "skipped_duplicate": 0,
+        "validation_error": 0,
+        "total_candidates": 371
+      },
+      "peca": {
+        "accepted_suitable": 141,
+        "rejected_unsuitable": 12,
+        "skipped_duplicate": 1,
+        "validation_error": 0,
+        "total_candidates": 154
+      },
+      "none": {
+        "accepted_suitable": 10,
+        "rejected_unsuitable": 0,
+        "skipped_duplicate": 0,
+        "validation_error": 0,
+        "total_candidates": 10
+      }
+    }
+  },
+  "quality_summary": {
+    "accepted_suitable": 217,
+    "rejected_unsuitable": 187,
+    "answer_grounded": 217,
+    "answer_artificial_relationship": 187,
+    "answer_pending_review": 1100
+  },
+  "duplicates_skipped": 1,
+  "unsuitable_skipped": 187,
+  "validation_errors_count": 0,
+  "validation_errors": [],
+  "generation_method": "rule_based_v2",
+  "review_status": "PENDING_LEGAL_REVIEW",
+  "limitations": [
+    "Examples are auto-generated from corpus text using rule-based templates; not legally verified. MANDATORY expert legal review before training use.",
+    "Factual scenarios are framed from actus_reus clauses in statutory text. Each answer includes an epistemic caveat noting that liability requires proof of all elements.",
+    "Multi-hop examples are only generated when a corpus-supported relationship exists. Candidates without textual support are marked UNSUITABLE and excluded.",
+    "Output quality is bounded by chunk text quality in chunks.json.",
+    "No model, API, or internet access was used. No semantic paraphrasing."
+  ]
+}

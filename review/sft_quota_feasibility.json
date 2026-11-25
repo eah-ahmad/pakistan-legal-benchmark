@@ -1,0 +1,277 @@
+{
+  "analysis_date": "2026-11-23",
+  "corpus_chunks_analyzed": 1013,
+  "corpus_chunks_by_law": {
+    "ppc": 611,
+    "constitution": 311,
+    "peca": 91
+  },
+  "total_planned_examples": 850,
+  "total_estimated_accepted": 766,
+  "total_rejected_candidates": 230,
+  "total_shortfall": 84,
+  "is_overall_feasible_without_relaxing_quality": false,
+  "category_summary": {
+    "statutory_rule": {
+      "planned_target": 200,
+      "eligible_candidates": 1013,
+      "estimated_accepted": 200,
+      "rejected_candidates": 0,
+      "shortfall": 0,
+      "is_feasible": true,
+      "by_law": {
+        "ppc": {
+          "planned": 94,
+          "accepted": 94,
+          "rejected": 0,
+          "eligible": 611
+        },
+        "constitution": {
+          "planned": 71,
+          "accepted": 71,
+          "rejected": 0,
+          "eligible": 311
+        },
+        "peca": {
+          "planned": 35,
+          "accepted": 35,
+          "rejected": 0,
+          "eligible": 91
+        }
+      }
+    },
+    "factual_scenario": {
+      "planned_target": 180,
+      "eligible_candidates": 993,
+      "estimated_accepted": 144,
+      "rejected_candidates": 1,
+      "shortfall": 36,
+      "is_feasible": false,
+      "by_law": {
+        "ppc": {
+          "planned": 85,
+          "accepted": 85,
+          "rejected": 0,
+          "eligible": 598
+        },
+        "constitution": {
+          "planned": 63,
+          "accepted": 27,
+          "rejected": 0,
+          "eligible": 307
+        },
+        "peca": {
+          "planned": 32,
+          "accepted": 32,
+          "rejected": 1,
+          "eligible": 88
+        }
+      }
+    },
+    "multi_hop": {
+      "planned_target": 80,
+      "eligible_candidates": 282,
+      "estimated_accepted": 72,
+      "rejected_candidates": 189,
+      "shortfall": 8,
+      "is_feasible": false,
+      "by_law": {
+        "ppc": {
+          "planned": 38,
+          "accepted": 38,
+          "rejected": 42,
+          "eligible": 245
+        },
+        "constitution": {
+          "planned": 28,
+          "accepted": 20,
+          "rejected": 135,
+          "eligible": 20
+        },
+        "peca": {
+          "planned": 14,
+          "accepted": 14,
+          "rejected": 12,
+          "eligible": 17
+        }
+      }
+    },
+    "out_of_corpus": {
+      "planned_target": 50,
+      "eligible_candidates": 10,
+      "estimated_accepted": 10,
+      "rejected_candidates": 40,
+      "shortfall": 40,
+      "is_feasible": false,
+      "by_law": {
+        "none": {
+          "planned": 50,
+          "accepted": 10,
+          "rejected": 40,
+          "eligible": 10
+        }
+      }
+    },
+    "grounded_qa": {
+      "planned_target": 260,
+      "eligible_candidates": 1013,
+      "estimated_accepted": 260,
+      "rejected_candidates": 0,
+      "shortfall": 0,
+      "is_feasible": true,
+      "by_law": {
+        "ppc": {
+          "planned": 122,
+          "accepted": 122,
+          "rejected": 0,
+          "eligible": 611
+        },
+        "constitution": {
+          "planned": 92,
+          "accepted": 92,
+          "rejected": 0,
+          "eligible": 311
+        },
+        "peca": {
+          "planned": 46,
+          "accepted": 46,
+          "rejected": 0,
+          "eligible": 91
+        }
+      }
+    },
+    "grounded_refusal": {
+      "planned_target": 80,
+      "eligible_candidates": 336,
+      "estimated_accepted": 80,
+      "rejected_candidates": 0,
+      "shortfall": 0,
+      "is_feasible": true,
+      "by_law": {
+        "ppc": {
+          "planned": 38,
+          "accepted": 38,
+          "rejected": 0,
+          "eligible": 203
+        },
+        "constitution": {
+          "planned": 28,
+          "accepted": 28,
+          "rejected": 0,
+          "eligible": 103
+        },
+        "peca": {
+          "planned": 14,
+          "accepted": 14,
+          "rejected": 0,
+          "eligible": 30
+        }
+      }
+    }
+  },
+  "statute_summary": {
+    "ppc": {
+      "planned_target": 400,
+      "estimated_accepted": 377,
+      "rejected_candidates": 42,
+      "shortfall": 23,
+      "is_feasible": false,
+      "available_chunks": 611
+    },
+    "constitution": {
+      "planned_target": 300,
+      "estimated_accepted": 238,
+      "rejected_candidates": 135,
+      "shortfall": 62,
+      "is_feasible": false,
+      "available_chunks": 311
+    },
+    "peca": {
+      "planned_target": 150,
+      "estimated_accepted": 141,
+      "rejected_candidates": 13,
+      "shortfall": 9,
+      "is_feasible": false,
+      "available_chunks": 91
+    }
+  },
+  "rejection_reasons": {
+    "duplicate_prompt": 41,
+    "no_corpus_supported_relationship": 189
+  },
+  "key_findings": [
+    "factual_scenario shortfall of 36: Constitution penal pool contains only 27 chunks, whereas 63 were allocated. Pipeline active pool filter restricts to penal chunks when non-empty.",
+    "multi_hop shortfall of 8: Constitution consecutive provisions yielded only 20 valid pairs (rejected 135 as lacking statutory relationship). Corpus lacks sufficient consecutive conduct pairs in Constitution.",
+    "out_of_corpus shortfall of 40: OUT_OF_CORPUS_LAWS has 10 statutes. Repeats currently yield duplicate normalized prompt hashes.",
+    "Constitution statute shortfall of 62: Planned 300, accepted 238.",
+    "PPC statute shortfall of 23: Planned 400, accepted 377.",
+    "PECA statute shortfall of 9: Planned 150, accepted 141 (PECA total chunks in corpus = 91)."
+  ],
+  "recommendation": "REVISE_TARGET_AND_ALLOCATIONS",
+  "corrected_maximum_feasible_allocation": {
+    "total_examples": 766,
+    "category_targets": {
+      "statutory_rule": 200,
+      "factual_scenario": 144,
+      "multi_hop": 72,
+      "out_of_corpus": 10,
+      "grounded_qa": 260,
+      "grounded_refusal": 80
+    },
+    "statute_targets": {
+      "ppc": 377,
+      "constitution": 238,
+      "peca": 141
+    },
+    "matrix": {
+      "statutory_rule": {
+        "ppc": 94,
+        "constitution": 71,
+        "peca": 35,
+        "none": 0
+      },
+      "factual_scenario": {
+        "ppc": 85,
+        "constitution": 27,
+        "peca": 32,
+        "none": 0
+      },
+      "multi_hop": {
+        "ppc": 38,
+        "constitution": 20,
+        "peca": 14,
+        "none": 0
+      },
+      "out_of_corpus": {
+        "ppc": 0,
+        "constitution": 0,
+        "peca": 0,
+        "none": 10
+      },
+      "grounded_qa": {
+        "ppc": 122,
+        "constitution": 92,
+        "peca": 46,
+        "none": 0
+      },
+      "grounded_refusal": {
+        "ppc": 38,
+        "constitution": 28,
+        "peca": 14,
+        "none": 0
+      }
+    },
+    "constraints_satisfied": {
+      "factual_scenario_le_144": true,
+      "ppc_le_377": true,
+      "out_of_corpus_le_10": true,
+      "constitution_penal_le_27": true,
+      "constitution_multihop_le_20": true
+    }
+  },
+  "suggested_actions": [
+    "Adopt the mathematically validated 766-example allocation matrix.",
+    "Do not lower quality thresholds or fabricate multi-hop interactions.",
+    "Statute distribution respects empirical corpus capacity: PPC 377 (49.2%), Constitution 238 (31.1%), PECA 141 (18.4%), None 10 (1.3%)."
+  ]
+}
